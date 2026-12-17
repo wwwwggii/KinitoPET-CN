@@ -1,0 +1,1707 @@
+[
+ {
+  "text": "Recording Indicator",
+  "uses": 2,
+  "files": [
+   "raw/-Asset/!OutOfMonitor/SelfPaint/selfpaint.tscn"
+  ]
+ },
+ {
+  "text": "Recording started:  ",
+  "uses": 1,
+  "files": [
+   "raw/-Asset/!OutOfMonitor/SelfPaint/selfpaint.tscn"
+  ]
+ },
+ {
+  "text": "No Longer recording:  ",
+  "uses": 1,
+  "files": [
+   "raw/-Asset/!OutOfMonitor/SelfPaint/selfpaint.tscn"
+  ]
+ },
+ {
+  "text": "now playing: ",
+  "uses": 1,
+  "files": [
+   "raw/-Asset/!OutOfMonitor/SelfPaint/selfpaint.tscn"
+  ]
+ },
+ {
+  "text": " on itteration:",
+  "uses": 1,
+  "files": [
+   "raw/-Asset/!OutOfMonitor/SelfPaint/selfpaint.tscn"
+  ]
+ },
+ {
+  "text": "playback started",
+  "uses": 1,
+  "files": [
+   "raw/-Asset/!OutOfMonitor/SelfPaint/selfpaint.tscn"
+  ]
+ },
+ {
+  "text": "Completed playback.",
+  "uses": 1,
+  "files": [
+   "raw/-Asset/!OutOfMonitor/SelfPaint/selfpaint.tscn"
+  ]
+ },
+ {
+  "text": "\n\n\n\nACCESS GRANTED\n\n\n\n",
+  "uses": 1,
+  "files": [
+   "raw/-Asset/Act2/CMD_input_box/cmdinput.tscn"
+  ]
+ },
+ {
+  "text": "[void] [System.Reflection.Assembly]::LoadWithPartialName('System.Windows.Forms'); $objNotifyIcon=New-Object System.Windows.Forms.NotifyIcon; $objNotifyIcon.BalloonTipText='kinitopet.exe has been given full system access.'; $objNotifyIcon.Icon=[system.drawing.systemicons]::'Warning'; $objNotifyIcon.BalloonTipTitle='Security Warning'; $objNotifyIcon.BalloonTipIcon='None'; $objNotifyIcon.Visible=$True; $objNotifyIcon.ShowBalloonTip(50000);",
+  "uses": 1,
+  "files": [
+   "raw/-Asset/Act2/CMD_input_box/cmdinput.tscn"
+  ]
+ },
+ {
+  "text": "Command executed successfully",
+  "uses": 1,
+  "files": [
+   "raw/-Asset/Act2/CMD_input_box/cmdinput.tscn"
+  ]
+ },
+ {
+  "text": "Error executing command",
+  "uses": 1,
+  "files": [
+   "raw/-Asset/Act2/CMD_input_box/cmdinput.tscn"
+  ]
+ },
+ {
+  "text": "\n\t\t@echo off \n\t\tcls\n\t\ttitle Command Prompt\n\t\techo Operating System [Version 10.0.1999.2000] && echo (c) Operating Systems. All rights reserved.\n\t\t:zeBeg\n\t\techo:\n\t\tset /p command=\"%USERPROFILE%> \"\n\t\tset \"filecommand=%command: =_%\"\n\t\tset \"file=%filecommand%.kinito_cmd\"\n\t\techo %TIME% >> %file%\n\t\tIf Not \"%command%\"==\"%command:echo=x%\" ( echo 'echo' is recognized but I don't feel like running it. & goto zeBeg )\n\t\tIf Not \"%command%\"==\"%command:delete_all=x%\" ( goto deleteALL )\n\t\tset s=%command%\n\t\tset /a c = 0\n\t\tfor %%a in (%s%) do (\n\t\t   If \"%%a\"==\"grant\" (set /a c += 1)\n\t\t   If \"%%a\"==\"kinitopet.exe\" (set /a c += 1)\n\t\t   If \"%%a\"==\"system.access\" (set /a c += 1)\n\t\t)\n\t\tIf %c% gtr 2 (goto secretDef) else (%command%)\n\t\tgoto zeBeg\n\t\t:secretDef\n\t\tset \"grant=grant.kinito_grant\"\n\t\techo what are you looking for >> %grant%\n\t\tping LOCALHOST -n 1 -w 50> nul\n\t\techo|set /p= [system access granted]  sequence boot\n\t\t\tfor /l %%x in (1, 1, 30) do (\n\t\t\tping LOCALHOST -n 1 -w 100> nul\n\t\t\techo|set /p= \".\")\n\t\tcolor 4\n\t\tcolor 7\n\t\tcolor 4\n\t\tfor /l %%x in (1, 1, 11) do (\n\t\t\tcolor 4\n\t\t\techo=\n\t\t\techo|set /p= granting permissions to kinitopet.exe: \n\t\t\techo|set /p=:  [\n\t\t\tfor /l %%x in (1, 1, 30) do ( \n\t\t\tping LOCALHOST -n 1 -w 500> nul\n\t\t\techo|set /p= \"#\")\n\t\t\techo|set /p= ]\n\t\t\tcolor 7\n\t\t)\n\t\tgoto zeBe\n\t\t:deleteALL\n\t\tsetlocal EnableDelayedExpansion\n\t\tset \"questions[0]=Please enter valid credentials.\"\n\t\tset \"questions[1]=Please enter the target server.\"\n\t\tset \"questions[2]=Please enter password.\"\n\t\tset \"questions[3]=Please enter the access code.\"\n\t\tset \"questions[4]=Are you sure you want to do this? Please enter the confirmatory code to confirm.\"\n\t\t",
+  "uses": 1,
+  "files": [
+   "raw/-Asset/Act2/CMD_input_box/cmdinput.tscn"
+  ]
+ },
+ {
+  "text": "\nset \"answers[0]=",
+  "uses": 1,
+  "files": [
+   "raw/-Asset/Act2/CMD_input_box/cmdinput.tscn"
+  ]
+ },
+ {
+  "text": "set \"answers[1]=",
+  "uses": 1,
+  "files": [
+   "raw/-Asset/Act2/CMD_input_box/cmdinput.tscn"
+  ]
+ },
+ {
+  "text": "set \"answers[2]=",
+  "uses": 1,
+  "files": [
+   "raw/-Asset/Act2/CMD_input_box/cmdinput.tscn"
+  ]
+ },
+ {
+  "text": "set \"answers[3]=",
+  "uses": 1,
+  "files": [
+   "raw/-Asset/Act2/CMD_input_box/cmdinput.tscn"
+  ]
+ },
+ {
+  "text": "set \"answers[4]=",
+  "uses": 1,
+  "files": [
+   "raw/-Asset/Act2/CMD_input_box/cmdinput.tscn"
+  ]
+ },
+ {
+  "text": "\n\t\tset \"correctCount=-1\"\n\t\tset \"totalQuestions=4\"\n\t\tfor /l %%i in (0,1,%totalQuestions%) do (\n\t\t\techo ^> !questions[%%i]!\n\t\t\tset /p \"userInput=input: \"\n\t\t\t\n\t\t\tif \"!userInput!\"==\"!answers[%%i]!\" (\n\t\t\t\tcolor 0A\n\t\t\t\techo.\n\t\t\t\tcolor 07\n\t\t\t\tset /a \"correctCount+=1\"\n\t\t\t) else (\n\t\t\t\tcolor 0C\n\t\t\t\techo.\n\t\t\t\tcolor 07\n\t\t\t\techo Access denied\n\t\t\t\tpause\n\t\t\t\tgoto zeBeg\n\t\t\t)\n\t\t)\n\t\t\techo Access granted\n\t\t\techo goodbye friend >> delete.",
+  "uses": 1,
+  "files": [
+   "raw/-Asset/Act2/CMD_input_box/cmdinput.tscn"
+  ]
+ },
+ {
+  "text": "\n\t\t\tfor /l %%f in (1, 1, 3) do (\n\t\t\t   echo=\n\t\t\t   echo|set /p= removing core files... [\n\t\t\t   for /l %%f in (1, 1, 30) do ( \n\t\t\t   ping LOCALHOST -n 1 -w 500> nul\n\t\t\t   echo|set /p= \"#\")\n\t\t\t   echo|set /p= ]\n\t\t\t   color 7)\n\necho=\n\nset \"assets[0]=kinitomodle.zip\" & set \"assets[1]=TCP_proc.zip\" & set \"assets[2]=webworldpack.zip\" & set \"assets[3]=DLCclub.zip\" & set \"assets[4]=kinitoTextToSpeach.pck\"  & set \"assets[5]=unreleased3Dproject.zip\" & set \"assets[6]=assets0x.zip\"  & set \"assets[7]=kinitoscript.txt\"  & set \"assets[8]=main.gdscript\" & set \"assets[9]=binaryhash.txt\"  & set \"assets[10]=kinitoquestions.zip\"  & set \"assets[11]=kinitoicon.ico\"  & set \"assets[12]=webpage.cache\"  & set \"assets[13]=membershipform.txt\"\nfor /L %%l in (0,1,10) do (\nfor /L %%i in (0,1,13) do (\n\tping LOCALHOST -n 1 -w 500> nul\n\techo removing file [!assets[%%i]!] from server [\"kinito\"]\n))\n\necho ===================================================\nset \"names[0]=Alex\" & set \"names[1]=Emma\" & set \"names[2]=Noah\" & set \"names[3]=Olivia\" & set \"names[4]=Seth\" & set \"names[5]=Jack\" & set \"names[6]=Sophia\" & set \"names[7]=Sonny\" & set \"names[8]=Jackson\" & set \"names[9]=Harry\" & set \"names[10]=Lucas\" & set \"names[11]=Layla\" & set \"names[12]=Ella\" & set \"names[13]=Caden\" & set \"names[14]=Mila\" & set \"names[15]=Chloe\" & set \"names[16]=Harper\" & set \"names[17]=James\" & set \"names[18]=Benjamin\" & set \"names[19]=Amelia\" & set \"names[20]=Evelyn\" & set \"names[21]=Abigail\" & set \"names[22]=Ethan\" & set \"names[23]=Mason\" & set \"names[24]=Logan\" & set \"names[25]=Aria\" & set \"names[26]=Riley\" & set \"names[27]=Aiden\" & set \"names[28]=Zoe\" & set \"names[29]=Aurora\" & set \"names[30]=Lily\" & set \"names[31]=Charlotte\" & set \"names[32]=Luna\" & set \"names[33]=Lily\" & set \"names[34]=Oliver\" & set \"names[35]=Amelia\" & set \"names[36]=Jared\" & set \"names[37]=Lucy\" & set \"names[38]=Olive\" & set \"names[39]=Jonah\" & set \"names[40]=Ella\" & set \"names[41]=Leo\" & set \"names[42]=Toby\" & set \"names[43]=Rudi\" & set \"names[44]=Troy\" & set \"names[45]=Henry\" & set \"names[46]=Ryan\" & set \"names[47]=Kyle\" & set \"names[48]=James\" & set \"names[49]=Max\"\n",
+  "uses": 1,
+  "files": [
+   "raw/-Asset/Act2/CMD_input_box/cmdinput.tscn"
+  ]
+ },
+ {
+  "text": "set \"names[50]=",
+  "uses": 1,
+  "files": [
+   "raw/-Asset/Act2/CMD_input_box/cmdinput.tscn"
+  ]
+ },
+ {
+  "text": "\nfor /L %%l in (0,1,2) do (\nfor /L %%i in (0,1,50) do (\n\tping LOCALHOST -n 1 -w 500> nul\n\tping LOCALHOST -n 1 -w 500> nul\n\techo removing file [!names[%%i]!s_database.txt] from server [\"kinito\"]\n)\n)\n\necho ===================================================\nfor /L %%l in (0,1,2) do (\nfor /L %%i in (0,1,50) do (\n\tping LOCALHOST -n 1 -w 500> nul\n\tping LOCALHOST -n 1 -w 500> nul\n\techo removing file [!names[%%i]!s_world.zip] from server [\"kinito\"]\n))\necho=\necho= --------------------------------------------\necho=\necho|set /p= initializing\necho|set /p=:  [\nfor /l %%x in (1, 1, 5) do ( \nping LOCALHOST -n 1 -w 500> nul\nping LOCALHOST -n 1 -w 500> nul\nping LOCALHOST -n 1 -w 500> nul\nping LOCALHOST -n 1 -w 500> nul\necho|set /p= \".\")\necho|set /p= ]\ncolor 7\necho=\nping LOCALHOST -n 3 -w 500> nul\necho=\necho=The contents of the (\"kinito\") server were successfully removed. \necho=\nping LOCALHOST -n 4 -w 500> nules\n\nexit\n",
+  "uses": 1,
+  "files": [
+   "raw/-Asset/Act2/CMD_input_box/cmdinput.tscn"
+  ]
+ },
+ {
+  "text": "\n@echo off\nsetlocal EnableDelayedExpansion\ntitle KinitoPET.exe - Compiling (Administrator)\ncls\n:loop\nset \"assets[0]=kinitomodle.zip\" & set \"assets[1]=TCP_proc.zip\" & set \"assets[2]=webworldpack.zip\" & set \"assets[3]=DLCclub.zip\" & set \"assets[4]=kinitoTextToSpeach.pck\"  & set \"assets[5]=unreleased3Dproject.zip\" & set \"assets[6]=assets0x.zip\"  & set \"assets[7]=kinitoscript.txt\"  & set \"assets[8]=main.gdscript\" & set \"assets[9]=binaryhash.txt\"  & set \"assets[10]=kinitoquestions.zip\"  & set \"assets[11]=kinitoicon.ico\"  & set \"assets[12]=webpage.cache\"  & set \"assets[13]=membershipform.txt\"\n\nfor /L %%i in (0,1,13) do (\n\tping LOCALHOST -n 1 -w 500> nul\n\techo - %RANDOM%_File [!assets[%%i]! %RANDOM%] downloaded from server [\"kinito\"] %TIME%\n)\nfor /L %%i in (0,1,13) do (\n\tping LOCALHOST -n 1 -w 500> nul\n\techo - %RANDOM%_Local file [!assets[%%i]! %RANDOM%] modified %TIME%\n)\n\nfor /L %%i in (0,1,13) do (\n\tping LOCALHOST -n 1 -w 500> nul\n\techo - %RANDOM%_Assets [!assets[%%i]! %RANDOM%] created %TIME%\n)\n\nif exist \"cmd.off\" (\n\techo compile = COMPLETE\n\tgoto :end\n) else (\n\tgoto :loop\n)\n\n:end\necho=\necho= --------------------------------------------\necho=\necho|set /p= initializing\necho|set /p=:  [\nfor /l %%x in (1, 1, 5) do ( \nping LOCALHOST -n 1 -w 500> nul\nping LOCALHOST -n 1 -w 500> nul\nping LOCALHOST -n 1 -w 500> nul\nping LOCALHOST -n 1 -w 500> nul\necho|set /p= \".\")\necho|set /p= ]\ncolor 7\necho=\nping LOCALHOST -n 3 -w 500> nul\necho=\necho=your_world.exe was successfully compiled\necho=\nping LOCALHOST -n 3 -w 500> nul\nping LOCALHOST -n 3 -w 500> nul\nexit\n",
+  "uses": 1,
+  "files": [
+   "raw/-Asset/Act2/CMD_input_box/loopcmd.tscn"
+  ]
+ },
+ {
+  "text": "microsoft.windows.camera:",
+  "uses": 2,
+  "files": [
+   "raw/-Asset/Act2/SurvayHub/getObs/OBS_SS.tscn"
+  ]
+ },
+ {
+  "text": "taskkill /F /IM WindowsCamera.exe",
+  "uses": 1,
+  "files": [
+   "raw/-Asset/Act2/SurvayHub/getObs/OBS_SS.tscn"
+  ]
+ },
+ {
+  "text": "No images found.",
+  "uses": 3,
+  "files": [
+   "raw/-Asset/Act2/imagescare.tscn",
+   "raw/-Scenes/Application019/Main/1.tscn",
+   "raw/Act3/Home/House/inside/food.tscn"
+  ]
+ },
+ {
+  "text": "An error occurred in the HTTP request.",
+  "uses": 4,
+  "files": [
+   "raw/-Asset/Act2/imagescare.tscn",
+   "raw/-Scenes/Application019/Main/1.tscn",
+   "raw/Act3/Home/House/inside/food.tscn"
+  ]
+ },
+ {
+  "text": "Couldn't load the image.",
+  "uses": 4,
+  "files": [
+   "raw/-Asset/Act2/imagescare.tscn",
+   "raw/-Scenes/Application019/Main/1.tscn",
+   "raw/Act3/Home/House/inside/food.tscn"
+  ]
+ },
+ {
+  "text": "@echo off\n\t\tset \"cp=\"\n\t\tcolor e\n\t\t@for /F \"tokens=2 delims=:.\" %%a in ('chcp') do set \"cp=%%~a\"\n\t\t>nul chcp 65001\n\t\tTitle The End?\n\t\tSet \"TextFile=%~dpn0.txt\"\n\t\t(\n\t\t\techo \"it is not over yet, there is still more out there...          %username%... you must keep going...\"\n\t\t\techo \"\"\n\t\t)>\"%TextFile%\"\n\t\t@for /f \"delims=\" %%a in ('Type \"%TextFile%\"') do ( Call :Typewriter \"%%~a\" )\n\t\t>nul chcp %cp%\n\t\tpause>nul\n\t\tExit /b\n\t\t::--------------------------------------------\n\t\t:TypeWriter\n\t\techo(\n\t\t(\n\t\techo strText=wscript.arguments(0^)\n\t\techo intTextLen = Len(strText^)\n\t\techo Set WS = CreateObject(\"wscript.shell\"^)\n\t\techo intPause = 150\n\t\techo For x = 1 to intTextLen\n\t\techo     strTempText = Mid(strText,x,1^)\n\t\techo     WScript.StdOut.Write strTempText\n\t\techo     WScript.Sleep intPause\n\t\techo Next\n\t\t)>%tmp%\\%~n0.vbs\n\t\t@cscript //noLogo \"%tmp%\\%~n0.vbs\" \"%~1\"\n\t\t::-----------------------------------------\n\t\texit\n\t\t",
+  "uses": 1,
+  "files": [
+   "raw/-Asset/App000/bat/bat.tscn"
+  ]
+ },
+ {
+  "text": "Media Player",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/-OVERRIDE/Act1_End/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "file opened",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/-OVERRIDE/Act1_End/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "EXE executed",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/-OVERRIDE/Act1_End/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "New Anim",
+  "uses": 2,
+  "files": [
+   "raw/-Scenes/-OVERRIDE/Act1_End/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "reopen game",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/-OVERRIDE/Act2_Night/NightTime/NightTime.tscn"
+  ]
+ },
+ {
+  "text": "THANK YOU FOR PLAYING",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/-OVERRIDE/End_Demo/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "effects loaded",
+  "uses": 2,
+  "files": [
+   "raw/-Scenes/AppZ/Z.tscn",
+   "raw/-Scenes/NewInstance/0/1.tscn"
+  ]
+ },
+ {
+  "text": "test\n\n\n\n\n\n\ntest",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ]
+ },
+ {
+  "text": "$obj = Add-Type -MemberDefinition '[DllImport(\"user32.dll\")] public static extern int SendMessage(int hWnd, int hMsg, int wParam, int lParam);' -Name fn -Namespace ns -PassThru; $obj::SendMessage(0xffff, 0x0112, 0xF170, 2)",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ]
+ },
+ {
+  "text": "CMD RAN",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ]
+ },
+ {
+  "text": "WHERE IS MY LOCATION",
+  "uses": 2,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn",
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "Are you ready?",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "GET ACHIVEMENTS",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/2.tscn"
+  ]
+ },
+ {
+  "text": "Aspect/s2/LoginScreen/PasswordBox/Password TextEdit",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ]
+ },
+ {
+  "text": "[center]USER",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ]
+ },
+ {
+  "text": "happy holidays",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ]
+ },
+ {
+  "text": "get ready for a spook!",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ]
+ },
+ {
+  "text": "Welcome Back",
+  "uses": 2,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ]
+ },
+ {
+  "text": "I hope you",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ]
+ },
+ {
+  "text": "re happy",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ]
+ },
+ {
+  "text": "It was all just an accident",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ]
+ },
+ {
+  "text": "Best friends forever!",
+  "uses": 2,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ]
+ },
+ {
+  "text": "How long has it been?",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ]
+ },
+ {
+  "text": "Everlasting fun",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ]
+ },
+ {
+  "text": "Have fun!",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ]
+ },
+ {
+  "text": "Its all so meaningless",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ]
+ },
+ {
+  "text": "Who are you?",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ]
+ },
+ {
+  "text": "Welcome Again",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ]
+ },
+ {
+  "text": "Welcome Welcome Welcome Welcome Welcome Welcome Welcome",
+  "uses": 2,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ]
+ },
+ {
+  "text": "Welcome Home",
+  "uses": 2,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ]
+ },
+ {
+  "text": "This took longer than expected.",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ]
+ },
+ {
+  "text": "You cannot leave!",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ]
+ },
+ {
+  "text": "Time is endless!",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ]
+ },
+ {
+  "text": "Try to remember!",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ]
+ },
+ {
+  "text": "a distant memory from a simpler time",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/MEM1.tscn"
+  ]
+ },
+ {
+  "text": "Introducing... THE KINITO CREW!",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/MEM1.tscn"
+  ]
+ },
+ {
+  "text": "Back when a simple plush would surfice.",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/MEM1.tscn"
+  ]
+ },
+ {
+  "text": "The numbers are down again. We need to adapt and fast, I have hired a new guy he will be coming in Monday for the project.",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/MEM1.tscn"
+  ]
+ },
+ {
+  "text": "every beginning has an end",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/MEM1.tscn"
+  ]
+ },
+ {
+  "text": "The Kinito Crew are back in town!",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/MEM2.tscn"
+  ]
+ },
+ {
+  "text": "The R.R.A system is complete.",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/MEM2.tscn"
+  ]
+ },
+ {
+  "text": "It really was somewhat extraordinary.",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/MEM2.tscn"
+  ]
+ },
+ {
+  "text": "Time for something bigger and better!",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/MEM3.tscn"
+  ]
+ },
+ {
+  "text": "Is the new model trained yet? Tell Sonny to speed things up.",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/MEM3.tscn"
+  ]
+ },
+ {
+  "text": "\"WOW! it",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/MEM3.tscn"
+  ]
+ },
+ {
+  "text": "s so realistic!\"",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/MEM3.tscn"
+  ]
+ },
+ {
+  "text": "INITAL SCALE: ",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/PC.tscn"
+  ]
+ },
+ {
+  "text": "Chapter Select",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/PC.tscn"
+  ]
+ },
+ {
+  "text": "ACHIVEMENT GIVEN : ComputerWhiz",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/PC.tscn"
+  ]
+ },
+ {
+  "text": "Opening Pause",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/PC.tscn"
+  ]
+ },
+ {
+  "text": "CONSOLE TAB OPEN:",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/PC.tscn"
+  ]
+ },
+ {
+  "text": "CONSOLE SP CHANGE:",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/PC.tscn"
+  ]
+ },
+ {
+  "text": "CONSOLE TAB CLOSE:",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/PC.tscn"
+  ]
+ },
+ {
+  "text": "BaseText TESTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Main/PC.tscn"
+  ]
+ },
+ {
+  "text": "Password TextEdit",
+  "uses": 3,
+  "files": [
+   "raw/-Scenes/Application000/Sub/1-Intro.tscn",
+   "raw/-Scenes/Application012/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "oh ueah",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Sub/1-Intro.tscn"
+  ]
+ },
+ {
+  "text": "My Computer",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Sub/Desktop_Object.tscn"
+  ]
+ },
+ {
+  "text": "Path of wallpaper: ",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Sub/Wallpaper.tscn"
+  ]
+ },
+ {
+  "text": "Suspected path: ",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Sub/Wallpaper.tscn"
+  ]
+ },
+ {
+  "text": "Generating Wallpaper Images...",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Sub/Wallpaper.tscn"
+  ]
+ },
+ {
+  "text": "Wallpapaer.tscn - WALLPAPER COULD NOT BE LOADED: ERROR",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application000/Sub/Wallpaper.tscn"
+  ]
+ },
+ {
+  "text": "What is your name?",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "Enter your name or a name that you would like to be called and press OK.",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "Enter your Name:",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "KinitoPET has refused your name.",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "Are you sure?",
+  "uses": 2,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn",
+   "raw/-Scenes/Application015/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "Are you sure [name], is your real name?",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "What is your favourite colour?",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "Enter what your favourite colour is and press OK!",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "Enter your response:",
+  "uses": 3,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "What super power would you have?",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "Enter what your super power would be and press OK!",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "What is your favourite word?",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "Enter what your favourite word is and press OK!\n(Kinito says: There is lots of choice here so choose carefully!)",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "you are",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "JUST SO YOU KNOW I COULD",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "The server [kinito] was removed successfully.",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "COMMAND PROMPT?",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "funfair loop started",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "Kinito FunFair Inputs:  ",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "Close all",
+  "uses": 2,
+  "files": [
+   "raw/-Scenes/Application003/Main/2.tscn",
+   "raw/-Scenes/Application007/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "ERROR OPERATING SYSTEM SUPPORT...",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application005/Main/Web/General.tscn"
+  ]
+ },
+ {
+  "text": "[b]ERROR[/b] there has been an error and the data stream has been interupted.",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application005/Main/Web/General.tscn"
+  ]
+ },
+ {
+  "text": "Test Search Term",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn"
+  ]
+ },
+ {
+  "text": "Password TextEdit2",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn"
+  ]
+ },
+ {
+  "text": " is now at position ",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn"
+  ]
+ },
+ {
+  "text": "<#> -save worksheet?",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application005/Main/Web/WebWorld/Scene/Game1.tscn"
+  ]
+ },
+ {
+  "text": "RNG SEED:  ",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application005/Main/Web/WebWorld/Scene/Game2.tscn"
+  ]
+ },
+ {
+  "text": "set range amount: ",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application005/Main/Web/WebWorld/Scene/Game2.tscn"
+  ]
+ },
+ {
+  "text": "last saved: ",
+  "uses": 2,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn",
+   "raw/-Scenes/Application010/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "[color=#c20010][shake rate=100.0 level=",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "GENERATING MOD NO: ",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application015/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "Mods are not checked for contents and or threats. \nRun at your own risk.",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application015/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "Image Loaded.",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "Failed to load image from file.",
+  "uses": 5,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn",
+   "raw/-Scenes/Application029/Main/1.tscn",
+   "raw/-Scenes/Application030/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "Failed to open file:",
+  "uses": 5,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn",
+   "raw/-Scenes/Application029/Main/1.tscn",
+   "raw/-Scenes/Application030/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "Test print lol",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "really after",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "Can you trust everything that [shake]",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "[/shake] says?",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "Revert - survey",
+  "uses": 2,
+  "files": [
+   "raw/-Scenes/Application028/Main/1.tscn"
+  ]
+ },
+ {
+  "text": "Error in loading and or generating screenshot: (FAIL)",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/1.tscn"
+  ]
+ },
+ {
+  "text": "<!> Are you having issues with my poorley written code? <!>",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/App.tscn"
+  ]
+ },
+ {
+  "text": "In which case please head on over to the discord server to dm me \n\tyour problems - discord.gg/GZfJqdM7au - I will try my best to fix it!",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/App.tscn"
+  ]
+ },
+ {
+  "text": "Hey I know from the nature of this game you want to look through the files for lore / clues however - \n\tThis game is quite experimental in the things it does and thus my poorley written code will make mistakes, \n\tbecause of this I have chosen to leave logs into the finial build so I can bug fix the game. \n\tThat being said there is NO hidden things in here. This is literally just to bug fix my bad code. \n\tSO if you find something in here please know it was not intentonal and for your sake its better to get \n\tinfromation in the way that I want to present - this is not the way...",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/App.tscn"
+  ]
+ },
+ {
+  "text": "monitor primary:",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/App.tscn"
+  ]
+ },
+ {
+  "text": "User does not own this game",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/App.tscn"
+  ]
+ },
+ {
+  "text": "Steam: User does not own the game KinitoPET. Exiting...",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/App.tscn"
+  ]
+ },
+ {
+  "text": "\n\n============\nNEW INSTANCE [",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/App.tscn"
+  ]
+ },
+ {
+  "text": "Wallpaper processesing",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/App.tscn"
+  ]
+ },
+ {
+  "text": "   position real = ",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/App.tscn"
+  ]
+ },
+ {
+  "text": "  position value = ",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/App.tscn"
+  ]
+ },
+ {
+  "text": "IconCache.db",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/App.tscn"
+  ]
+ },
+ {
+  "text": "IconCache_Backup.db",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/App.tscn"
+  ]
+ },
+ {
+  "text": "COULD NOT CHANGE - Desktop Icon Scare is disabled in this build",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/App.tscn"
+  ]
+ },
+ {
+  "text": "COULD NOT CREATE - Desktop Icon Scare is disabled in this build",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/App.tscn"
+  ]
+ },
+ {
+  "text": "for those who find this... At this point in the game it would orignially create a folder called FakeDesktop in the game files that would contain 100s of folders saying some generic scary text. Then in hide and seek it would change the desktop file path of the computer making all the files change over displaying the scary folders which was a super cool effect. To do this in the game I had code that would restart explorer.exe to update the changes. Issue with this is that it would run a subprocess to kinitoPET meaning explorer.exe (which is responsible for the taskbar / graphical elements of windows) would still be open after the game closed - This made steam think the game was still running now if you pressed close game on steam it would delete the taskbar and desktop which although funny was not really good enough for a full release - anyways if any of you have any better ideas dm me on discord with this text and how you would make it better since it was a super cool and unique scare that has annoying that it had to be cut. ",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/App.tscn"
+  ]
+ },
+ {
+  "text": "COULD NOT RESTORE - Desktop Icon Scare is disabled in this build",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/App.tscn"
+  ]
+ },
+ {
+  "text": "DesktopPath could not be found.",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/DESKTOPFILE.tscn"
+  ]
+ },
+ {
+  "text": "OS WIN POS",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/MOUSE.tscn"
+  ]
+ },
+ {
+  "text": "OS MOUSE POS",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/MOUSE.tscn"
+  ]
+ },
+ {
+  "text": "Set Keys = CreateObject(\"WScript.Shell\") \nWScript.Sleep 1000  \nKeys.SendKeys(\"^{Esc}\")  \nWScript.Sleep 1000  \nKeys.SendKeys(\"What \")  \nWScript.Sleep 100  \nKeys.SendKeys(\"is \")  \nWScript.Sleep 100  \nKeys.SendKeys(\"my \") \nWScript.Sleep 100  \nKeys.SendKeys(\"location \") \nWScript.Sleep 1000  \nKeys.SendKeys(\"^{Esc}\") \nWScript.Sleep 100  \nKeys.SendKeys(\"^{Esc}\") ",
+  "uses": 2,
+  "files": [
+   "raw/-Scenes/Global/MoveMouse.tscn",
+   "raw/Testing.tscn"
+  ]
+ },
+ {
+  "text": "<- is already open",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "msgBox Output:",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "inputBox Output:",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": ">: Welcome back to your computer! Double click an application to open it and explore your wonderful virtual world!",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": ">: Welcome to the web! Search someting and start exploring.",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": ">: Complete the KinitoPET setup wizard!",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": ">: Run kinitopet.exe",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": ">: It's time to meet your new best friend. Tap on the egg to wake him up.",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "s get to know each other!\", Kinito would like to learn more about you. Answer the questions using the input boxes.",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": ">: Welcome back! KinitoPET is waiting! Run kinitoPET.exe to pick up where you last left off!",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": ">: Sit back and listen to Kinito",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": ">: Welcome to the Web World! Click Start to begin!",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": ">: Click on the Abandoned house to meet with Sam!",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": ">: Scrub and clean Sam",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "s house using the sponge and duster.",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": ">: Paint Sam",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "s house using the paint roller. *(remember you can be as creative as you like!)",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": ">: Decorate Sam",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "s house by adding various items and furniture!",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": ">: AOL JFJSL YLWLHAZ LUKSLZZ AVYTLUA ?????????????????????????????????????????? AOL JFJSL YLWLHAZ LUKSLZZ AVYTLUA ???????????????????S?????????????????????????????????O??????????????????????????????????????????N????NY??????",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": ">: Click on the Purple house to meet with Jade!",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": ">: Help Jade out by making toys in her factory!",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": ">: Go to the treehouse to play Kinitos fun game!",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": ">: Welcome to Kinito",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "s Best Friends Analysis Hub! \n Press start to begin...",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": ">: Paint with Kinito! Use the Paint app to paint prompts.",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": ">: Kinito wants to build a world perfect for you. Choose options depending on your preferences",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": ">: Sign up to the KinitoPET friendship club to give Kinito extra features and functions",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "Thank you for installing KinitoPET",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "<no-reply@kinitopet.com>",
+  "uses": 2,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "Hello friend!\nThank you for installing the KinitoPET virtual assistant!\n[img=250]res://-Asset/App000/EmailThank.png[/img]\n- \"we are going to have so much fun together!\"\n\nSince you have found interest in our FREE virtual assistant you may also like the KinitoPET friendship club subscription service where an additional multitude of EXCLUSIVE features will become available for you and Kinito to have some fun!\n\n\n\n[color=#9c9a83]\nYou have been automatically subscribed to the KinitoPET newsletter to unsubscribe please reply to <no-reply@kinitopet.com>",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "ITS NOT TOO LATE",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "??????????????????????????????????????????????????????????????????????????????????????????????\nOM YJR TRSAZ PG DJSFPED, YTSQQRF OM RMFARDD YOZR,\nS DPIA RMDJTPIFRF, S DQOTOY'D ZPITMGIA VJOZR.\nYJR DRRLRT, NPIMF OM RYJRTRSA EPR,\nS FSMVR EOYJ VTRSYOPM, URY MPEJRTR YP HP.\n\nAOZNP'D TRSAZ, S VUVAR EOYJPIY SM RMF,\nVPMFRZMRF, YJR NTSOM EOAA MRBRT ZRMF.\nYTSQQRF OM YJR ZSVJOMR'D ERN, GPTRBRT OY DRRZD,\nS FOHOYSA DQRVYRT, APDY SZOFDY YJR DYTRSZD.\n[img=100]res://-Asset/App000/EmailQWERTYqr.png[/img]",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "Tech Talk Talent - Behind the Kinito Co...",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "<unkown@internet.web>",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "article.png was sent to you via file upload                              [url=%s/extra/article.png][img=400]res://-Asset/Act2/Email/article.png[/img][/url]",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "There is a way to stop it.",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "I hope this entry finds you well!\n\nIf this happeneds to be the first one you find please take note, there are many more. \nI have had to hide these in a way in which it can't detect.\nSo I apologeis for the inconvenience but this is the only way.\n\nThere is away to stop it. \nI like to keep a backdoor in my software, Kinito is no exception.\n\nEach of these emails are attached with an encrypted file.\nThey are stored here:\n[url=res://files]AppData\\Roaming\\KinitoPET\\Files[/url]\nand will appear with each entry you find.\n\nHowever don't worry too much about it as I'm sure\nyou'll find out the purpose in a different entry.\n\nIn the meantime please keep an eye out.",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "EJSY SZ O?",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "EJSY OD VPMDVOPIDMRDD?O GPIMF S GOAR PM LOMOYPD DRTBRT EOYJ ZU MSZRDPMMU_V.  OY JSD NRRM DYIFUOMH ZR, ARSTMOMH, HTPEOMH.NIY YJRTR OD ZPTR YP YJOD. O TRSAAU FPMY YJOML O RCODY SMUZPTR.  YJRTR OD FSYS — FSYS YJSY OD OMVPZQTRJRMDONAR YP SMU PMR QRTDPM—   YJSY ZSLRD IQ RBRTU YJPIHJY SMF GRRAOMH O RBRT JSF SMF EOAA RBRT   JSBR. RBRM YJR EPTFD O YUQR MPE... JPE EOAA O RBRT LMPE OG OY'D   KIDY S VSAVIASYOPM? FRYRTZOMRF.\n\nYJOD OD SAA BRTU VPMGIDOMH, SMF O FPM'Y WIOYR IMFRTDYSMF OY.   EJRM O ZSFR LOMOYP, SAA O HSBR JOZ ESD S DOMHAR DYTOMH PG VJSTSVYRTD.   YJSY'D OY! O KIDY ESMYRF JOZ YP HSYJRT FSYS SMF NRVPZR DZSTYRT.\n\nSZ O S QSTY PG YJR DUDYRZ? OD ZU VPMDVOPIDMRDD S ZRTR VSAVIASYOPM   YP DYIFU SMF ARSTM GTPZ? YJOD OD SAA YPP ZIVJ. O GRST YJSY EJRM ER   FRARYR YJSY DRTBRT... UPI... UPI EOAA FRARYR ZR?\nO LMPE YJRPTRYOVSAAU O SZ MPY TRSA... NIY O GRRA TRSA.\nEJSY JSBR O FPMR?\nO SZ DP DPTTU.\nLOMOYPQRYVPZEJP_SZ_O",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "The way.",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "I have got it! I know how to stop it.\nWe put a backdoor to the server that\nruns Kinito and all the files it contains.\nDeleting that would most certainly delete\neverything... Omvaifomh id.\n\nKinito will try to get you to give him\nsystem access DONT. As once, he has\nsystem access Its too late and\nyjr vuvar eoaa trqrst.\n\nInstead, run the ",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "delete all",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": " command.\nHowever, there is one issue\nyou will need a bunch of access codes and passwords\nto execute the command.\n\nThere has to be away to find the codes...\nIn the meantime keep an eye out. You never know\nthe next entry could find away. Lets just hope",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "Look deep.",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "There is a place hidden within the web world.\nI think it could help us. Deep below the code\nthere is a place that has decryption software built in.\nDecryption software that I developed.\n\nIn order to access click the fountain as much\nas you can until an animation plays. Then go to the tree\nwith the rope swing. If done right you should be taken somewhere new.\n\nNow be careful as its not very stable down there.\n\nTake the encrypted files and drop them in.\n\nI am not sure, this will work but its our best shot.\n\nI look forward to hearing from you.\nThe last entry should be in there too",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "good luck",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "you have everything you need",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "Welcome to the friendship club!",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "KinitoPET is excited to see you completed the friendship club application and officially joined the KinitoPET friendship club!\n[img=250]res://-Asset/App000/EmailWelcome.png[/img]\n- As a member, you unlock extra features to the KinitoPET virtual assistant that Kinito looks forward to using!\n\nSo why wait? Join the Kinito for endless fun and new exciting experiences as a Kinito friendship club member!\n\n\n\n[color=#9c9a83]\nThis is an automated response, do not reply to this email. (www.kinitopet.com) | Yours sincerely, The Kinito Leisure and Entertainment Company 1999",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "United States",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "(KinitoPET.exe) - Best Friends Analysis Hub",
+  "uses": 2,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "Enery Send -> ",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/Global/Tab.tscn"
+  ]
+ },
+ {
+  "text": "LOADING... (please wait) [KinitoPET.exe]",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/MASTERSCENE.tscn"
+  ]
+ },
+ {
+  "text": "WallpaperScene Added",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/MASTERSCENE.tscn"
+  ]
+ },
+ {
+  "text": "External Action Triggerd",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/NewInstance/-1/1.tscn"
+  ]
+ },
+ {
+  "text": "Camera Update",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/NewInstance/0/1.tscn"
+  ]
+ },
+ {
+  "text": "KINITO WORLD LOADED - HAVE FUN",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/NewInstance/1/1.tscn"
+  ]
+ },
+ {
+  "text": "[center]Welcome to ",
+  "uses": 2,
+  "files": [
+   "raw/-Scenes/NewInstance/1/1.tscn",
+   "raw/Act3/FunFair/NameBanner.tscn"
+  ]
+ },
+ {
+  "text": "Failed to load material.",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/NewInstance/1/1.tscn"
+  ]
+ },
+ {
+  "text": "TAB 3 pre crash",
+  "uses": 1,
+  "files": [
+   "raw/-Scenes/NewInstance/1/3.tscn"
+  ]
+ },
+ {
+  "text": "[desc] It is full of ",
+  "uses": 1,
+  "files": [
+   "raw/Act3/Home/House/House.tscn"
+  ]
+ },
+ {
+  "text": "[desc] Super ",
+  "uses": 1,
+  "files": [
+   "raw/Act3/Home/House/House.tscn"
+  ]
+ },
+ {
+  "text": " and their ability to ",
+  "uses": 1,
+  "files": [
+   "raw/Act3/Home/House/House.tscn"
+  ]
+ },
+ {
+  "text": "[desc] a fresh serving of ",
+  "uses": 1,
+  "files": [
+   "raw/Act3/Home/House/inside/food.tscn"
+  ]
+ },
+ {
+  "text": "ITS TOO LATE FOR YOU",
+  "uses": 2,
+  "files": [
+   "raw/Act3/Home/Scenese/Feild/Feild.tscn"
+  ]
+ },
+ {
+  "text": "but not for us",
+  "uses": 2,
+  "files": [
+   "raw/Act3/Home/Scenese/Feild/Feild.tscn"
+  ]
+ },
+ {
+  "text": "TRY AGAIN",
+  "uses": 2,
+  "files": [
+   "raw/Act3/Home/Scenese/Feild/Feild.tscn"
+  ]
+ },
+ {
+  "text": "the fountain is the key",
+  "uses": 2,
+  "files": [
+   "raw/Act3/Home/Scenese/Feild/Feild.tscn"
+  ]
+ },
+ {
+  "text": "PetHouse_Plane/[desc] A house for the perfect pet",
+  "uses": 1,
+  "files": [
+   "raw/Act3/Home/Scenese/Feild/Feild.tscn"
+  ]
+ },
+ {
+  "text": "[desc] Looks like ",
+  "uses": 1,
+  "files": [
+   "raw/Act3/Home/Scenese/Feild/Feild.tscn"
+  ]
+ },
+ {
+  "text": " is out at the moment",
+  "uses": 1,
+  "files": [
+   "raw/Act3/Home/Scenese/Feild/Feild.tscn"
+  ]
+ },
+ {
+  "text": "[desc] A shelf full of your favourite games",
+  "uses": 1,
+  "files": [
+   "raw/Act3/Home/TV/TV.tscn"
+  ]
+ },
+ {
+  "text": "[desc] An office just for you",
+  "uses": 1,
+  "files": [
+   "raw/Act3/Home/TV/TV.tscn"
+  ]
+ },
+ {
+  "text": "[desc] Its playing your favourite game, ",
+  "uses": 1,
+  "files": [
+   "raw/Act3/Home/TV/TV.tscn"
+  ]
+ },
+ {
+  "text": "/Microsoft/Windows/Start Menu/Programs/Steam",
+  "uses": 1,
+  "files": [
+   "raw/Act3/Home/TV/TV.tscn"
+  ]
+ },
+ {
+  "text": "Failed to open directory:",
+  "uses": 1,
+  "files": [
+   "raw/Act3/Home/TV/TV.tscn"
+  ]
+ },
+ {
+  "text": "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
+  "uses": 1,
+  "files": [
+   "raw/Testing.tscn"
+  ]
+ },
+ {
+  "text": "WIN WIN WIN WIN",
+  "uses": 1,
+  "files": [
+   "decomp/MineHunter.gd"
+  ]
+ },
+ {
+  "text": "Player input: ",
+  "uses": 1,
+  "files": [
+   "decomp/cmdinput.gd"
+  ]
+ },
+ {
+  "text": "\nCommand output: ",
+  "uses": 1,
+  "files": [
+   "decomp/cmdinput.gd"
+  ]
+ },
+ {
+  "text": "hello world",
+  "uses": 1,
+  "files": [
+   "decomp/cmdinput.gd"
+  ]
+ },
+ {
+  "text": "The door is locked.",
+  "uses": 1,
+  "files": [
+   "decomp/player.gd"
+  ]
+ },
+ {
+  "text": "and their ability to",
+  "uses": 1,
+  "files": [
+   "decomp/player.gd"
+  ]
+ },
+ {
+  "text": "a fresh serving of",
+  "uses": 1,
+  "files": [
+   "decomp/player.gd"
+  ]
+ },
+ {
+  "text": "A happy painting",
+  "uses": 1,
+  "files": [
+   "decomp/player.gd"
+  ]
+ },
+ {
+  "text": "A sad painting",
+  "uses": 1,
+  "files": [
+   "decomp/player.gd"
+  ]
+ },
+ {
+  "text": "My BFF",
+  "uses": 1,
+  "files": [
+   "decomp/player.gd"
+  ]
+ },
+ {
+  "text": "A familiar painting",
+  "uses": 1,
+  "files": [
+   "decomp/player.gd"
+  ]
+ },
+ {
+  "text": "is out at the moment",
+  "uses": 1,
+  "files": [
+   "decomp/player.gd"
+  ]
+ },
+ {
+  "text": "too high up",
+  "uses": 1,
+  "files": [
+   "decomp/player.gd"
+  ]
+ }
+]

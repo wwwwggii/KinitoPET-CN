@@ -1,0 +1,812 @@
+[
+ {
+  "id": "s0143",
+  "lines": 4,
+  "len": 73,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Hey! What are you doing?\nI promise the web world\nis more fun then games!\n"
+ },
+ {
+  "id": "s0405",
+  "lines": 5,
+  "len": 73,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "That way, I could know \nmore about you. \n\nAnd become the \nperfect friend!"
+ },
+ {
+  "id": "s0409",
+  "lines": 4,
+  "len": 73,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Moving on from that, \nI think I should tell you\na little about my self!\n "
+ },
+ {
+  "id": "s0414",
+  "lines": 4,
+  "len": 73,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Hey! That's the colour of me!\nI can tell that we are\ngoing to get along!\n"
+ },
+ {
+  "id": "s0482",
+  "lines": 4,
+  "len": 73,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Well [wave]Hello[/wave] there!\nThis is [b]my[/b] pal Sam! \nSay 'hi' Sam.\n"
+ },
+ {
+  "id": "s0526",
+  "lines": 5,
+  "len": 73,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "It seems that our \nlast session was cut  \nprematurely. \nBut don't worry!\n"
+ },
+ {
+  "id": "s0571",
+  "lines": 5,
+  "len": 73,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I'm not really sure\nhow the colour blue\nexpresses happiness,  \nbut sure!\n"
+ },
+ {
+  "id": "s0574",
+  "lines": 5,
+  "len": 73,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I'm not really sure\nhow the colour grey\nexpresses happiness,  \nbut sure!\n"
+ },
+ {
+  "id": "s0599",
+  "lines": 5,
+  "len": 73,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I feel like these \nexercises are really   \nbringing us \ncloser together!\n"
+ },
+ {
+  "id": "s0154",
+  "lines": 5,
+  "len": 74,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Are you playing \nMine Sweeper? \nWhy! There is so much\nfun to be had here!\n"
+ },
+ {
+  "id": "s0181",
+  "lines": 5,
+  "len": 74,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Hey! It seems \nlike you made a \nmistake when filling   \nout your address!\n"
+ },
+ {
+  "id": "s0404",
+  "lines": 4,
+  "len": 74,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "If I could have any super \npower, I would want to \nbe able to read minds!\n"
+ },
+ {
+  "id": "s0421",
+  "lines": 4,
+  "len": 74,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I'm Kinito, and I will be your \nvery own super-duper \ncomputer companion!\n"
+ },
+ {
+  "id": "s0536",
+  "lines": 4,
+  "len": 74,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "And that concludes\nthe first section of the\nbest friends analysis hub!   \n"
+ },
+ {
+  "id": "s0540",
+  "lines": 4,
+  "len": 74,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "To answer my question,\nsimply click on one of the  \noptions listed below!\n"
+ },
+ {
+  "id": "s0570",
+  "lines": 5,
+  "len": 74,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I'm not really sure\nhow the colour black\nexpresses happiness,  \nbut sure!\n"
+ },
+ {
+  "id": "s0572",
+  "lines": 5,
+  "len": 74,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I'm not really sure\nhow the colour brown\nexpresses happiness,  \nbut sure!\n"
+ },
+ {
+  "id": "s0189",
+  "lines": 5,
+  "len": 75,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I will now just \nsend this over to  \nthe server, so it \ncan register you. \n"
+ },
+ {
+  "id": "s0431",
+  "lines": 4,
+  "len": 75,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I can tell that we are \ngoing to have a very,\n[b]VERY[/b] long friendship!\n"
+ },
+ {
+  "id": "s0620",
+  "lines": 4,
+  "len": 75,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Or in a [wave]field.[/wave] \nWith flowing grass and  \na comforting breeze!\n"
+ },
+ {
+  "id": "s0192",
+  "lines": 6,
+  "len": 76,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "However before   \nwe do that, you \njust need to \ndo one tiny \nthing for me.\n"
+ },
+ {
+  "id": "s0239",
+  "lines": 5,
+  "len": 76,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "We wouldn't want \nanything to take \nyour attention away   \nfrom my program!\n"
+ },
+ {
+  "id": "s0383",
+  "lines": 4,
+  "len": 76,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "To tell me information,\nsimply type your input  \nin the box and press OK!  \n"
+ },
+ {
+  "id": "s0619",
+  "lines": 4,
+  "len": 76,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "In a [wave]forest.[/wave] \nWith super tall trees \nand a cozy atmosphere!   \n"
+ },
+ {
+  "id": "s0642",
+  "lines": 5,
+  "len": 76,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "If you could only \neat one food for \nthe rest of time, \nwhat would it be?  \n"
+ },
+ {
+  "id": "s0175",
+  "lines": 5,
+  "len": 77,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "However, I \nalready filled out \nyour first one since \nI knew that already!  \n"
+ },
+ {
+  "id": "s0194",
+  "lines": 5,
+  "len": 78,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "It will allow me\nto get the most \nuse out of all these   \nwonderful features!\n"
+ },
+ {
+  "id": "s0235",
+  "lines": 6,
+  "len": 78,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "While you were \ngone, I have been  \ncreating my own \nlittle program \nfor you!\n"
+ },
+ {
+  "id": "s0284",
+  "lines": 5,
+  "len": 78,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "And if you ever\nget bored of this\nworld, I can always    \ngenerate a new one.\n"
+ },
+ {
+  "id": "s0492",
+  "lines": 5,
+  "len": 78,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Thank you for \nhelping out Sam!\nIf you like, you can print    \nout your work.\n"
+ },
+ {
+  "id": "s0567",
+  "lines": 4,
+  "len": 78,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "And might I just add, \nyou were superfast with \nanswering those questions!   \n"
+ },
+ {
+  "id": "s0652",
+  "lines": 5,
+  "len": 78,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "As you have been \nwatching me I have \ngrown curious to   \nwhat you look like.\n"
+ },
+ {
+  "id": "s0144",
+  "lines": 6,
+  "len": 79,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I am trying to ask you\na question! \n\nNow's not the time to\nbe reading email's!\n"
+ },
+ {
+  "id": "s0543",
+  "lines": 5,
+  "len": 79,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Okay! Next question,    \n\nWould you say you have \nenjoyed using KinitoPET?    \n"
+ },
+ {
+  "id": "s0645",
+  "lines": 5,
+  "len": 79,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "[wave]Oh dear![/wave] \nThat's not right!   \nI am super sorry \nabout all that. \n"
+ },
+ {
+  "id": "s0647",
+  "lines": 5,
+  "len": 79,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Oh well! I think it's \nbest if we just leave  \nthese painting \ntasks for now..\n"
+ },
+ {
+  "id": "s0147",
+  "lines": 5,
+  "len": 80,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Hey! Now's not the\ntime to be playing\ngames! I am trying\nto ask you a question.\n"
+ },
+ {
+  "id": "s0541",
+  "lines": 4,
+  "len": 80,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "That's a shame! \nBut don't worry, as I'll make\nit my mission to change that!   \n"
+ },
+ {
+  "id": "s0178",
+  "lines": 5,
+  "len": 81,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "woah! You didn't \ntell me it was your\nbirthday! In which\ncase happy birthday!   \n"
+ },
+ {
+  "id": "s0283",
+  "lines": 5,
+  "len": 81,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "However, I really \ntried to do what I \ncould, with the added  \nprocessing power!\n"
+ },
+ {
+  "id": "s0436",
+  "lines": 6,
+  "len": 81,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Oh That's right I was \njust about to tell \nyou what I can do!..\n\nIn that case:\n  "
+ },
+ {
+  "id": "s0449",
+  "lines": 4,
+  "len": 81,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I have made something\n[b]VERY[/b] special for you but\nI just need to load it up!\n"
+ },
+ {
+  "id": "s0601",
+  "lines": 4,
+  "len": 81,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Okay, For this next section\nI am going to get you to\npaint me some pictures!    \n"
+ },
+ {
+  "id": "s0160",
+  "lines": 4,
+  "len": 82,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I wanted to give \nyou free access \nto the [wave]KinitoPET \nfriendship club![/wave]"
+ },
+ {
+  "id": "s0172",
+  "lines": 6,
+  "len": 82,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Amazing! \nNow, you will \nneed to fill out \nyour details to a \nmembership form.   \n"
+ },
+ {
+  "id": "s0231",
+  "lines": 5,
+  "len": 82,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Ah, that's right! \nYou just signed\nup for the KinitoPET \nfriendship club! and-   \n"
+ },
+ {
+  "id": "s0424",
+  "lines": 4,
+  "len": 83,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Speaking of stories,\nI have just finished writing one,\nthat I had started earlier.\n"
+ },
+ {
+  "id": "s0596",
+  "lines": 6,
+  "len": 83,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Huh.. That doesn't\nlook very much like me. \n\nOh well, you can \nalways practice!   \n"
+ },
+ {
+  "id": "s0633",
+  "lines": 5,
+  "len": 83,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I sometimes wonder \nwhat it would feel \nlike to be out in that   \norange landscape\n"
+ },
+ {
+  "id": "s0649",
+  "lines": 5,
+  "len": 83,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Built just for you! \nI really want to know  \nwhat your ideal \nconditions would be!\n"
+ },
+ {
+  "id": "s0260",
+  "lines": 5,
+  "len": 84,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I have also added\nthe ability to zoom, \nusing the right mouse   \nbutton and scroll.\n"
+ },
+ {
+  "id": "s0672",
+  "lines": 5,
+  "len": 84,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Moving on, I want \nto go a little off \nscript, and ask some\nof my own questions.   \n"
+ },
+ {
+  "id": "s0155",
+  "lines": 5,
+  "len": 85,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Your art is really\namazing and all, \nhowever we are in the\nmiddle of something here!\n"
+ },
+ {
+  "id": "s0605",
+  "lines": 5,
+  "len": 86,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "you don't seem to \nbe doing anything,   \nif you're done you \ncan press [b]Finish[/b]!\n"
+ },
+ {
+  "id": "s0236",
+  "lines": 5,
+  "len": 87,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Ill start booting it\nup now, but it will  \ntake a short while\nto compile all \nthe code!"
+ },
+ {
+  "id": "s0412",
+  "lines": 5,
+  "len": 87,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Magenta? This colour is\nbasically the same colour\nas me! I'll take it as\na compliment.\n"
+ },
+ {
+  "id": "s0487",
+  "lines": 2,
+  "len": 87,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": " [shake rate=40.0 level=20]WHY ARE YOU DOING THAT[/shake][shake rate=40.0 level=5]    \n"
+ },
+ {
+  "id": "s0138",
+  "lines": 6,
+  "len": 88,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Anyways. \nWe best be getting\nback on track since \nwe are in the middle   \nof something!\n"
+ },
+ {
+  "id": "s0488",
+  "lines": 4,
+  "len": 88,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "We are in the middle\nof a really [tornado radius=3.0 freq=1.0]fun[/tornado] game \nhere!\n"
+ },
+ {
+  "id": "s0545",
+  "lines": 5,
+  "len": 88,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "As these questions will   \nallow me to learn and\nadapt making your \nexperience better! \n"
+ },
+ {
+  "id": "s0674",
+  "lines": 4,
+  "len": 88,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Whenever you're done reading   \nthe character descriptions, \njust press start to begin!\n"
+ },
+ {
+  "id": "s0485",
+  "lines": 5,
+  "len": 89,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Well, you heard him!\nWhile you get on with that, \nI will be here writing\nmy next book!  \n"
+ },
+ {
+  "id": "s0507",
+  "lines": 5,
+  "len": 89,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "That sounds like fun! \nAs you do that I am going  \nto be getting some \nmuch-needed rest!\n"
+ },
+ {
+  "id": "s0597",
+  "lines": 6,
+  "len": 90,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "This one might be \na little tricky, Task 4\n\nPaint me a picture that   \nrepresents you.   \n"
+ },
+ {
+  "id": "s0442",
+  "lines": 6,
+  "len": 91,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "However, now Kinito \nhad all these new tips  \n\nand yet no friend to \nshare his new tricks!\n"
+ },
+ {
+  "id": "s0461",
+  "lines": 5,
+  "len": 91,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "An amazing place where\nyou can play games, learn\nand most importantly\nmeet all of my pals!\n"
+ },
+ {
+  "id": "s0497",
+  "lines": 4,
+  "len": 91,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Next I think I should \nintroduce you to my other\nfriend [wave]Jade the Jellyfish![/wave]  \n"
+ },
+ {
+  "id": "s0561",
+  "lines": 4,
+  "len": 91,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Oh okay, that's a shame. \nHowever, As your best friend \nI'll make sure to change that!    \n"
+ },
+ {
+  "id": "s0511",
+  "lines": 5,
+  "len": 92,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I'll tell you what. \nAs a treat for helping\nme and my friends out\nI'll give you a fun game!\n"
+ },
+ {
+  "id": "s0579",
+  "lines": 5,
+  "len": 92,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Wow! What a nice painting.   \nThe use of tan really \nexpresses the happiness \nof the image!\n"
+ },
+ {
+  "id": "s0576",
+  "lines": 5,
+  "len": 93,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Wow! What a nice painting.   \nThe use of pink really \nexpresses the happiness \nof the image!\n"
+ },
+ {
+  "id": "s0437",
+  "lines": 6,
+  "len": 94,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Kinito was home when a \npackage came to the door.  \n\nBut who was it from \nand who was it for?\n"
+ },
+ {
+  "id": "s0573",
+  "lines": 5,
+  "len": 94,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Wow! What a nice painting.   \nThe use of green really \nexpresses the happiness \nof the image!\n"
+ },
+ {
+  "id": "s0580",
+  "lines": 5,
+  "len": 94,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Wow! What a nice painting.   \nThe use of white really \nexpresses the happiness \nof the image!\n"
+ },
+ {
+  "id": "s0575",
+  "lines": 5,
+  "len": 95,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Wow! What a nice painting.   \nThe use of orange really \nexpresses the happiness \nof the image!\n"
+ },
+ {
+  "id": "s0577",
+  "lines": 5,
+  "len": 95,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Wow! What a nice painting.   \nThe use of purple really \nexpresses the happiness \nof the image!\n"
+ },
+ {
+  "id": "s0581",
+  "lines": 5,
+  "len": 95,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Wow! What a nice painting.   \nThe use of yellow really \nexpresses the happiness \nof the image!\n"
+ },
+ {
+  "id": "s0644",
+  "lines": 5,
+  "len": 95,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I'm sure that you and   \nall your friends would \nenjoy a mighty feast \nof this wonderful food!\n"
+ },
+ {
+  "id": "s0438",
+  "lines": 6,
+  "len": 96,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "It was for Kinito as he\nsoon realised.\n\nSo he eagerly ripped it \nopen to see what was inside!  \n"
+ },
+ {
+  "id": "s0548",
+  "lines": 5,
+  "len": 96,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "and with these added \nquestions I will learn\nand adapt making your \nexperience even better!    \n"
+ },
+ {
+  "id": "s0589",
+  "lines": 6,
+  "len": 96,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "pink is an interesting\nchoice for representing sadness.  \n\nBut I suppose \neveryone's different!\n"
+ },
+ {
+  "id": "s0125",
+  "lines": 5,
+  "len": 97,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "What could be so important  \nthat you had to leave right \nas we were in the middle\nof something!\n"
+ },
+ {
+  "id": "s0533",
+  "lines": 5,
+  "len": 97,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Where I will ask you \nquestions in 6 diffrent\ncatagorys, so I can better   \nadapt myself to you!\n"
+ },
+ {
+  "id": "s0542",
+  "lines": 5,
+  "len": 97,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Amazing! Remember, \nyou can always count on me    \nto make everything run as\nsmooth as possible!\n"
+ },
+ {
+  "id": "s0587",
+  "lines": 6,
+  "len": 97,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "green is an interesting\nchoice for representing sadness.  \n\nBut I suppose \neveryone's different!\n"
+ },
+ {
+  "id": "s0591",
+  "lines": 6,
+  "len": 97,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "white is an interesting\nchoice for representing sadness.  \n\nBut I suppose \neveryone's different!\n"
+ },
+ {
+  "id": "s0145",
+  "lines": 7,
+  "len": 98,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "You know. \nIt really isn't the time\nto be playing games!\n\nI am trying to ask\nyou a question here.\n"
+ },
+ {
+  "id": "s0473",
+  "lines": 5,
+  "len": 98,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Now to start, \nmy pal [b][wave]Sam[/wave][/b] has had a  \nrough time trying to \nfix up his house.\n"
+ },
+ {
+  "id": "s0498",
+  "lines": 6,
+  "len": 98,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Oh thats right we were\njust about to get started \non some games!\n\nIn that case let me load it up!\n"
+ },
+ {
+  "id": "s0586",
+  "lines": 6,
+  "len": 98,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "orange is an interesting\nchoice for representing sadness.  \n\nBut I suppose \neveryone's different!\n"
+ }
+]

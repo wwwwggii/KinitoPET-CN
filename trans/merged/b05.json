@@ -1,0 +1,902 @@
+[
+ {
+  "id": "s0143",
+  "lines": 4,
+  "len": 73,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Hey! What are you doing?\nI promise the web world\nis more fun then games!\n",
+  "dst": "嘿！你在干什么？\n我保证Web World\n比游戏好玩多了！\n"
+ },
+ {
+  "id": "s0405",
+  "lines": 5,
+  "len": 73,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "That way, I could know \nmore about you. \n\nAnd become the \nperfect friend!",
+  "dst": "这样，我就能更 \n了解你了。 \n\n并成为你 \n最完美的朋友！"
+ },
+ {
+  "id": "s0409",
+  "lines": 4,
+  "len": 73,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Moving on from that, \nI think I should tell you\na little about my self!\n ",
+  "dst": "那先不说这个， \n我想我该跟你讲讲\n我自己了！\n "
+ },
+ {
+  "id": "s0414",
+  "lines": 4,
+  "len": 73,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Hey! That's the colour of me!\nI can tell that we are\ngoing to get along!\n",
+  "dst": "嘿！那是我身上的颜色！\n我能看出来我们\n一定会相处得很好！\n"
+ },
+ {
+  "id": "s0482",
+  "lines": 4,
+  "len": 73,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Well [wave]Hello[/wave] there!\nThis is [b]my[/b] pal Sam! \nSay 'hi' Sam.\n",
+  "dst": "哎呀，[wave]你好[/wave]呀！\n这是我的[b]好[/b]伙伴 Sam！ \n打个招呼吧，Sam。\n"
+ },
+ {
+  "id": "s0526",
+  "lines": 5,
+  "len": 73,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "It seems that our \nlast session was cut  \nprematurely. \nBut don't worry!\n",
+  "dst": "看来我们 \n上次的会话被  \n提前中断了。 \n但别担心！\n"
+ },
+ {
+  "id": "s0571",
+  "lines": 5,
+  "len": 73,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I'm not really sure\nhow the colour blue\nexpresses happiness,  \nbut sure!\n",
+  "dst": "我不太确定\n蓝色怎么能\n表达快乐，  \n不过行吧！\n"
+ },
+ {
+  "id": "s0574",
+  "lines": 5,
+  "len": 73,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I'm not really sure\nhow the colour grey\nexpresses happiness,  \nbut sure!\n",
+  "dst": "我不太确定\n灰色怎么能\n表达快乐，  \n不过行吧！\n"
+ },
+ {
+  "id": "s0599",
+  "lines": 5,
+  "len": 73,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I feel like these \nexercises are really   \nbringing us \ncloser together!\n",
+  "dst": "我觉得这些 \n练习真的   \n让我们 \n更亲近了！\n"
+ },
+ {
+  "id": "s0154",
+  "lines": 5,
+  "len": 74,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Are you playing \nMine Sweeper? \nWhy! There is so much\nfun to be had here!\n",
+  "dst": "你在玩 \n扫雷吗？ \n为什么！这里明明有\n那么多好玩的！\n"
+ },
+ {
+  "id": "s0181",
+  "lines": 5,
+  "len": 74,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Hey! It seems \nlike you made a \nmistake when filling   \nout your address!\n",
+  "dst": "嘿！看起来 \n你填地址的 \n时候写错了   \n什么！\n"
+ },
+ {
+  "id": "s0404",
+  "lines": 4,
+  "len": 74,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "If I could have any super \npower, I would want to \nbe able to read minds!\n",
+  "dst": "如果我能有任意一种超 \n能力，我希望能 \n读懂别人的心思！\n"
+ },
+ {
+  "id": "s0421",
+  "lines": 4,
+  "len": 74,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I'm Kinito, and I will be your \nvery own super-duper \ncomputer companion!\n",
+  "dst": "我是 Kinito，我将成为你 \n专属的超级 \n电脑伙伴！\n"
+ },
+ {
+  "id": "s0536",
+  "lines": 4,
+  "len": 74,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "And that concludes\nthe first section of the\nbest friends analysis hub!   \n",
+  "dst": "这样就结束了\n最佳朋友分析中心的\n第一部分！   \n"
+ },
+ {
+  "id": "s0540",
+  "lines": 4,
+  "len": 74,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "To answer my question,\nsimply click on one of the  \noptions listed below!\n",
+  "dst": "要回答我的问题，\n只需点击下面列出的  \n其中一个选项！\n"
+ },
+ {
+  "id": "s0570",
+  "lines": 5,
+  "len": 74,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I'm not really sure\nhow the colour black\nexpresses happiness,  \nbut sure!\n",
+  "dst": "我不太确定\n黑色怎么能\n表达快乐，  \n不过行吧！\n"
+ },
+ {
+  "id": "s0572",
+  "lines": 5,
+  "len": 74,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I'm not really sure\nhow the colour brown\nexpresses happiness,  \nbut sure!\n",
+  "dst": "我不太确定\n棕色怎么能\n表达快乐，  \n不过行吧！\n"
+ },
+ {
+  "id": "s0189",
+  "lines": 5,
+  "len": 75,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I will now just \nsend this over to  \nthe server, so it \ncan register you. \n",
+  "dst": "我现在就把 \n这个发送到  \n服务器，让它 \n为你注册。 \n"
+ },
+ {
+  "id": "s0431",
+  "lines": 4,
+  "len": 75,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I can tell that we are \ngoing to have a very,\n[b]VERY[/b] long friendship!\n",
+  "dst": "我能看出来我们 \n会有一段非常、\n[b]非常[/b]长久的友谊！\n"
+ },
+ {
+  "id": "s0620",
+  "lines": 4,
+  "len": 75,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Or in a [wave]field.[/wave] \nWith flowing grass and  \na comforting breeze!\n",
+  "dst": "或者在一片[wave]原野。[/wave] \n有随风起伏的草，还有  \n让人安心的微风！\n"
+ },
+ {
+  "id": "s0192",
+  "lines": 6,
+  "len": 76,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "However before   \nwe do that, you \njust need to \ndo one tiny \nthing for me.\n",
+  "dst": "不过在   \n那之前，你 \n只需要 \n帮我做 \n一件小事。\n"
+ },
+ {
+  "id": "s0239",
+  "lines": 5,
+  "len": 76,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "We wouldn't want \nanything to take \nyour attention away   \nfrom my program!\n",
+  "dst": "我们可不希望 \n有什么东西把 \n你的注意力从我   \n的程序上带走！\n"
+ },
+ {
+  "id": "s0383",
+  "lines": 4,
+  "len": 76,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "To tell me information,\nsimply type your input  \nin the box and press OK!  \n",
+  "dst": "要告诉我信息，\n只需在框里输入  \n内容，然后按 OK！  \n"
+ },
+ {
+  "id": "s0619",
+  "lines": 4,
+  "len": 76,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "In a [wave]forest.[/wave] \nWith super tall trees \nand a cozy atmosphere!   \n",
+  "dst": "在一片[wave]森林。[/wave] \n有高高的树，\n还有舒适的氛围！   \n"
+ },
+ {
+  "id": "s0642",
+  "lines": 5,
+  "len": 76,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "If you could only \neat one food for \nthe rest of time, \nwhat would it be?  \n",
+  "dst": "如果你这辈子 \n只能吃一种 \n食物，\n那会是什么？  \n"
+ },
+ {
+  "id": "s0175",
+  "lines": 5,
+  "len": 77,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "However, I \nalready filled out \nyour first one since \nI knew that already!  \n",
+  "dst": "不过，我 \n已经填好了 \n第一个，因为 \n我早就知道了！  \n"
+ },
+ {
+  "id": "s0194",
+  "lines": 5,
+  "len": 78,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "It will allow me\nto get the most \nuse out of all these   \nwonderful features!\n",
+  "dst": "这样我就能\n把这些奇妙的\n功能发挥出   \n最大的用处！\n"
+ },
+ {
+  "id": "s0235",
+  "lines": 6,
+  "len": 78,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "While you were \ngone, I have been  \ncreating my own \nlittle program \nfor you!\n",
+  "dst": "你不在的 \n时候，我一直在  \n为你写一个 \n属于我的 \n小程序！\n"
+ },
+ {
+  "id": "s0284",
+  "lines": 5,
+  "len": 78,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "And if you ever\nget bored of this\nworld, I can always    \ngenerate a new one.\n",
+  "dst": "如果你哪天\n对这个地方\n腻了，我随时    \n能生成一个新的。\n"
+ },
+ {
+  "id": "s0492",
+  "lines": 5,
+  "len": 78,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Thank you for \nhelping out Sam!\nIf you like, you can print    \nout your work.\n",
+  "dst": "谢谢你 \n帮了 Sam！\n如果你愿意，可以把    \n作品打印出来。\n"
+ },
+ {
+  "id": "s0567",
+  "lines": 4,
+  "len": 78,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "And might I just add, \nyou were superfast with \nanswering those questions!   \n",
+  "dst": "我还想说一句， \n你回答那些问题的速度 \n真是超快！   \n"
+ },
+ {
+  "id": "s0652",
+  "lines": 5,
+  "len": 78,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "As you have been \nwatching me I have \ngrown curious to   \nwhat you look like.\n",
+  "dst": "你一直在 \n看着我，我也 \n越来越好奇   \n你长什么样。\n"
+ },
+ {
+  "id": "s0144",
+  "lines": 6,
+  "len": 79,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I am trying to ask you\na question! \n\nNow's not the time to\nbe reading email's!\n",
+  "dst": "我在问你\n问题呢！ \n\n现在可不是\n看邮件的时候！\n"
+ },
+ {
+  "id": "s0543",
+  "lines": 5,
+  "len": 79,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Okay! Next question,    \n\nWould you say you have \nenjoyed using KinitoPET?    \n",
+  "dst": "好！下一个问题，    \n\n你觉得使用 KinitoPET \n开心吗？    \n"
+ },
+ {
+  "id": "s0645",
+  "lines": 5,
+  "len": 79,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "[wave]Oh dear![/wave] \nThat's not right!   \nI am super sorry \nabout all that. \n",
+  "dst": "[wave]哦天哪！[/wave] \n这样不对！   \n真的很抱歉 \n弄成这样。 \n"
+ },
+ {
+  "id": "s0647",
+  "lines": 5,
+  "len": 79,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Oh well! I think it's \nbest if we just leave  \nthese painting \ntasks for now..\n",
+  "dst": "算啦！我想我们 \n还是先把这些绘画  \n任务放一放 \n吧..\n"
+ },
+ {
+  "id": "s0147",
+  "lines": 5,
+  "len": 80,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Hey! Now's not the\ntime to be playing\ngames! I am trying\nto ask you a question.\n",
+  "dst": "嘿！现在可不是\n玩游戏的时候！\n我在问你\n一个问题呢。\n"
+ },
+ {
+  "id": "s0541",
+  "lines": 4,
+  "len": 80,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "That's a shame! \nBut don't worry, as I'll make\nit my mission to change that!   \n",
+  "dst": "真可惜！ \n但别担心，我会把改变这件事\n当成我的使命！   \n"
+ },
+ {
+  "id": "s0178",
+  "lines": 5,
+  "len": 81,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "woah! You didn't \ntell me it was your\nbirthday! In which\ncase happy birthday!   \n",
+  "dst": "哇！你都没 \n告诉我今天是你的\n生日！那么\n生日快乐！   \n"
+ },
+ {
+  "id": "s0283",
+  "lines": 5,
+  "len": 81,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "However, I really \ntried to do what I \ncould, with the added  \nprocessing power!\n",
+  "dst": "不过，我真的 \n尽力用上这些 \n额外的运算能力  \n了！\n"
+ },
+ {
+  "id": "s0436",
+  "lines": 6,
+  "len": 81,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Oh That's right I was \njust about to tell \nyou what I can do!..\n\nIn that case:\n  ",
+  "dst": "哦对了，我正 \n打算告诉你 \n我能做什么！..\n\n这样的话：\n  "
+ },
+ {
+  "id": "s0449",
+  "lines": 4,
+  "len": 81,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I have made something\n[b]VERY[/b] special for you but\nI just need to load it up!\n",
+  "dst": "我为你做了件\n[b]非常[/b]特别的东西，不过\n我得先把它加载起来！\n"
+ },
+ {
+  "id": "s0601",
+  "lines": 4,
+  "len": 81,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Okay, For this next section\nI am going to get you to\npaint me some pictures!    \n",
+  "dst": "好，接下来这一部分\n我要让你\n给我画几幅画！    \n"
+ },
+ {
+  "id": "s0160",
+  "lines": 4,
+  "len": 82,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I wanted to give \nyou free access \nto the [wave]KinitoPET \nfriendship club![/wave]",
+  "dst": "我想给你 \n免费开通 \n[wave]KinitoPET \n友谊俱乐部！[/wave]"
+ },
+ {
+  "id": "s0172",
+  "lines": 6,
+  "len": 82,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Amazing! \nNow, you will \nneed to fill out \nyour details to a \nmembership form.   \n",
+  "dst": "太好了！ \n现在，你需要 \n把你的资料 \n填进一张 \n会员表格里。   \n"
+ },
+ {
+  "id": "s0231",
+  "lines": 5,
+  "len": 82,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Ah, that's right! \nYou just signed\nup for the KinitoPET \nfriendship club! and-   \n",
+  "dst": "啊，对了！ \n你刚报名\n加入了 KinitoPET \n友谊俱乐部！而且——   \n"
+ },
+ {
+  "id": "s0424",
+  "lines": 4,
+  "len": 83,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Speaking of stories,\nI have just finished writing one,\nthat I had started earlier.\n",
+  "dst": "说到故事，\n我刚写完一个，\n是我之前就开始写的。\n"
+ },
+ {
+  "id": "s0596",
+  "lines": 6,
+  "len": 83,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Huh.. That doesn't\nlook very much like me. \n\nOh well, you can \nalways practice!   \n",
+  "dst": "唔.. 这看\n不太像我。 \n\n算啦，你\n总能多练练的！   \n"
+ },
+ {
+  "id": "s0633",
+  "lines": 5,
+  "len": 83,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I sometimes wonder \nwhat it would feel \nlike to be out in that   \norange landscape\n",
+  "dst": "我有时会想 \n待在外面那片 \n橙色风景里   \n会是什么感觉\n"
+ },
+ {
+  "id": "s0649",
+  "lines": 5,
+  "len": 83,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Built just for you! \nI really want to know  \nwhat your ideal \nconditions would be!\n",
+  "dst": "专为你而建！ \n我真的很想知道  \n你理想中的 \n环境会是什么样！\n"
+ },
+ {
+  "id": "s0260",
+  "lines": 5,
+  "len": 84,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I have also added\nthe ability to zoom, \nusing the right mouse   \nbutton and scroll.\n",
+  "dst": "我还加入了\n缩放功能， \n用鼠标右键   \n和滚轮就能用。\n"
+ },
+ {
+  "id": "s0672",
+  "lines": 5,
+  "len": 84,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Moving on, I want \nto go a little off \nscript, and ask some\nof my own questions.   \n",
+  "dst": "接下来，我想 \n稍微脱稿 \n一下，问你几个\n我自己的问题。   \n"
+ },
+ {
+  "id": "s0155",
+  "lines": 5,
+  "len": 85,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Your art is really\namazing and all, \nhowever we are in the\nmiddle of something here!\n",
+  "dst": "你的画确实\n很棒很棒， \n不过我们现在\n正做到一半呢！\n"
+ },
+ {
+  "id": "s0605",
+  "lines": 5,
+  "len": 86,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "you don't seem to \nbe doing anything,   \nif you're done you \ncan press [b]Finish[/b]!\n",
+  "dst": "你好像没在 \n做什么，   \n如果画完了，\n就按 [b]完成[/b]！\n"
+ },
+ {
+  "id": "s0236",
+  "lines": 5,
+  "len": 87,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Ill start booting it\nup now, but it will  \ntake a short while\nto compile all \nthe code!",
+  "dst": "我现在开始\n启动它，不过  \n编译全部代码\n要花上一小会儿！\n"
+ },
+ {
+  "id": "s0412",
+  "lines": 5,
+  "len": 87,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Magenta? This colour is\nbasically the same colour\nas me! I'll take it as\na compliment.\n",
+  "dst": "洋红？这颜色\n基本上和我一模一样！\n我就当这是\n在夸我了。\n"
+ },
+ {
+  "id": "s0487",
+  "lines": 2,
+  "len": 87,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": " [shake rate=40.0 level=20]WHY ARE YOU DOING THAT[/shake][shake rate=40.0 level=5]    \n",
+  "dst": " [shake rate=40.0 level=20]你为什么要那样做[/shake][shake rate=40.0 level=5]    \n"
+ },
+ {
+  "id": "s0138",
+  "lines": 6,
+  "len": 88,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Anyways. \nWe best be getting\nback on track since \nwe are in the middle   \nof something!\n",
+  "dst": "总之。 \n我们最好\n回到正题，毕竟 \n我们现在正做到   \n一半呢！\n"
+ },
+ {
+  "id": "s0488",
+  "lines": 4,
+  "len": 88,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "We are in the middle\nof a really [tornado radius=3.0 freq=1.0]fun[/tornado] game \nhere!\n",
+  "dst": "我们现在正玩到\n一场超 [tornado radius=3.0 freq=1.0]好玩[/tornado] 的游戏 \n中间呢！\n"
+ },
+ {
+  "id": "s0545",
+  "lines": 5,
+  "len": 88,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "As these questions will   \nallow me to learn and\nadapt making your \nexperience better! \n",
+  "dst": "因为这些问题会   \n让我学习并\n调整，让你的 \n体验更好！ \n"
+ },
+ {
+  "id": "s0674",
+  "lines": 4,
+  "len": 88,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Whenever you're done reading   \nthe character descriptions, \njust press start to begin!\n",
+  "dst": "等你看完   \n角色介绍， \n按开始就能出发！\n"
+ },
+ {
+  "id": "s0485",
+  "lines": 5,
+  "len": 89,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Well, you heard him!\nWhile you get on with that, \nI will be here writing\nmy next book!  \n",
+  "dst": "好了，你听到他说了！\n你忙这个的时候， \n我就待在这儿写\n我的下一本书！  \n"
+ },
+ {
+  "id": "s0507",
+  "lines": 5,
+  "len": 89,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "That sounds like fun! \nAs you do that I am going  \nto be getting some \nmuch-needed rest!\n",
+  "dst": "听起来很好玩！ \n你做这个的时候，我要  \n去好好\n休息一下了！\n"
+ },
+ {
+  "id": "s0597",
+  "lines": 6,
+  "len": 90,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "This one might be \na little tricky, Task 4\n\nPaint me a picture that   \nrepresents you.   \n",
+  "dst": "这个可能有点 \n难，任务 4\n\n给我画一幅能代表   \n你的画。   \n"
+ },
+ {
+  "id": "s0442",
+  "lines": 6,
+  "len": 91,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "However, now Kinito \nhad all these new tips  \n\nand yet no friend to \nshare his new tricks!\n",
+  "dst": "不过，现在 Kinito \n有了这些新技巧  \n\n却还是没有朋友 \n来分享他的新把戏！\n"
+ },
+ {
+  "id": "s0461",
+  "lines": 5,
+  "len": 91,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "An amazing place where\nyou can play games, learn\nand most importantly\nmeet all of my pals!\n",
+  "dst": "一个奇妙的地方，\n你能玩游戏、学习，\n最重要的是\n还能认识我所有的伙伴！\n"
+ },
+ {
+  "id": "s0497",
+  "lines": 4,
+  "len": 91,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Next I think I should \nintroduce you to my other\nfriend [wave]Jade the Jellyfish![/wave]  \n",
+  "dst": "接下来我想把 \n我的另一位朋友介绍给你\n[wave]水母 Jade！[/wave]  \n"
+ },
+ {
+  "id": "s0561",
+  "lines": 4,
+  "len": 91,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Oh okay, that's a shame. \nHowever, As your best friend \nI'll make sure to change that!    \n",
+  "dst": "哦好吧，真可惜。 \n不过，作为你最好的朋友 \n我一定会改变这一点的！    \n"
+ },
+ {
+  "id": "s0511",
+  "lines": 5,
+  "len": 92,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I'll tell you what. \nAs a treat for helping\nme and my friends out\nI'll give you a fun game!\n",
+  "dst": "这样吧。 \n为了感谢你帮了\n我和我的朋友们\n我送你一个好玩的游戏！\n"
+ },
+ {
+  "id": "s0579",
+  "lines": 5,
+  "len": 92,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Wow! What a nice painting.   \nThe use of tan really \nexpresses the happiness \nof the image!\n",
+  "dst": "哇！画得真好。   \n用棕褐色真的 \n很好地表达了画面里的 \n快乐！\n"
+ },
+ {
+  "id": "s0576",
+  "lines": 5,
+  "len": 93,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Wow! What a nice painting.   \nThe use of pink really \nexpresses the happiness \nof the image!\n",
+  "dst": "哇！画得真好。   \n用粉色真的 \n很好地表达了画面里的 \n快乐！\n"
+ },
+ {
+  "id": "s0437",
+  "lines": 6,
+  "len": 94,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Kinito was home when a \npackage came to the door.  \n\nBut who was it from \nand who was it for?\n",
+  "dst": "Kinito 在家时，一个 \n包裹送到了门口。  \n\n可是它是谁寄的，\n又是寄给谁的呢？\n"
+ },
+ {
+  "id": "s0573",
+  "lines": 5,
+  "len": 94,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Wow! What a nice painting.   \nThe use of green really \nexpresses the happiness \nof the image!\n",
+  "dst": "哇！画得真好。   \n用绿色真的 \n很好地表达了画面里的 \n快乐！\n"
+ },
+ {
+  "id": "s0580",
+  "lines": 5,
+  "len": 94,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Wow! What a nice painting.   \nThe use of white really \nexpresses the happiness \nof the image!\n",
+  "dst": "哇！画得真好。   \n用白色真的 \n很好地表达了画面里的 \n快乐！\n"
+ },
+ {
+  "id": "s0575",
+  "lines": 5,
+  "len": 95,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Wow! What a nice painting.   \nThe use of orange really \nexpresses the happiness \nof the image!\n",
+  "dst": "哇！画得真好。   \n用橙色真的 \n很好地表达了画面里的 \n快乐！\n"
+ },
+ {
+  "id": "s0577",
+  "lines": 5,
+  "len": 95,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Wow! What a nice painting.   \nThe use of purple really \nexpresses the happiness \nof the image!\n",
+  "dst": "哇！画得真好。   \n用紫色真的 \n很好地表达了画面里的 \n快乐！\n"
+ },
+ {
+  "id": "s0581",
+  "lines": 5,
+  "len": 95,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Wow! What a nice painting.   \nThe use of yellow really \nexpresses the happiness \nof the image!\n",
+  "dst": "哇！画得真好。   \n用黄色真的 \n很好地表达了画面里的 \n快乐！\n"
+ },
+ {
+  "id": "s0644",
+  "lines": 5,
+  "len": 95,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I'm sure that you and   \nall your friends would \nenjoy a mighty feast \nof this wonderful food!\n",
+  "dst": "我相信你和   \n你所有的朋友都会 \n喜欢这场用这种美味\n做成的盛宴！\n"
+ },
+ {
+  "id": "s0438",
+  "lines": 6,
+  "len": 96,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "It was for Kinito as he\nsoon realised.\n\nSo he eagerly ripped it \nopen to see what was inside!  \n",
+  "dst": "他很快就发现，\n这是寄给 Kinito 的。\n\n于是他迫不及待地 \n撕开，想看看里面是什么！  \n"
+ },
+ {
+  "id": "s0548",
+  "lines": 5,
+  "len": 96,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "and with these added \nquestions I will learn\nand adapt making your \nexperience even better!    \n",
+  "dst": "借着这些新增的 \n问题，我会学习\n并调整，让你的 \n体验更好！    \n"
+ },
+ {
+  "id": "s0589",
+  "lines": 6,
+  "len": 96,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "pink is an interesting\nchoice for representing sadness.  \n\nBut I suppose \neveryone's different!\n",
+  "dst": "用粉色来表示悲伤\n是个有趣的选择。  \n\n不过我想 \n每个人都不一样吧！\n"
+ },
+ {
+  "id": "s0125",
+  "lines": 5,
+  "len": 97,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "What could be so important  \nthat you had to leave right \nas we were in the middle\nof something!\n",
+  "dst": "到底是什么事这么重要  \n让你非得在我们\n做到一半的时候 \n离开！\n"
+ },
+ {
+  "id": "s0533",
+  "lines": 5,
+  "len": 97,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Where I will ask you \nquestions in 6 diffrent\ncatagorys, so I can better   \nadapt myself to you!\n",
+  "dst": "我会在 6 个不同的\n类别里问你 \n问题，这样我就能更好地   \n适应你！\n"
+ },
+ {
+  "id": "s0542",
+  "lines": 5,
+  "len": 97,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Amazing! Remember, \nyou can always count on me    \nto make everything run as\nsmooth as possible!\n",
+  "dst": "太好了！记住， \n你随时都能指望我    \n让一切都尽可能\n顺利！\n"
+ },
+ {
+  "id": "s0587",
+  "lines": 6,
+  "len": 97,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "green is an interesting\nchoice for representing sadness.  \n\nBut I suppose \neveryone's different!\n",
+  "dst": "用绿色来表示悲伤\n是个有趣的选择。  \n\n不过我想 \n每个人都不一样吧！\n"
+ },
+ {
+  "id": "s0591",
+  "lines": 6,
+  "len": 97,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "white is an interesting\nchoice for representing sadness.  \n\nBut I suppose \neveryone's different!\n",
+  "dst": "用白色来表示悲伤\n是个有趣的选择。  \n\n不过我想 \n每个人都不一样吧！\n"
+ },
+ {
+  "id": "s0145",
+  "lines": 7,
+  "len": 98,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "You know. \nIt really isn't the time\nto be playing games!\n\nI am trying to ask\nyou a question here.\n",
+  "dst": "你知道。 \n现在真的不是\n玩游戏的时候！\n\n我在这儿\n问你问题呢。\n"
+ },
+ {
+  "id": "s0473",
+  "lines": 5,
+  "len": 98,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Now to start, \nmy pal [b][wave]Sam[/wave][/b] has had a  \nrough time trying to \nfix up his house.\n",
+  "dst": "那么开始吧， \n我的伙伴 [b][wave]Sam[/wave][/b] 最近一直  \n在很艰难地\n修他的房子。\n"
+ },
+ {
+  "id": "s0498",
+  "lines": 6,
+  "len": 98,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Oh thats right we were\njust about to get started \non some games!\n\nIn that case let me load it up!\n",
+  "dst": "哦对了，我们\n正要开始\n玩几个游戏呢！\n\n那我现在就把它加载起来！\n"
+ },
+ {
+  "id": "s0586",
+  "lines": 6,
+  "len": 98,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "orange is an interesting\nchoice for representing sadness.  \n\nBut I suppose \neveryone's different!\n",
+  "dst": "用橙色来表示悲伤\n是个有趣的选择。  \n\n不过我想 \n每个人都不一样吧！\n"
+ }
+]

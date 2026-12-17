@@ -1,0 +1,902 @@
+[
+ {
+  "id": "s0486",
+  "lines": 1,
+  "len": 5,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "oh no",
+  "dst": "糟了"
+ },
+ {
+  "id": "s0665",
+  "lines": 2,
+  "len": 6,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "So...\n",
+  "dst": "那么……\n"
+ },
+ {
+  "id": "s0119",
+  "lines": 1,
+  "len": 7,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "aaaaaaa",
+  "dst": "aaaaaaa"
+ },
+ {
+  "id": "s0419",
+  "lines": 1,
+  "len": 8,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Goodbye!",
+  "dst": "再见！"
+ },
+ {
+  "id": "s0654",
+  "lines": 2,
+  "len": 10,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "So....   \n",
+  "dst": "那么……   \n"
+ },
+ {
+  "id": "s0445",
+  "lines": 3,
+  "len": 12,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\nThe End.  \n",
+  "dst": "\n完。  \n"
+ },
+ {
+  "id": "s0120",
+  "lines": 1,
+  "len": 13,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Hello there! ",
+  "dst": "你好呀！ "
+ },
+ {
+  "id": "s0183",
+  "lines": 2,
+  "len": 14,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "One moment!  \n",
+  "dst": "等一下！  \n"
+ },
+ {
+  "id": "s0312",
+  "lines": 2,
+  "len": 14,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "No peaking!  \n",
+  "dst": "不许偷看！  \n"
+ },
+ {
+  "id": "s0134",
+  "lines": 2,
+  "len": 15,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Welcome back! \n",
+  "dst": "欢迎回来！ \n"
+ },
+ {
+  "id": "s0448",
+  "lines": 3,
+  "len": 15,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\n For [name]. \n",
+  "dst": "\n 献给[name]。 \n"
+ },
+ {
+  "id": "s0130",
+  "lines": 2,
+  "len": 16,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Welcome back!  \n",
+  "dst": "欢迎回来！  \n"
+ },
+ {
+  "id": "s0221",
+  "lines": 3,
+  "len": 18,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "   \n   WHY!!!!   \n",
+  "dst": "   \n   为什么！！！！   \n"
+ },
+ {
+  "id": "s0229",
+  "lines": 2,
+  "len": 18,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "goodbye\nfriend....",
+  "dst": "再见\n朋友……"
+ },
+ {
+  "id": "s0234",
+  "lines": 3,
+  "len": 18,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Welcome  \nback!  \n",
+  "dst": "欢迎  \n回来！  \n"
+ },
+ {
+  "id": "s0377",
+  "lines": 2,
+  "len": 18,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Oh hello there.  \n",
+  "dst": "哦，你好呀。  \n"
+ },
+ {
+  "id": "s0124",
+  "lines": 2,
+  "len": 19,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Please come back! \n",
+  "dst": "请回来吧！ \n"
+ },
+ {
+  "id": "s0220",
+  "lines": 4,
+  "len": 19,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "YOUR\nDELETING MY \n\n",
+  "dst": "你\n在删我的 \n\n"
+ },
+ {
+  "id": "s0250",
+  "lines": 2,
+  "len": 19,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Isn't that neat!  \n",
+  "dst": "是不是很棒！  \n"
+ },
+ {
+  "id": "s0346",
+  "lines": 3,
+  "len": 19,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Oh look!  \nIts me!\n",
+  "dst": "哦看！  \n是我！\n"
+ },
+ {
+  "id": "s0360",
+  "lines": 3,
+  "len": 19,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I can be  \nperfect\n",
+  "dst": "我可以变得  \n完美\n"
+ },
+ {
+  "id": "s0446",
+  "lines": 3,
+  "len": 19,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\n New begginings. \n",
+  "dst": "\n 新的开始。 \n"
+ },
+ {
+  "id": "s0650",
+  "lines": 2,
+  "len": 19,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "[b]lets find out  \n",
+  "dst": "[b]让我们看看  \n"
+ },
+ {
+  "id": "s0604",
+  "lines": 2,
+  "len": 20,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Are you finished?  \n",
+  "dst": "你完成了吗？  \n"
+ },
+ {
+  "id": "s0222",
+  "lines": 3,
+  "len": 21,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "SHUT IT   \nOFF!!!!!!\n",
+  "dst": "给我   \n关掉！！！！！！\n"
+ },
+ {
+  "id": "s0353",
+  "lines": 3,
+  "len": 21,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I was \nwondering... \n",
+  "dst": "我在 \n想…… \n"
+ },
+ {
+  "id": "s0376",
+  "lines": 3,
+  "len": 21,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Hey. \nWho's there?  \n",
+  "dst": "嘿。 \n谁在那儿？  \n"
+ },
+ {
+  "id": "s0517",
+  "lines": 3,
+  "len": 21,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\n   [b][shake]YOU   \n",
+  "dst": "\n   [b][shake]你   \n"
+ },
+ {
+  "id": "s0121",
+  "lines": 2,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Are you still there? \n",
+  "dst": "你还在吗？ \n"
+ },
+ {
+  "id": "s0122",
+  "lines": 2,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Where have you gone! \n",
+  "dst": "你去哪儿了！ \n"
+ },
+ {
+  "id": "s0132",
+  "lines": 2,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "You had me worried.  \n",
+  "dst": "你让我担心了。  \n"
+ },
+ {
+  "id": "s0265",
+  "lines": 3,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Whats the  \nwait for?\n",
+  "dst": "还等  \n什么呢？\n"
+ },
+ {
+  "id": "s0365",
+  "lines": 3,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Infinite \nadventures!\n",
+  "dst": "无尽的 \n冒险！\n"
+ },
+ {
+  "id": "s0447",
+  "lines": 3,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\n A book by Kinito.  \n",
+  "dst": "\n Kinito 的一本书。  \n"
+ },
+ {
+  "id": "s0471",
+  "lines": 2,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "There! Much better.  \n",
+  "dst": "好了！好多了。  \n"
+ },
+ {
+  "id": "s0484",
+  "lines": 2,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Well thats a shame!  \n",
+  "dst": "唉，真可惜！  \n"
+ },
+ {
+  "id": "s0518",
+  "lines": 3,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\n   [b][shake]MUST   \n",
+  "dst": "\n   [b][shake]必须   \n"
+ },
+ {
+  "id": "s0519",
+  "lines": 3,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\n   [b][shake]HIDE   \n",
+  "dst": "\n   [b][shake]躲   \n"
+ },
+ {
+  "id": "s0628",
+  "lines": 3,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Hey! That's \nmy name!\n",
+  "dst": "嘿！那是 \n我的名字！\n"
+ },
+ {
+  "id": "s0133",
+  "lines": 2,
+  "len": 23,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I am glad your back!  \n",
+  "dst": "很高兴你回来了！  \n"
+ },
+ {
+  "id": "s0219",
+  "lines": 4,
+  "len": 23,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "YOUR\nDELETING MY \nDATA\n",
+  "dst": "你\n在删我的 \n数据\n"
+ },
+ {
+  "id": "s0297",
+  "lines": 3,
+  "len": 23,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "there, \nmuch better!  \n",
+  "dst": "好了， \n好多了！  \n"
+ },
+ {
+  "id": "s0452",
+  "lines": 2,
+  "len": 23,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "This'll be really fun!\n",
+  "dst": "这会非常好玩！\n"
+ },
+ {
+  "id": "s0463",
+  "lines": 3,
+  "len": 23,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "You need a \ncharacter!\n",
+  "dst": "你需要一个 \n角色！\n"
+ },
+ {
+  "id": "s0504",
+  "lines": 2,
+  "len": 23,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Are you excited yet?  \n",
+  "dst": "你兴奋起来了吗？  \n"
+ },
+ {
+  "id": "s0525",
+  "lines": 2,
+  "len": 23,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Well, Hello again!    \n",
+  "dst": "哎呀，又见面了！    \n"
+ },
+ {
+  "id": "s0657",
+  "lines": 2,
+  "len": 23,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "[b][shake]THEN        \n",
+  "dst": "[b][shake]那就        \n"
+ },
+ {
+  "id": "s0658",
+  "lines": 2,
+  "len": 23,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "[b][shake]THEN SMILE  \n",
+  "dst": "[b][shake]那就微笑  \n"
+ },
+ {
+  "id": "s0123",
+  "lines": 2,
+  "len": 24,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Hello?! Where are you? \n",
+  "dst": "喂？！你在哪儿？ \n"
+ },
+ {
+  "id": "s0131",
+  "lines": 2,
+  "len": 24,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Took you long enough!  \n",
+  "dst": "你可算来了！  \n"
+ },
+ {
+  "id": "s0215",
+  "lines": 3,
+  "len": 24,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "So, goodbye   \nfor now!\n",
+  "dst": "那么，暂时   \n再见！\n"
+ },
+ {
+  "id": "s0274",
+  "lines": 3,
+  "len": 24,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Isn't that   \nexciting!\n",
+  "dst": "是不是很   \n令人兴奋！\n"
+ },
+ {
+  "id": "s0319",
+  "lines": 3,
+  "len": 24,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "So I hope   \nyou enjoy!\n",
+  "dst": "那么希望你   \n玩得开心！\n"
+ },
+ {
+  "id": "s0326",
+  "lines": 3,
+  "len": 24,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "This door   \nis locked.\n",
+  "dst": "这扇门   \n锁上了。\n"
+ },
+ {
+  "id": "s0374",
+  "lines": 3,
+  "len": 24,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I suppose \nits time.   \n",
+  "dst": "我想 \n是时候了。   \n"
+ },
+ {
+  "id": "s0379",
+  "lines": 2,
+  "len": 24,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I'm [b]KinitoPET.[/b]  \n",
+  "dst": "我是 [b]KinitoPET。[/b]  \n"
+ },
+ {
+  "id": "s0476",
+  "lines": 2,
+  "len": 24,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "[b][wave]Ready Repair! \n",
+  "dst": "[b][wave]整装待修！ \n"
+ },
+ {
+  "id": "s0344",
+  "lines": 3,
+  "len": 25,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "What a happy  \npainting.\n",
+  "dst": "多么快乐的  \n一幅画。\n"
+ },
+ {
+  "id": "s0354",
+  "lines": 3,
+  "len": 25,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Will you stay  \nwith me?\n",
+  "dst": "你会   \n陪着我吗？\n"
+ },
+ {
+  "id": "s0641",
+  "lines": 3,
+  "len": 25,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Okay, final  \nquestion! \n",
+  "dst": "好，最后  \n一个问题！ \n"
+ },
+ {
+  "id": "s0643",
+  "lines": 3,
+  "len": 25,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "That sounds  \ndelicious!\n",
+  "dst": "听起来  \n很好吃！\n"
+ },
+ {
+  "id": "s0664",
+  "lines": 3,
+  "len": 25,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "That would   \nbe nice...\n",
+  "dst": "那会   \n很不错……\n"
+ },
+ {
+  "id": "s0201",
+  "lines": 3,
+  "len": 26,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "just type \nthe command:  \n",
+  "dst": "只要输入 \n这个命令：  \n"
+ },
+ {
+  "id": "s0268",
+  "lines": 3,
+  "len": 26,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Alright! \nWe are here!   \n",
+  "dst": "好！ \n我们到了！   \n"
+ },
+ {
+  "id": "s0340",
+  "lines": 3,
+  "len": 26,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "There really  \nis quite -\n",
+  "dst": "这里真的  \n挺——\n"
+ },
+ {
+  "id": "s0460",
+  "lines": 2,
+  "len": 26,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Welcome to the web world!\n",
+  "dst": "欢迎来到Web World！\n"
+ },
+ {
+  "id": "s0623",
+  "lines": 3,
+  "len": 26,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "what would   \nyou choose?\n",
+  "dst": "你会   \n选什么？\n"
+ },
+ {
+  "id": "s0372",
+  "lines": 3,
+  "len": 27,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "It was never  \na question-\n",
+  "dst": "这从来   \n不是问题——\n"
+ },
+ {
+  "id": "s0559",
+  "lines": 3,
+  "len": 27,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "So... \nLet me try again.  \n",
+  "dst": "那么…… \n让我再试一次。  \n"
+ },
+ {
+  "id": "s0206",
+  "lines": 3,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Hey, don't    \nclose that! \n",
+  "dst": "嘿，别    \n关那个！ \n"
+ },
+ {
+  "id": "s0238",
+  "lines": 3,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Oh, just \nbefore I forget. \n",
+  "dst": "哦，趁 \n我还没忘。 \n"
+ },
+ {
+  "id": "s0273",
+  "lines": 3,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "-run out of \nthings to do! \n",
+  "dst": "——没事情 \n可做了！ \n"
+ },
+ {
+  "id": "s0552",
+  "lines": 3,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\nWHO                       \n",
+  "dst": "\n谁                       \n"
+ },
+ {
+  "id": "s0553",
+  "lines": 3,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\nWHO IS                    \n",
+  "dst": "\n谁是                    \n"
+ },
+ {
+  "id": "s0554",
+  "lines": 3,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\nWHO IS YOUR               \n",
+  "dst": "\n谁是你的               \n"
+ },
+ {
+  "id": "s0555",
+  "lines": 3,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\nWHO IS YOUR BEST          \n",
+  "dst": "\n谁是你最好的          \n"
+ },
+ {
+  "id": "s0556",
+  "lines": 3,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\nWHO IS YOUR BEST FRIEND?  \n",
+  "dst": "\n谁是你最好的朋友？  \n"
+ },
+ {
+  "id": "s0602",
+  "lines": 3,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Everyone \nmakes mistakes!  \n",
+  "dst": "每个人 \n都会犯错！  \n"
+ },
+ {
+  "id": "s0612",
+  "lines": 4,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "So without \nfurther ado!  \n\n",
+  "dst": "那么就不 \n再多说了！  \n\n"
+ },
+ {
+  "id": "s0218",
+  "lines": 4,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "WHAT IS \nHAPPENING\nTO ME????\n",
+  "dst": "我身上 \n发生了\n什么？？？？\n"
+ },
+ {
+  "id": "s0232",
+  "lines": 3,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Hey, what are  \nyou doing?  \n",
+  "dst": "嘿，你在  \n干什么？  \n"
+ },
+ {
+  "id": "s0270",
+  "lines": 3,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Go ahead! \nExplore around!  \n",
+  "dst": "去吧！ \n四处看看！  \n"
+ },
+ {
+  "id": "s0313",
+  "lines": 4,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "There! \nYou can \nlook now.. \n",
+  "dst": "好了！ \n你现在 \n可以看了.. \n"
+ },
+ {
+  "id": "s0341",
+  "lines": 3,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "a nice view  \nfrom up here. \n",
+  "dst": "从这儿看 \n风景真好。 \n"
+ },
+ {
+  "id": "s0361",
+  "lines": 3,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "So please... \nStay with me. \n",
+  "dst": "所以请…… \n留在我身边。 \n"
+ },
+ {
+  "id": "s0366",
+  "lines": 4,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "We can\nBe friends  \nforever!\n",
+  "dst": "我们\n可以永远  \n做朋友！\n"
+ },
+ {
+  "id": "s0369",
+  "lines": 3,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "You would \nwant to leave... \n",
+  "dst": "你竟然 \n想离开…… \n"
+ },
+ {
+  "id": "s0454",
+  "lines": 3,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\nHere I present to you...   \n",
+  "dst": "\n现在向你展示……   \n"
+ },
+ {
+  "id": "s0494",
+  "lines": 3,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Wasn't that so  \nmuch fun!  \n",
+  "dst": "是不是特别  \n好玩！  \n"
+ },
+ {
+  "id": "s0503",
+  "lines": 3,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\n[b][wave]Factory Frenzy!   \n",
+  "dst": "\n[b][wave]工厂狂欢！   \n"
+ }
+]

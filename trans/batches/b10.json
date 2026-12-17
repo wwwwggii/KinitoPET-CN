@@ -1,0 +1,816 @@
+[
+ {
+  "id": "s1089",
+  "lines": 1,
+  "len": 10,
+  "files": [
+   "raw/-Scenes/Application020/Main/1.tscn"
+  ],
+  "src": "Address 1:"
+ },
+ {
+  "id": "s1090",
+  "lines": 1,
+  "len": 10,
+  "files": [
+   "raw/-Scenes/Application020/Main/1.tscn"
+  ],
+  "src": "Address 2:"
+ },
+ {
+  "id": "s1115",
+  "lines": 3,
+  "len": 10,
+  "files": [
+   "raw/-Scenes/Application025/Main/1.tscn"
+  ],
+  "src": "[center]\n\n"
+ },
+ {
+  "id": "s0112",
+  "lines": 1,
+  "len": 11,
+  "files": [
+   "raw/-Scenes/Application000/Main/PC.tscn"
+  ],
+  "src": "- 1 online."
+ },
+ {
+  "id": "s0114",
+  "lines": 1,
+  "len": 11,
+  "files": [
+   "raw/-Scenes/Application000/Main/PC.tscn"
+  ],
+  "src": "TITLE_NOTES"
+ },
+ {
+  "id": "s0118",
+  "lines": 1,
+  "len": 11,
+  "files": [
+   "raw/-Scenes/Application000/Sub/Desktop_Object.tscn"
+  ],
+  "src": "My Computer"
+ },
+ {
+  "id": "s0688",
+  "lines": 1,
+  "len": 11,
+  "files": [
+   "raw/-Scenes/Application004/Main/1.tscn"
+  ],
+  "src": "TITLE_EMAIL"
+ },
+ {
+  "id": "s0925",
+  "lines": 1,
+  "len": 11,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn"
+  ],
+  "src": "TITLE_MANDK"
+ },
+ {
+  "id": "s1083",
+  "lines": 1,
+  "len": 11,
+  "files": [
+   "raw/-Scenes/Application020/Main/1.tscn"
+  ],
+  "src": "First Name:"
+ },
+ {
+  "id": "s1092",
+  "lines": 1,
+  "len": 11,
+  "files": [
+   "raw/-Scenes/Application020/Main/1.tscn"
+  ],
+  "src": "Zip/Postal:"
+ },
+ {
+  "id": "s1109",
+  "lines": 1,
+  "len": 11,
+  "files": [
+   "raw/-Scenes/Application023/Main/1.tscn"
+  ],
+  "src": "TITLE_PAINT"
+ },
+ {
+  "id": "s0023",
+  "lines": 1,
+  "len": 12,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "<your world>"
+ },
+ {
+  "id": "s0039",
+  "lines": 1,
+  "len": 12,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "keyboard VBS"
+ },
+ {
+  "id": "s0922",
+  "lines": 1,
+  "len": 12,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn"
+  ],
+  "src": "TITLE_VOLUME"
+ },
+ {
+  "id": "s0927",
+  "lines": 1,
+  "len": 12,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn"
+  ],
+  "src": "TITLE_ASOUND"
+ },
+ {
+  "id": "s0928",
+  "lines": 1,
+  "len": 12,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn"
+  ],
+  "src": "TITLE_MUSICV"
+ },
+ {
+  "id": "s1004",
+  "lines": 1,
+  "len": 12,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center][no]"
+ },
+ {
+  "id": "s1094",
+  "lines": 1,
+  "len": 12,
+  "files": [
+   "raw/-Scenes/Application020/Main/1.tscn"
+  ],
+  "src": "[color=#][?]"
+ },
+ {
+  "id": "s0015",
+  "lines": 1,
+  "len": 13,
+  "files": [
+   "raw/-Scenes/Application000/Main/---1.tscn",
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "Regular Start"
+ },
+ {
+  "id": "s0041",
+  "lines": 1,
+  "len": 13,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "hide and seek"
+ },
+ {
+  "id": "s0113",
+  "lines": 1,
+  "len": 13,
+  "files": [
+   "raw/-Scenes/Application000/Main/PC.tscn",
+   "raw/-Scenes/Application004/Main/1.tscn"
+  ],
+  "src": "<email@email>"
+ },
+ {
+  "id": "s0923",
+  "lines": 1,
+  "len": 13,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn"
+  ],
+  "src": "TITLE_MVOLUME"
+ },
+ {
+  "id": "s0940",
+  "lines": 1,
+  "len": 13,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn"
+  ],
+  "src": "BUTTON_FINISH"
+ },
+ {
+  "id": "s1002",
+  "lines": 1,
+  "len": 13,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center][yes]"
+ },
+ {
+  "id": "s1041",
+  "lines": 1,
+  "len": 13,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center]_null"
+ },
+ {
+  "id": "s1108",
+  "lines": 1,
+  "len": 13,
+  "files": [
+   "raw/-Scenes/Application022/Main/1.tscn"
+  ],
+  "src": "TITLE_PINBALL"
+ },
+ {
+  "id": "s1117",
+  "lines": 4,
+  "len": 13,
+  "files": [
+   "raw/-Scenes/Application025/Main/1.tscn"
+  ],
+  "src": "[center]OR\n\n\n"
+ },
+ {
+  "id": "s0036",
+  "lines": 1,
+  "len": 14,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "remove To File"
+ },
+ {
+  "id": "s0921",
+  "lines": 1,
+  "len": 14,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn"
+  ],
+  "src": "TITLE_SETTINGS"
+ },
+ {
+  "id": "s0939",
+  "lines": 1,
+  "len": 14,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn"
+  ],
+  "src": "TEXT_NOREVERSE"
+ },
+ {
+  "id": "s1020",
+  "lines": 1,
+  "len": 14,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Are you alone?"
+ },
+ {
+  "id": "s1055",
+  "lines": 1,
+  "len": 14,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center]Task 1"
+ },
+ {
+  "id": "s1058",
+  "lines": 1,
+  "len": 14,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center]Task 2"
+ },
+ {
+  "id": "s1060",
+  "lines": 1,
+  "len": 14,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center]Task 3"
+ },
+ {
+  "id": "s1062",
+  "lines": 1,
+  "len": 14,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center]Task 4"
+ },
+ {
+  "id": "s1064",
+  "lines": 1,
+  "len": 14,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center]Task 5"
+ },
+ {
+  "id": "s0035",
+  "lines": 1,
+  "len": 15,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "Desktop To File"
+ },
+ {
+  "id": "s1015",
+  "lines": 1,
+  "len": 15,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center][field]"
+ },
+ {
+  "id": "s0024",
+  "lines": 1,
+  "len": 16,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "<your houseskip>"
+ },
+ {
+  "id": "s0048",
+  "lines": 2,
+  "len": 16,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ],
+  "src": "\n[center]Loading"
+ },
+ {
+  "id": "s0051",
+  "lines": 1,
+  "len": 16,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn",
+   "raw/-Scenes/Application000/Sub/1-Intro.tscn"
+  ],
+  "src": "[center]Username"
+ },
+ {
+  "id": "s0932",
+  "lines": 1,
+  "len": 16,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn"
+  ],
+  "src": "TEXT_ALLOWDESKBG"
+ },
+ {
+  "id": "s0938",
+  "lines": 1,
+  "len": 16,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn"
+  ],
+  "src": "BUTTON_RESETGAME"
+ },
+ {
+  "id": "s1000",
+  "lines": 1,
+  "len": 16,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center][FINISH]"
+ },
+ {
+  "id": "s1011",
+  "lines": 1,
+  "len": 16,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center][island]"
+ },
+ {
+  "id": "s1013",
+  "lines": 1,
+  "len": 16,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center][forest]"
+ },
+ {
+  "id": "s1045",
+  "lines": 1,
+  "len": 16,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center][autumn]"
+ },
+ {
+  "id": "s1047",
+  "lines": 1,
+  "len": 16,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center][winter]"
+ },
+ {
+  "id": "s1048",
+  "lines": 1,
+  "len": 16,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center][summer]"
+ },
+ {
+  "id": "s1053",
+  "lines": 1,
+  "len": 16,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center]??? Task"
+ },
+ {
+  "id": "s0053",
+  "lines": 3,
+  "len": 17,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ],
+  "src": "\n[center]Welcome\n"
+ },
+ {
+  "id": "s0941",
+  "lines": 1,
+  "len": 17,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn",
+   "raw/-Scenes/Application010/Main/1.tscn"
+  ],
+  "src": "last saved: 00:00"
+ },
+ {
+  "id": "s0942",
+  "lines": 1,
+  "len": 17,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "Entertainment Hub"
+ },
+ {
+  "id": "s1046",
+  "lines": 1,
+  "len": 17,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center][winterr]"
+ },
+ {
+  "id": "s1097",
+  "lines": 1,
+  "len": 17,
+  "files": [
+   "raw/-Scenes/Application020/Main/2.tscn"
+  ],
+  "src": "Form Registration"
+ },
+ {
+  "id": "s1107",
+  "lines": 1,
+  "len": 17,
+  "files": [
+   "raw/-Scenes/Application021/Main/1.tscn"
+  ],
+  "src": "TITLE_MINESWEEPER"
+ },
+ {
+  "id": "s0060",
+  "lines": 1,
+  "len": 18,
+  "files": [
+   "raw/-Scenes/Application000/Main/LOGPC_SCREEN.tscn"
+  ],
+  "src": "//WHAT_HAPPEND.txt"
+ },
+ {
+  "id": "s0061",
+  "lines": 2,
+  "len": 18,
+  "files": [
+   "raw/-Scenes/Application000/Main/LOGPC_SCREEN.tscn"
+  ],
+  "src": "3 DAYS AGO\n- 12:31"
+ },
+ {
+  "id": "s0943",
+  "lines": 1,
+  "len": 18,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]The End..."
+ },
+ {
+  "id": "s1017",
+  "lines": 1,
+  "len": 18,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center]Question 1"
+ },
+ {
+  "id": "s1028",
+  "lines": 1,
+  "len": 18,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center]Question 2"
+ },
+ {
+  "id": "s1030",
+  "lines": 1,
+  "len": 18,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center]Question 3"
+ },
+ {
+  "id": "s1032",
+  "lines": 1,
+  "len": 18,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center]Question 4"
+ },
+ {
+  "id": "s1034",
+  "lines": 1,
+  "len": 18,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center]Question 5"
+ },
+ {
+  "id": "s1036",
+  "lines": 1,
+  "len": 18,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center]Question X"
+ },
+ {
+  "id": "s1052",
+  "lines": 1,
+  "len": 18,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center]House Task"
+ },
+ {
+  "id": "s1066",
+  "lines": 1,
+  "len": 18,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Final question... "
+ },
+ {
+  "id": "s0117",
+  "lines": 1,
+  "len": 19,
+  "files": [
+   "raw/-Scenes/Application000/Sub/Desktop_Object.tscn"
+  ],
+  "src": "[center]My Computer"
+ },
+ {
+  "id": "s0055",
+  "lines": 2,
+  "len": 20,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ],
+  "src": "\n[center]Loading...."
+ },
+ {
+  "id": "s0692",
+  "lines": 1,
+  "len": 20,
+  "files": [
+   "raw/-Scenes/Application004/Main/Email.tscn"
+  ],
+  "src": "<no-reply@ERROR.404>"
+ },
+ {
+  "id": "s0933",
+  "lines": 1,
+  "len": 20,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn"
+  ],
+  "src": "TEXT_ALLOWCUSTOMGAME"
+ },
+ {
+  "id": "s0993",
+  "lines": 1,
+  "len": 20,
+  "files": [
+   "raw/-Scenes/Application015/Main/1.tscn"
+  ],
+  "src": "File Explorer - Mods"
+ },
+ {
+  "id": "s1040",
+  "lines": 1,
+  "len": 20,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "can i see your face?"
+ },
+ {
+  "id": "s1074",
+  "lines": 1,
+  "len": 20,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Take a look at it..."
+ },
+ {
+  "id": "s1010",
+  "lines": 1,
+  "len": 21,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "where would you live?"
+ },
+ {
+  "id": "s1051",
+  "lines": 1,
+  "len": 21,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center]Painting Task"
+ },
+ {
+  "id": "s1068",
+  "lines": 1,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Are we playing a game?"
+ },
+ {
+  "id": "s1105",
+  "lines": 1,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/Application021/Main/1.tscn"
+  ],
+  "src": "[center][wave]You Win!"
+ },
+ {
+  "id": "s1099",
+  "lines": 1,
+  "len": 23,
+  "files": [
+   "raw/-Scenes/Application020/Main/2.tscn"
+  ],
+  "src": "Packing data to send..."
+ },
+ {
+  "id": "s1029",
+  "lines": 1,
+  "len": 24,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Who is your best friend?"
+ },
+ {
+  "id": "s1070",
+  "lines": 1,
+  "len": 25,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "What's your biggest fear?"
+ },
+ {
+  "id": "s1071",
+  "lines": 1,
+  "len": 25,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[shake]DO NOT ANSWER THAT"
+ },
+ {
+  "id": "s1082",
+  "lines": 1,
+  "len": 25,
+  "files": [
+   "raw/-Scenes/Application020/Main/1.tscn"
+  ],
+  "src": "Membership Registered To:"
+ },
+ {
+  "id": "s1042",
+  "lines": 1,
+  "len": 26,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "What pet would you choose?"
+ },
+ {
+  "id": "s1076",
+  "lines": 1,
+  "len": 26,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Who would you rather kill?"
+ },
+ {
+  "id": "s1110",
+  "lines": 3,
+  "len": 26,
+  "files": [
+   "raw/-Scenes/Application024/Main/1.tscn"
+  ],
+  "src": "LOOK AT\nYOUR OTHER\nMONITOR"
+ },
+ {
+  "id": "s1067",
+  "lines": 1,
+  "len": 27,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Are you afraid of the dark?"
+ },
+ {
+  "id": "s1033",
+  "lines": 1,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "What is your favourite game?"
+ },
+ {
+  "id": "s1050",
+  "lines": 1,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "what is your favourite food?"
+ },
+ {
+  "id": "s0977",
+  "lines": 1,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application009/Main/1.tscn"
+  ],
+  "src": "Kinito is asking something..."
+ }
+]

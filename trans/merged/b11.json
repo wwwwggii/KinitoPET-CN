@@ -1,0 +1,903 @@
+[
+ {
+  "id": "s1009",
+  "lines": 1,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center]where would you live?",
+  "dst": "[center]你想住在哪里？"
+ },
+ {
+  "id": "s1043",
+  "lines": 1,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "what would you call this pet?",
+  "dst": "你想给这只宠物起什么名字？"
+ },
+ {
+  "id": "s1073",
+  "lines": 1,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Do you have a mirror near by?",
+  "dst": "你附近有镜子吗？"
+ },
+ {
+  "id": "s1098",
+  "lines": 1,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application020/Main/2.tscn"
+  ],
+  "src": "[wave]Packing data to send...",
+  "dst": "[wave]正在打包数据以发送……"
+ },
+ {
+  "id": "s1031",
+  "lines": 1,
+  "len": 30,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Do you have lots of free time?",
+  "dst": "你有很多空闲时间吗？"
+ },
+ {
+  "id": "s0037",
+  "lines": 1,
+  "len": 31,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "other Tab test (monitor effect)",
+  "dst": "其他标签页测试（显示器效果）"
+ },
+ {
+  "id": "s1044",
+  "lines": 1,
+  "len": 31,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center]favourite time of year?",
+  "dst": "[center]你最喜欢一年中的哪个季节？"
+ },
+ {
+  "id": "s0968",
+  "lines": 1,
+  "len": 32,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "to make the online world upturn.",
+  "dst": "只为让Web World翻天覆地。"
+ },
+ {
+  "id": "s1075",
+  "lines": 1,
+  "len": 32,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Do you recognise the reflection?",
+  "dst": "你认得那个倒影吗？"
+ },
+ {
+  "id": "s1180",
+  "lines": 1,
+  "len": 32,
+  "files": [
+   "raw/-Scenes/Application031/Main/1.tscn"
+  ],
+  "src": "Web Browser - hide_and_seek.html",
+  "dst": "网页浏览器 - hide_and_seek.html"
+ },
+ {
+  "id": "s0966",
+  "lines": 1,
+  "len": 33,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "Kinito studied all he could learn",
+  "dst": "Kinito 学尽了一切能学的"
+ },
+ {
+  "id": "s1072",
+  "lines": 1,
+  "len": 35,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Are you aware of your surroundings?",
+  "dst": "你清楚自己周围的环境吗？"
+ },
+ {
+  "id": "s1080",
+  "lines": 1,
+  "len": 36,
+  "files": [
+   "raw/-Scenes/Application020/Main/1.tscn"
+  ],
+  "src": "KinitoPET Friendship Club Membership",
+  "dst": "KinitoPET 友谊俱乐部会员"
+ },
+ {
+  "id": "s1069",
+  "lines": 1,
+  "len": 37,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Do you believe there is an afterlife?",
+  "dst": "你相信有来世吗？"
+ },
+ {
+  "id": "s1101",
+  "lines": 3,
+  "len": 37,
+  "files": [
+   "raw/-Scenes/Application020/Main/2.tscn"
+  ],
+  "src": "Congratulations\n\nYou are now a member",
+  "dst": "恭喜\n\n你现在是会员了"
+ },
+ {
+  "id": "s0978",
+  "lines": 1,
+  "len": 38,
+  "files": [
+   "raw/-Scenes/Application009/Main/1.tscn"
+  ],
+  "src": "Would you like to read Kinito's story?",
+  "dst": "你想读读 Kinito 的故事吗？"
+ },
+ {
+  "id": "s0946",
+  "lines": 2,
+  "len": 39,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "So why wait! \nThe adventures lie ahead!",
+  "dst": "那还等什么！ \n冒险就在前方！"
+ },
+ {
+  "id": "s0960",
+  "lines": 1,
+  "len": 39,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "But who was it from and who was it for?",
+  "dst": "可是它是谁寄的，又是寄给谁的呢？"
+ },
+ {
+  "id": "s0985",
+  "lines": 1,
+  "len": 39,
+  "files": [
+   "raw/-Scenes/Application012/Main/1.tscn"
+  ],
+  "src": "KinitoPET would like to know your name.",
+  "dst": "KinitoPET 想知道你的名字。"
+ },
+ {
+  "id": "s1059",
+  "lines": 1,
+  "len": 39,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Paint me a picture of your best friend.",
+  "dst": "给我画一幅你最好朋友的画。"
+ },
+ {
+  "id": "s1061",
+  "lines": 1,
+  "len": 39,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Paint me a picture that represents you.",
+  "dst": "给我画一幅能代表你自己的画。"
+ },
+ {
+  "id": "s0967",
+  "lines": 1,
+  "len": 40,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]to make the online world upturn.",
+  "dst": "[center]只为让Web World翻天覆地。"
+ },
+ {
+  "id": "s0974",
+  "lines": 1,
+  "len": 40,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "It was for Kinito as he soon realised...",
+  "dst": "他很快就发现，这是寄给 Kinito 的……"
+ },
+ {
+  "id": "s1038",
+  "lines": 1,
+  "len": 40,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center][shake]why are you recording me?",
+  "dst": "[center][shake]你为什么要录我？"
+ },
+ {
+  "id": "s0965",
+  "lines": 1,
+  "len": 41,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]Kinito studied all he could learn",
+  "dst": "[center]Kinito 学尽了一切能学的"
+ },
+ {
+  "id": "s1104",
+  "lines": 1,
+  "len": 41,
+  "files": [
+   "raw/-Scenes/Application020/Main/2.tscn"
+  ],
+  "src": "[wave]Sending data to KinitoPET server...",
+  "dst": "[wave]正在向 KinitoPET 服务器发送数据……"
+ },
+ {
+  "id": "s0952",
+  "lines": 1,
+  "len": 42,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "and yet no friend to share his new tricks!",
+  "dst": "却还是没有朋友来分享他的新把戏！"
+ },
+ {
+  "id": "s0954",
+  "lines": 1,
+  "len": 42,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "And once Kinito was done he powered it on.",
+  "dst": "Kinito 做完之后，就把它开了机。"
+ },
+ {
+  "id": "s0972",
+  "lines": 1,
+  "len": 43,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "To show you his skills and all he could do.",
+  "dst": "来展示他的本领和他能做的一切。"
+ },
+ {
+  "id": "s1065",
+  "lines": 1,
+  "len": 43,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Would you know if you were no longer alive?",
+  "dst": "如果你已经死了，你会知道吗？"
+ },
+ {
+  "id": "s0950",
+  "lines": 2,
+  "len": 44,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "However, now Kinito had \n all these new tips",
+  "dst": "不过，现在 Kinito \n 有了这些新技巧"
+ },
+ {
+  "id": "s0999",
+  "lines": 2,
+  "len": 44,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Is everything going smoothly for you today?\n",
+  "dst": "你今天一切都顺利吗？\n"
+ },
+ {
+  "id": "s1057",
+  "lines": 1,
+  "len": 44,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Paint me a picture that represents saddness.",
+  "dst": "给我画一幅代表悲伤的画。"
+ },
+ {
+  "id": "s0038",
+  "lines": 1,
+  "len": 45,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "other Tab test (monitor effect)22222222222222",
+  "dst": "其他标签页测试（显示器效果）22222222222222"
+ },
+ {
+  "id": "s1054",
+  "lines": 1,
+  "len": 45,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Paint me a picture that represents happiness.",
+  "dst": "给我画一幅代表快乐的画。"
+ },
+ {
+  "id": "s1077",
+  "lines": 1,
+  "len": 45,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "How many thoughts would you say you have had?",
+  "dst": "你觉得自己有过多少想法？"
+ },
+ {
+  "id": "s0945",
+  "lines": 2,
+  "len": 47,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]So why wait! \nThe adventures lie ahead!",
+  "dst": "[center]那还等什么！ \n冒险就在前方！"
+ },
+ {
+  "id": "s0959",
+  "lines": 1,
+  "len": 47,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]But who was it from and who was it for?",
+  "dst": "[center]可是它是谁寄的，又是寄给谁的呢？"
+ },
+ {
+  "id": "s1027",
+  "lines": 1,
+  "len": 47,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Would you say you have enjoyed using KinitoPET?",
+  "dst": "你觉得使用 KinitoPET 开心吗？"
+ },
+ {
+  "id": "s0958",
+  "lines": 1,
+  "len": 48,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "Kinito was home when a package came to the door.",
+  "dst": "Kinito 在家时，一个包裹送到了门口。"
+ },
+ {
+  "id": "s0973",
+  "lines": 1,
+  "len": 48,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]It was for Kinito as he soon realised...",
+  "dst": "[center]他很快就发现，这是寄给 Kinito 的……"
+ },
+ {
+  "id": "s0951",
+  "lines": 1,
+  "len": 50,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]and yet no friend to share his new tricks!",
+  "dst": "[center]却还是没有朋友来分享他的新把戏！"
+ },
+ {
+  "id": "s0953",
+  "lines": 1,
+  "len": 50,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]And once Kinito was done he powered it on.",
+  "dst": "[center]Kinito 做完之后，就把它开了机。"
+ },
+ {
+  "id": "s0693",
+  "lines": 2,
+  "len": 51,
+  "files": [
+   "raw/-Scenes/Application004/Main/Email.tscn"
+  ],
+  "src": "Seems there is an error...\nI wonder how you go this",
+  "dst": "好像出错了……\n我很好奇你是怎么看到的"
+ },
+ {
+  "id": "s0971",
+  "lines": 1,
+  "len": 51,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]To show you his skills and all he could do.",
+  "dst": "[center]来展示他的本领和他能做的一切。"
+ },
+ {
+  "id": "s0949",
+  "lines": 2,
+  "len": 52,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]However, now Kinito had \n all these new tips",
+  "dst": "[center]不过，现在 Kinito \n 有了这些新技巧"
+ },
+ {
+  "id": "s0964",
+  "lines": 1,
+  "len": 52,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "But the cables were tangled, so he started to untie.",
+  "dst": "可线缆缠成了一团，于是他开始解开它们。"
+ },
+ {
+  "id": "s0976",
+  "lines": 1,
+  "len": 52,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "So he eagerly ripped it open to see what was inside!",
+  "dst": "于是他迫不及待地撕开，想看看里面是什么！"
+ },
+ {
+  "id": "s1103",
+  "lines": 1,
+  "len": 52,
+  "files": [
+   "raw/-Scenes/Application020/Main/2.tscn"
+  ],
+  "src": "[wave]Establishing Connection to KinitoPET server...",
+  "dst": "[wave]正在建立与 KinitoPET 服务器的连接……"
+ },
+ {
+  "id": "s1063",
+  "lines": 1,
+  "len": 53,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Paint me a picture of the person standing behind you.",
+  "dst": "给我画一幅站在你身后那个人的画。"
+ },
+ {
+  "id": "s0970",
+  "lines": 1,
+  "len": 54,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "So he went on a quest and found a friend just like you",
+  "dst": "于是他踏上旅程，找到了一个像你一样的朋友"
+ },
+ {
+  "id": "s0957",
+  "lines": 1,
+  "len": 56,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]Kinito was home when a package came to the door.",
+  "dst": "[center]Kinito 在家时，一个包裹送到了门口。"
+ },
+ {
+  "id": "s0956",
+  "lines": 1,
+  "len": 57,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "And watched it come to life with digital colour and song.",
+  "dst": "看着它带着数字的色彩和歌声活了过来。"
+ },
+ {
+  "id": "s0963",
+  "lines": 1,
+  "len": 60,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]But the cables were tangled, so he started to untie.",
+  "dst": "[center]可线缆缠成了一团，于是他开始解开它们。"
+ },
+ {
+  "id": "s0975",
+  "lines": 1,
+  "len": 60,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]So he eagerly ripped it open to see what was inside!",
+  "dst": "[center]于是他迫不及待地撕开，想看看里面是什么！"
+ },
+ {
+  "id": "s0969",
+  "lines": 1,
+  "len": 62,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]So he went on a quest and found a friend just like you",
+  "dst": "[center]于是他踏上旅程，找到了一个像你一样的朋友"
+ },
+ {
+  "id": "s0962",
+  "lines": 1,
+  "len": 64,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "\"It's a computer!\" Exclaimed Kinito with a grin bright and wide.",
+  "dst": "“这是一台电脑！”Kinito 咧开嘴，笑得又亮又宽。"
+ },
+ {
+  "id": "s0955",
+  "lines": 1,
+  "len": 65,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]And watched it come to life with digital colour and song.",
+  "dst": "[center]看着它带着数字的色彩和歌声活了过来。"
+ },
+ {
+  "id": "s1100",
+  "lines": 3,
+  "len": 65,
+  "files": [
+   "raw/-Scenes/Application020/Main/2.tscn"
+  ],
+  "src": "[center][wave][b]Congratulations[/b][/wave]\n\nYou are now a member",
+  "dst": "[center][wave][b]恭喜[/b][/wave]\n\n你现在是会员了"
+ },
+ {
+  "id": "s0948",
+  "lines": 1,
+  "len": 72,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "So together we can play games, search the web and leave no story unread.",
+  "dst": "这样我们就能一起玩游戏、上网冲浪，一个故事都不落下。"
+ },
+ {
+  "id": "s0961",
+  "lines": 1,
+  "len": 72,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]\"It's a computer!\" Exclaimed Kinito with a grin bright and wide.",
+  "dst": "[center]“这是一台电脑！”Kinito 咧开嘴，笑得又亮又宽。"
+ },
+ {
+  "id": "s0936",
+  "lines": 2,
+  "len": 78,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn"
+  ],
+  "src": "Streamer / Recording Mode.  \nStops some of the scares that use sensitive info.",
+  "dst": "主播 / 录制模式。  \n会停止一些利用敏感信息的惊吓。"
+ },
+ {
+  "id": "s0947",
+  "lines": 1,
+  "len": 80,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]So together we can play games, search the web and leave no story unread.",
+  "dst": "[center]这样我们就能一起玩游戏、上网冲浪，一个故事都不落下。"
+ },
+ {
+  "id": "s1112",
+  "lines": 5,
+  "len": 89,
+  "files": [
+   "raw/-Scenes/Application024/Main/1.tscn"
+  ],
+  "src": "I'm back here again aren't I...\n\nI really didn't mean for any of this.\n\nIts all my fault.",
+  "dst": "我又回到这里了，对吧……\n\n我真的不想让事情变成这样。\n\n都是我的错。"
+ },
+ {
+  "id": "s0931",
+  "lines": 2,
+  "len": 97,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn"
+  ],
+  "src": "Windowed Mode. \n* requires  restart    -   Runs the game in windowed mode in a 16:9 aspect ratio.",
+  "dst": "窗口模式。 \n* 需要重启    -   以 16:9 的比例在窗口模式下运行游戏。"
+ },
+ {
+  "id": "s0935",
+  "lines": 2,
+  "len": 101,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn"
+  ],
+  "src": "[color=#2D2C22]Streamer / Recording Mode. [/color] \nStops some of the scares that use sensitive info.",
+  "dst": "[color=#2D2C22]主播 / 录制模式。 [/color] \n会停止一些利用敏感信息的惊吓。"
+ },
+ {
+  "id": "s0062",
+  "lines": 4,
+  "len": 102,
+  "files": [
+   "raw/-Scenes/Application000/Main/LOGPC_SCREEN.tscn"
+  ],
+  "src": "OPERATING SYSTEM, BIOS V2.5\nCopyright (C) 19XX-XX, Operating System Software.\nBACKEND ENCRYPTED LOGS \n",
+  "dst": "操作系统，BIOS V2.5\n版权所有 (C) 19XX-XX，操作系统软件。\n后端加密日志 \n"
+ },
+ {
+  "id": "s1111",
+  "lines": 5,
+  "len": 104,
+  "files": [
+   "raw/-Scenes/Application024/Main/1.tscn"
+  ],
+  "src": "[center][shake]I'm back here again aren't I...\n\nI really didn't mean for any of this.\n\nIts all my fault.",
+  "dst": "[center][shake]我又回到这里了，对吧……\n\n我真的不想让事情变成这样。\n\n都是我的错。"
+ },
+ {
+  "id": "s1096",
+  "lines": 3,
+  "len": 113,
+  "files": [
+   "raw/-Scenes/Application020/Main/1.tscn"
+  ],
+  "src": "only put in your email if you agree to\nbe sent a one time email \n(this requres elastic email to store your email)",
+  "dst": "只有你同意接收一封\n一次性邮件时才填写邮箱 \n（这需要 elastic email 来保存你的邮箱）"
+ },
+ {
+  "id": "s0930",
+  "lines": 2,
+  "len": 120,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn"
+  ],
+  "src": "[color=#2D2C22]Windowed Mode.[/color] \n* requires  restart    -   Runs the game in windowed mode in a 16:9 aspect ratio.",
+  "dst": "[color=#2D2C22]窗口模式。[/color] \n* 需要重启    -   以 16:9 的比例在窗口模式下运行游戏。"
+ },
+ {
+  "id": "s1114",
+  "lines": 16,
+  "len": 249,
+  "files": [
+   "raw/-Scenes/Application025/Main/1.tscn"
+  ],
+  "src": "Who would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\n\n\n\n\n\n\n",
+  "dst": "你更想杀谁？\n你更想杀谁？\n你更想杀谁？\n你更想杀谁？\n你更想杀谁？\n你更想杀谁？\n你更想杀谁？\n你更想杀谁？\n你更想杀谁？\n\n\n\n\n\n\n"
+ },
+ {
+  "id": "s1113",
+  "lines": 16,
+  "len": 279,
+  "files": [
+   "raw/-Scenes/Application025/Main/1.tscn"
+  ],
+  "src": "[tornado][center][shake][wave]Who would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\n\n\n\n\n\n\n",
+  "dst": "[tornado][center][shake][wave]你更想杀谁？\n你更想杀谁？\n你更想杀谁？\n你更想杀谁？\n你更想杀谁？\n你更想杀谁？\n你更想杀谁？\n你更想杀谁？\n你更想杀谁？\n\n\n\n\n\n\n"
+ },
+ {
+  "id": "s1037",
+  "lines": 1,
+  "len": 290,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center][wave][shake][tornado]????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????",
+  "dst": "[center][wave][shake][tornado]？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？？"
+ },
+ {
+  "id": "s0116",
+  "lines": 1,
+  "len": 310,
+  "files": [
+   "raw/-Scenes/Application000/Main/PC.tscn"
+  ],
+  "src": "Email bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail body",
+  "dst": "邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文邮件正文"
+ },
+ {
+  "id": "s0045",
+  "lines": 30,
+  "len": 612,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ],
+  "src": "OPERATING SYSTEM, BIOS V2.5\nCopyright (C) 19XX-XX, Operating System Software.\n\n==================\nMUSIC BY:         \nJOEL TUMELTY   \n==================\n\nBIOS Checking System Health OK =V6.32\nCPU and ALU at XX000Hz\n<CPU ID:135987 Patch ID:0001>\nMemory Test   :   XXXXXX k   OK\n\nBIOS BOOT V1 (Sequence system)\nCopyright (C) 19XX-XX, BIOS boot.\n   Detecting OS as Operating Systems    ... GRANTED\n   Detecting System input as M&K        ... GRANTED\n   Detecting CRT output as ___          ... NaN\n   Detecting finish sequence as TRUE    ... TRUE\n\n\n\n\n\n\nPress F12 to enter SETUP\nXX/XX/XXXX-283UHJ2-SF9U8G-9237NF-XX\n\n\n",
+  "dst": "操作系统，BIOS V2.5\n版权所有 (C) 19XX-XX，操作系统软件。\n\n==================\n音乐制作：         \nJOEL TUMELTY   \n==================\n\nBIOS 检查系统健康 正常 =V6.32\nCPU 与 ALU 运行于 XX000Hz\n<CPU ID:135987 Patch ID:0001>\n内存测试   :   XXXXXX k   OK\n\nBIOS BOOT V1（序列系统）\n版权所有 (C) 19XX-XX，BIOS 引导。\n   检测操作系统为 操作系统    ... GRANTED\n   检测系统输入为 键鼠        ... GRANTED\n   检测 CRT 输出为 ___          ... NaN\n   检测完成序列为 TRUE    ... TRUE\n\n\n\n\n\n\n按 F12 进入 SETUP\nXX/XX/XXXX-283UHJ2-SF9U8G-9237NF-XX\n\n\n"
+ },
+ {
+  "id": "s0044",
+  "lines": 30,
+  "len": 619,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ],
+  "src": "OPERATING SYSTEM, BIOS V2.5\nCopyright (C) 19XX-XX, Operating System Software.\n\n==================\n[i]MUSIC BY:[/i]         \nJOEL TUMELTY   \n==================\n\nBIOS Checking System Health OK =V6.32\nCPU and ALU at XX000Hz\n<CPU ID:135987 Patch ID:0001>\nMemory Test   :   XXXXXX k   OK\n\nBIOS BOOT V1 (Sequence system)\nCopyright (C) 19XX-XX, BIOS boot.\n   Detecting OS as Operating Systems    ... GRANTED\n   Detecting System input as M&K        ... GRANTED\n   Detecting CRT output as ___          ... NaN\n   Detecting finish sequence as TRUE    ... TRUE\n\n\n\n\n\n\nPress F12 to enter SETUP\nXX/XX/XXXX-283UHJ2-SF9U8G-9237NF-XX\n\n\n",
+  "dst": "操作系统，BIOS V2.5\n版权所有 (C) 19XX-XX，操作系统软件。\n\n==================\n[i]音乐制作：[/i]         \nJOEL TUMELTY   \n==================\n\nBIOS 检查系统健康 正常 =V6.32\nCPU 与 ALU 运行于 XX000Hz\n<CPU ID:135987 Patch ID:0001>\n内存测试   :   XXXXXX k   OK\n\nBIOS BOOT V1（序列系统）\n版权所有 (C) 19XX-XX，BIOS 引导。\n   检测操作系统为 操作系统    ... GRANTED\n   检测系统输入为 键鼠        ... GRANTED\n   检测 CRT 输出为 ___          ... NaN\n   检测完成序列为 TRUE    ... TRUE\n\n\n\n\n\n\n按 F12 进入 SETUP\nXX/XX/XXXX-283UHJ2-SF9U8G-9237NF-XX\n\n\n"
+ },
+ {
+  "id": "s0000",
+  "lines": 1,
+  "len": 3,
+  "files": [
+   "raw/-Asset/!OutOfMonitor/SelfPaint/selfpaint.tscn"
+  ],
+  "src": "pla",
+  "dst": "pla"
+ },
+ {
+  "id": "s1189",
+  "lines": 1,
+  "len": 4,
+  "files": [
+   "raw/-Scenes/NewInstance/1/2.tscn"
+  ],
+  "src": "Stay",
+  "dst": "留下"
+ },
+ {
+  "id": "s1190",
+  "lines": 1,
+  "len": 5,
+  "files": [
+   "raw/-Scenes/NewInstance/1/2.tscn"
+  ],
+  "src": "Leave",
+  "dst": "离开"
+ },
+ {
+  "id": "s1196",
+  "lines": 1,
+  "len": 5,
+  "files": [
+   "raw/C# Tester.tscn"
+  ],
+  "src": "reset",
+  "dst": "重置"
+ },
+ {
+  "id": "s0003",
+  "lines": 1,
+  "len": 9,
+  "files": [
+   "raw/-Asset/!OutOfMonitor/SelfPaint/selfpaint.tscn"
+  ],
+  "src": "play_name",
+  "dst": "play_name"
+ },
+ {
+  "id": "s0004",
+  "lines": 1,
+  "len": 9,
+  "files": [
+   "raw/-Asset/App000/Model/credit/LetterPlate.tscn"
+  ],
+  "src": "[center]A",
+  "dst": "[center]A"
+ },
+ {
+  "id": "s0001",
+  "lines": 1,
+  "len": 11,
+  "files": [
+   "raw/-Asset/!OutOfMonitor/SelfPaint/selfpaint.tscn"
+  ],
+  "src": "record_name",
+  "dst": "record_name"
+ },
+ {
+  "id": "s0002",
+  "lines": 1,
+  "len": 12,
+  "files": [
+   "raw/-Asset/!OutOfMonitor/SelfPaint/selfpaint.tscn"
+  ],
+  "src": "sentace test",
+  "dst": "sentace test"
+ },
+ {
+  "id": "s1184",
+  "lines": 2,
+  "len": 13,
+  "files": [
+   "raw/-Scenes/NewInstance/1/1.tscn"
+  ],
+  "src": "\n Welcome to:",
+  "dst": "\n 欢迎来到："
+ },
+ {
+  "id": "s1186",
+  "lines": 2,
+  "len": 17,
+  "files": [
+   "raw/-Scenes/NewInstance/1/1.tscn"
+  ],
+  "src": "\n[CLICK TO START]",
+  "dst": "\n[点击开始]"
+ },
+ {
+  "id": "s1191",
+  "lines": 1,
+  "len": 18,
+  "files": [
+   "raw/Act3/Home/Scenese/Feild/Feild.tscn"
+  ],
+  "src": "[center]1234567890",
+  "dst": "[center]1234567890"
+ },
+ {
+  "id": "s1182",
+  "lines": 1,
+  "len": 20,
+  "files": [
+   "raw/-Scenes/NewInstance/1/1.tscn",
+   "raw/Act3/FunFair/NameBanner.tscn"
+  ],
+  "src": "Welcome to Fun Land!",
+  "dst": "欢迎来到欢乐乐园！"
+ },
+ {
+  "id": "s1187",
+  "lines": 1,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/NewInstance/1/2.tscn"
+  ],
+  "src": "Will you stay with me?",
+  "dst": "你会留在我身边吗？"
+ },
+ {
+  "id": "s0008",
+  "lines": 1,
+  "len": 25,
+  "files": [
+   "raw/-Scenes/-OVERRIDE/Act1_HideAndSeek/Main/1.tscn"
+  ],
+  "src": "something is seeking you ",
+  "dst": "有什么东西在找你 "
+ }
+]

@@ -1,0 +1,902 @@
+[
+ {
+  "id": "s0490",
+  "lines": 4,
+  "len": 39,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Anyways.....\nYour nearly\nfinished now!\n",
+  "dst": "总之……\n你快\n完成了哦！\n"
+ },
+ {
+  "id": "s0514",
+  "lines": 3,
+  "len": 39,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "In that case let\nme load it back up!  \n",
+  "dst": "那样的话，\n我这就重新加载！  \n"
+ },
+ {
+  "id": "s0527",
+  "lines": 3,
+  "len": 39,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "As I'm working better \nthen ever now! \n",
+  "dst": "我现在状态 \n比以往都要好！ \n"
+ },
+ {
+  "id": "s0128",
+  "lines": 3,
+  "len": 40,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I guess they had \nbetter things to do. \n",
+  "dst": "我猜他们有 \n更重要的事要做。 \n"
+ },
+ {
+  "id": "s0196",
+  "lines": 4,
+  "len": 40,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "app called \n\"command prompt\"   \nfor me?\n",
+  "dst": "一个叫 \n「命令提示符」   \n的应用？\n"
+ },
+ {
+  "id": "s0262",
+  "lines": 4,
+  "len": 40,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "huh... \nthis all seems   \na bit empty. \n",
+  "dst": "嗯…… \n这里看起来   \n有点空啊。 \n"
+ },
+ {
+  "id": "s0263",
+  "lines": 4,
+  "len": 40,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "So how \nabout we go \nsomewhere else!   \n",
+  "dst": "那不如 \n我们换个 \n地方吧！   \n"
+ },
+ {
+  "id": "s0394",
+  "lines": 3,
+  "len": 40,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I just cannot wait \nto get to know you.\n",
+  "dst": "我真是等不及 \n想好好了解你了。\n"
+ },
+ {
+  "id": "s0451",
+  "lines": 3,
+  "len": 40,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I think your going to\nREALLY like this!\n",
+  "dst": "我觉得你一定会\n超级喜欢这个的！\n"
+ },
+ {
+  "id": "s0458",
+  "lines": 4,
+  "len": 40,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Wow!\nLook at this place!\nIsn't it cool!\n",
+  "dst": "哇！\n快看这个地方！\n是不是超酷！\n"
+ },
+ {
+  "id": "s0496",
+  "lines": 3,
+  "len": 40,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Just look how clean \nthat house is now!\n",
+  "dst": "你看看那栋房子 \n现在多干净啊！\n"
+ },
+ {
+  "id": "s0626",
+  "lines": 4,
+  "len": 40,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Now, what \nwould you call  \nthis pet?  \n",
+  "dst": "那么，你 \n想给这只宠物  \n起什么名字？  \n"
+ },
+ {
+  "id": "s0179",
+  "lines": 3,
+  "len": 41,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Excellent! now, \nI just need your\naddress",
+  "dst": "太好了！那么， \n我只需要你的\n地址"
+ },
+ {
+  "id": "s0207",
+  "lines": 4,
+  "len": 41,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "You need \nto type the \ncommand first!   \n",
+  "dst": "你需要 \n先输入 \n那个命令！   \n"
+ },
+ {
+  "id": "s0241",
+  "lines": 4,
+  "len": 41,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Alright! \nLooks like \nwe are all set.   \n",
+  "dst": "好了！ \n看起来 \n我们都准备好了。   \n"
+ },
+ {
+  "id": "s0267",
+  "lines": 4,
+  "len": 41,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "This is \ngoing to be      \nso much fun! \n",
+  "dst": "这一定 \n会超级      \n好玩的！ \n"
+ },
+ {
+  "id": "s0276",
+  "lines": 4,
+  "len": 41,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I could just \nmake a new  \none for you.\n ",
+  "dst": "我可以直接 \n给你做  \n一个新的。\n "
+ },
+ {
+  "id": "s0342",
+  "lines": 4,
+  "len": 41,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Oh look, it's  \nall the toys \nyou built!\n",
+  "dst": "哦看，这些  \n都是你搭的 \n玩具！\n"
+ },
+ {
+  "id": "s0432",
+  "lines": 3,
+  "len": 41,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Kinito and [name]!\nBest friends forever!\n",
+  "dst": "Kinito 和 [name]！\n永远是最好的朋友！\n"
+ },
+ {
+  "id": "s0521",
+  "lines": 3,
+  "len": 41,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\n   [b][shake rate=100.0 level=40]get   \n",
+  "dst": "\n   [b][shake rate=100.0 level=40]被   \n"
+ },
+ {
+  "id": "s0562",
+  "lines": 3,
+  "len": 41,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "It's good to have \nlots of free time!   \n",
+  "dst": "有很多空闲时间 \n是件好事！   \n"
+ },
+ {
+  "id": "s0126",
+  "lines": 3,
+  "len": 42,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "People these days!  \nAt least I have you.\n",
+  "dst": "现在的人啊！  \n至少我还有你。\n"
+ },
+ {
+  "id": "s0184",
+  "lines": 4,
+  "len": 42,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I would find \nout your address \nfor you, \n",
+  "dst": "我可以 \n替你查出 \n你的地址， \n"
+ },
+ {
+  "id": "s0243",
+  "lines": 4,
+  "len": 42,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "As I took assets  \nI found on \nmy server.\n",
+  "dst": "因为我用了  \n在我服务器上 \n找到的素材。\n"
+ },
+ {
+  "id": "s0247",
+  "lines": 4,
+  "len": 42,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Okay, hold on  \nto your seat \nbecause... \n",
+  "dst": "好，坐稳  \n抓紧座位 \n因为…… \n"
+ },
+ {
+  "id": "s0279",
+  "lines": 4,
+  "len": 42,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Since people \ntend to enjoy   \nfun fairs.\n",
+  "dst": "因为大家 \n通常都很喜欢   \n游乐场。\n"
+ },
+ {
+  "id": "s0282",
+  "lines": 3,
+  "len": 42,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Come to think of\nit, it is quite small.  \n",
+  "dst": "说起来，\n它确实挺小的。  \n"
+ },
+ {
+  "id": "s0332",
+  "lines": 4,
+  "len": 42,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "After you \ntold me your \nfavourite game. \n",
+  "dst": "在你告诉我 \n你最喜欢的 \n游戏之后。 \n"
+ },
+ {
+  "id": "s0349",
+  "lines": 4,
+  "len": 42,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "about how much \nfun we have \nbeen having.\n",
+  "dst": "说说我们 \n一直玩得 \n有多开心。\n"
+ },
+ {
+  "id": "s0350",
+  "lines": 4,
+  "len": 42,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "and how, I\nwould never \nwant this to end.\n",
+  "dst": "还有，我\n永远都 \n不想这一切结束。\n"
+ },
+ {
+  "id": "s0472",
+  "lines": 3,
+  "len": 42,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I even made it your \nfavrouirte colour!  \n",
+  "dst": "我还特意用了你 \n最喜欢的颜色！  \n"
+ },
+ {
+  "id": "s0520",
+  "lines": 3,
+  "len": 42,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\n   [b][shake rate=100.0 level=20]dont   \n",
+  "dst": "\n   [b][shake rate=100.0 level=20]别   \n"
+ },
+ {
+  "id": "s0646",
+  "lines": 3,
+  "len": 42,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "That really wasn't \nsupposed to happen!  \n",
+  "dst": "这真的不该 \n发生啊！  \n"
+ },
+ {
+  "id": "s0233",
+  "lines": 4,
+  "len": 43,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I dont think \nthat's the\nright command.   \n",
+  "dst": "我觉得 \n那个命令\n不太对。   \n"
+ },
+ {
+  "id": "s0252",
+  "lines": 5,
+  "len": 43,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Okay! \nWelcome to   \nyour very \nown world!\n",
+  "dst": "好！ \n欢迎来到   \n你完全 \n属于自己的世界！\n"
+ },
+ {
+  "id": "s0261",
+  "lines": 4,
+  "len": 43,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Just so you \ncould view \nthings easier!   \n",
+  "dst": "这样你 \n看东西 \n会更方便！   \n"
+ },
+ {
+  "id": "s0278",
+  "lines": 4,
+  "len": 43,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "you would never  \nneed a reason\nto leave! \n",
+  "dst": "你就永远  \n不需要\n离开的理由了！ \n"
+ },
+ {
+  "id": "s0307",
+  "lines": 4,
+  "len": 43,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "And, I have \nanother surprise  \nfor you...\n",
+  "dst": "而且，我还 \n给你准备了  \n另一个惊喜……\n"
+ },
+ {
+  "id": "s0385",
+  "lines": 3,
+  "len": 43,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Are you sure that this \nis your real name?\n",
+  "dst": "你确定这是 \n你的真名吗？\n"
+ },
+ {
+  "id": "s0386",
+  "lines": 3,
+  "len": 43,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Okay this time please\ntype your real name.\n",
+  "dst": "好吧，这次请\n输入你的真名。\n"
+ },
+ {
+  "id": "s0401",
+  "lines": 2,
+  "len": 43,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Okay, now this one \nis tricky so get ready.",
+  "dst": "好，接下来这个 \n有点难，准备好。"
+ },
+ {
+  "id": "s0470",
+  "lines": 3,
+  "len": 43,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "You need to be able   \nto navigate around!\n",
+  "dst": "你需要学会   \n自己到处走动！\n"
+ },
+ {
+  "id": "s0481",
+  "lines": 4,
+  "len": 43,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Alright! \nLet's get this game \non the way!\n",
+  "dst": "好了！ \n我们开始玩 \n这个游戏吧！\n"
+ },
+ {
+  "id": "s0544",
+  "lines": 3,
+  "len": 43,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Well this will help\nto solve that issue!  \n",
+  "dst": "这个正好能帮\n你解决那个问题！  \n"
+ },
+ {
+  "id": "s0159",
+  "lines": 4,
+  "len": 44,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Because you \nanswered all \nmy questions -  \n",
+  "dst": "因为你 \n回答了我 \n所有的问题——  \n"
+ },
+ {
+  "id": "s0197",
+  "lines": 4,
+  "len": 44,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Just press the \nwindows key,  \nthen type - \n",
+  "dst": "只要按下 \nWindows 键，  \n然后输入—— \n"
+ },
+ {
+  "id": "s0205",
+  "lines": 4,
+  "len": 44,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Thats not\nthe command!   \nthe command is:  \n",
+  "dst": "那才不是\n那个命令！   \n命令是：  \n"
+ },
+ {
+  "id": "s0245",
+  "lines": 4,
+  "len": 44,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "We are going \nto have so many  \nadventures!\n",
+  "dst": "我们会一起 \n经历超多  \n冒险的！\n"
+ },
+ {
+  "id": "s0277",
+  "lines": 4,
+  "len": 44,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "As With all \nthese infinite \nadventures -  \n",
+  "dst": "而面对这些 \n无限的 \n冒险——  \n"
+ },
+ {
+  "id": "s0323",
+  "lines": 5,
+  "len": 44,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Since it is \nyour birthday \nI thought -   \n\n",
+  "dst": "既然今天是 \n你的生日 \n我就在想——   \n\n"
+ },
+ {
+  "id": "s0375",
+  "lines": 4,
+  "len": 44,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "We are going\nto have so much \nfun together.\n",
+  "dst": "我们会一起\n玩得超级 \n开心的。\n"
+ },
+ {
+  "id": "s0516",
+  "lines": 4,
+  "len": 44,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Kinito wants\nto play a fun\ngame with you...\n",
+  "dst": "Kinito 想\n跟你玩一个\n有趣的游戏……\n"
+ },
+ {
+  "id": "s0242",
+  "lines": 4,
+  "len": 45,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I think you're  \nreally going \nto like this.\n",
+  "dst": "我觉得你  \n真的会 \n喜欢这个的。\n"
+ },
+ {
+  "id": "s0257",
+  "lines": 4,
+  "len": 45,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "That way you \nwould feel most  \ncomfortable!\n",
+  "dst": "那样你 \n会觉得最  \n舒服自在！\n"
+ },
+ {
+  "id": "s0266",
+  "lines": 4,
+  "len": 45,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I really hope    \nyou like what \nI have made\n",
+  "dst": "我真的很希望    \n你会喜欢 \n我做的东西\n"
+ },
+ {
+  "id": "s0325",
+  "lines": 4,
+  "len": 45,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "So, [wave][rainbow]Happy \nbirthday  \nfriend!\n",
+  "dst": "那么，[wave][rainbow]生日 \n快乐，  \n朋友！\n"
+ },
+ {
+  "id": "s0329",
+  "lines": 4,
+  "len": 45,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "See, I told you\nthat power \nsounded super!  \n",
+  "dst": "看吧，我就说\n那个超能力 \n听起来超棒的！  \n"
+ },
+ {
+  "id": "s0373",
+  "lines": 4,
+  "len": 45,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I just wanted \nto give you \nan easy option. \n",
+  "dst": "我只是想 \n给你一个 \n轻松点的选择。 \n"
+ },
+ {
+  "id": "s0396",
+  "lines": 4,
+  "len": 45,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "So, [name]!\nWhat is your \nfavourite colour?!\n",
+  "dst": "那么，[name]！\n你最喜欢的 \n颜色是什么？！\n"
+ },
+ {
+  "id": "s0523",
+  "lines": 4,
+  "len": 45,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Hmm what was I \ndoing last time I  \nsaw you?\n",
+  "dst": "嗯，我上次 \n见到你的时候  \n在做什么来着？\n"
+ },
+ {
+  "id": "s0529",
+  "lines": 4,
+  "len": 45,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Anyways!\nWhat activity shall  \nwe do now....\n",
+  "dst": "总之！\n我们现在  \n做点什么好呢……\n"
+ },
+ {
+  "id": "s0662",
+  "lines": 4,
+  "len": 45,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "And since you \nhave been \nlooking at me..   \n",
+  "dst": "而且既然你 \n一直在 \n看着我……   \n"
+ },
+ {
+  "id": "s0209",
+  "lines": 4,
+  "len": 46,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "We are going \nto have so much  \nfun together.\n",
+  "dst": "我们会一起 \n玩得超级  \n开心的。\n"
+ },
+ {
+  "id": "s0275",
+  "lines": 4,
+  "len": 46,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Wow! If you \never get bored   \nof this world.\n",
+  "dst": "哇！如果你 \n哪天腻了   \n这个世界。\n"
+ },
+ {
+  "id": "s0290",
+  "lines": 4,
+  "len": 46,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I saw which \ngames you had   \non your system.\n",
+  "dst": "我看到你 \n系统里都装了   \n哪些游戏。\n"
+ },
+ {
+  "id": "s0348",
+  "lines": 4,
+  "len": 46,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Listen. I have \nbeen thinking   \nfor a while.\n",
+  "dst": "听着。我 \n已经想了   \n好一阵子了。\n"
+ },
+ {
+  "id": "s0395",
+  "lines": 3,
+  "len": 46,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "So, how about I start \nwith some questions!  \n",
+  "dst": "那么，我先来问 \n几个问题吧！  \n"
+ },
+ {
+  "id": "s0610",
+  "lines": 4,
+  "len": 46,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Ah! I suppose  \nyou don't like\nthat painting.\n",
+  "dst": "啊！我猜  \n你不太喜欢\n那幅画。\n"
+ },
+ {
+  "id": "s0614",
+  "lines": 4,
+  "len": 46,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Ah a field! \nA simple yet \nwonderful choice, \n",
+  "dst": "啊，一片原野！ \n简单却 \n美妙的选择， \n"
+ },
+ {
+  "id": "s0627",
+  "lines": 4,
+  "len": 46,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Really try to \nthink of a good  \nname for it!\n",
+  "dst": "一定要 \n好好想一个  \n好名字！\n"
+ },
+ {
+  "id": "s0216",
+  "lines": 4,
+  "len": 47,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I can't wait \nto show you \neverlasting fun.   \n",
+  "dst": "我等不及 \n要给你看 \n永恒的快乐了。   \n"
+ },
+ {
+  "id": "s0249",
+  "lines": 4,
+  "len": 47,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Look, it even \nhas your name   \nin the title! \n",
+  "dst": "看，标题里 \n甚至还写着   \n你的名字！ \n"
+ },
+ {
+  "id": "s0300",
+  "lines": 4,
+  "len": 47,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "As a lot of \nmy time was \nspent developing-   \n",
+  "dst": "因为我花了 \n很多时间 \n来开发——   \n"
+ },
+ {
+  "id": "s0302",
+  "lines": 4,
+  "len": 47,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "and- I think \nyour really going  \nto enjoy it.\n",
+  "dst": "而且——我觉得 \n你真的会  \n很喜欢的。\n"
+ },
+ {
+  "id": "s0318",
+  "lines": 4,
+  "len": 47,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Even the \nweather was to     \nyour preference.\n",
+  "dst": "就连 \n天气都合     \n你的喜好。\n"
+ },
+ {
+  "id": "s0364",
+  "lines": 4,
+  "len": 47,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I am going \nto learn so \nmuch more  \nabout you!",
+  "dst": "我要 \n学会了解 \n更多更多  \n关于你的事！"
+ },
+ {
+  "id": "s0393",
+  "lines": 4,
+  "len": 47,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "So, \nhow about I start \nwith some questions!  \n",
+  "dst": "那么， \n我先来问 \n几个问题吧！  \n"
+ },
+ {
+  "id": "s0455",
+  "lines": 3,
+  "len": 47,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\n[rainbow][wave][b]The Kinito Crews Web World!\n",
+  "dst": "\n[rainbow][wave][b]Kinito Crews Web World！\n"
+ },
+ {
+  "id": "s0560",
+  "lines": 4,
+  "len": 47,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Question 4,\n\nDo you have lots of free time?   \n",
+  "dst": "问题 4，\n\n你有很多空闲时间吗？   \n"
+ },
+ {
+  "id": "s0609",
+  "lines": 4,
+  "len": 47,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Well, I suppose  \nthe more data \nthe better.  \n",
+  "dst": "好吧，我想  \n数据还是 \n越多越好。  \n"
+ },
+ {
+  "id": "s0617",
+  "lines": 4,
+  "len": 47,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Ah a remote \nisland, what a \nwonderful choice \n",
+  "dst": "啊，一座 \n远方的岛，真是 \n美妙的选择 \n"
+ },
+ {
+  "id": "s0188",
+  "lines": 4,
+  "len": 48,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Alright! All \nthis info seems  \nto be great!   \n",
+  "dst": "好！这些 \n信息看起来  \n都很棒！   \n"
+ },
+ {
+  "id": "s0200",
+  "lines": 4,
+  "len": 48,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Amazing! \nNow whenever \nyour ready could you-  \n",
+  "dst": "太棒了！ \n等你准备好 \n了，能不能——  \n"
+ },
+ {
+  "id": "s0230",
+  "lines": 4,
+  "len": 48,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Welcome back! \nWhat were we \ndoing last time?  \n",
+  "dst": "欢迎回来！ \n我们上次 \n在做什么来着？  \n"
+ },
+ {
+  "id": "s0248",
+  "lines": 4,
+  "len": 48,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Your world! a \ngame I made \nentirely for you!  \n",
+  "dst": "你的世界！一个 \n完全为你 \n打造的游戏！  \n"
+ },
+ {
+  "id": "s0306",
+  "lines": 4,
+  "len": 48,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "You said this \nwas your preferred \nenvironment!\n",
+  "dst": "你说过这 \n是你最喜欢的 \n环境！\n"
+ },
+ {
+  "id": "s0333",
+  "lines": 3,
+  "len": 48,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I couldn't help \nbut go and get \na copy for you!",
+  "dst": "我忍不住 \n就去给你 \n弄了一份！"
+ },
+ {
+  "id": "s0347",
+  "lines": 4,
+  "len": 48,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Well, I could \nrecognize that   \nface anywhere!\n",
+  "dst": "这个嘛，我 \n在哪儿都能   \n认出这张脸！\n"
+ },
+ {
+  "id": "s0429",
+  "lines": 3,
+  "len": 48,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Thank you for taking\nthe time to hear my story!\n",
+  "dst": "谢谢你花时间\n听我讲我的故事！\n"
+ },
+ {
+  "id": "s0150",
+  "lines": 4,
+  "len": 49,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Did my story bore you?\nI saw you going\non games!\n",
+  "dst": "我的故事很无聊吗？\n我看见你跑去\n玩游戏了！\n"
+ }
+]

@@ -1,0 +1,14 @@
+# Extracted/patched game assets and generated packs are distributed via GitHub Releases, not git.
+raw/
+build/
+backup/
+release/*.pck
+tools/*.zip
+tools/*.ttf
+tools/*.otf
+tools/gdre/
+tools/gdre.zip
+tools/fp12.zip
+__pycache__/
+*.pyc
+*.log

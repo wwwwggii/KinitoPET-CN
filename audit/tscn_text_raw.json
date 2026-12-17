@@ -1,0 +1,3282 @@
+[
+ {
+  "file": "raw/C# Tester.tscn",
+  "key": "text",
+  "raw": "\"reset\""
+ },
+ {
+  "file": "raw/-Asset/!OutOfMonitor/SelfPaint/selfpaint.tscn",
+  "key": "text",
+  "raw": "\"pla\""
+ },
+ {
+  "file": "raw/-Asset/!OutOfMonitor/SelfPaint/selfpaint.tscn",
+  "key": "text",
+  "raw": "\"pla\""
+ },
+ {
+  "file": "raw/-Asset/!OutOfMonitor/SelfPaint/selfpaint.tscn",
+  "key": "placeholder_text",
+  "raw": "\"record_name\""
+ },
+ {
+  "file": "raw/-Asset/!OutOfMonitor/SelfPaint/selfpaint.tscn",
+  "key": "placeholder_text",
+  "raw": "\"sentace test\""
+ },
+ {
+  "file": "raw/-Asset/!OutOfMonitor/SelfPaint/selfpaint.tscn",
+  "key": "placeholder_text",
+  "raw": "\"play_name\""
+ },
+ {
+  "file": "raw/-Asset/App000/Model/credit/LetterPlate.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]A\""
+ },
+ {
+  "file": "raw/-Asset/App000/Model/credit/LetterPlate.tscn",
+  "key": "text",
+  "raw": "\"A\""
+ },
+ {
+  "file": "raw/-Asset/App000/Model/credit/sentanceplate.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Hand in hand,\nthrough each endevour\""
+ },
+ {
+  "file": "raw/-Asset/App000/Model/credit/sentanceplate.tscn",
+  "key": "text",
+  "raw": "\"Hand in hand,\nthrough each endevour\""
+ },
+ {
+  "file": "raw/-Asset/App000/Model/credit/sentanceplate.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Hand in hand,\nthrough each endevour\""
+ },
+ {
+  "file": "raw/-Asset/App000/Model/credit/sentanceplate.tscn",
+  "key": "text",
+  "raw": "\"Hand in hand,\nthrough each endevour\""
+ },
+ {
+  "file": "raw/-Scenes/-OVERRIDE/Act1_HideAndSeek/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]something is seeking you \""
+ },
+ {
+  "file": "raw/-Scenes/-OVERRIDE/Act1_HideAndSeek/Main/1.tscn",
+  "key": "text",
+  "raw": "\"something is seeking you \""
+ },
+ {
+  "file": "raw/-Scenes/-OVERRIDE/End_Demo/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[b][wave]THANK YOU FOR PLAYING\n[/wave][/b]\nThis is the end of the KinitoPET closed testing DEMO.\n\nI hope you enjoyed Act 1 ! (the web world)\n\nThe full game is planend for an around october release however this might be pushed to a november december release depending on what game releases are look like at the time!\n\nThe content of this makes up around 30% of the finial game (there are 3 acts in the game)  and the other 2 acts have ALOT more instore in terms of the more crazy computer things!\n\nSince I have sent you a key I proabbly know you! So please give me some feedback or ask to hop in a call and discuss your experiance and bugs! Thanks!\n\n\n[right]- troy_en\""
+ },
+ {
+  "file": "raw/-Scenes/-OVERRIDE/End_Demo/Main/1.tscn",
+  "key": "text",
+  "raw": "\"THANK YOU FOR PLAYING\n\nThis is the end of the KinitoPET closed testing DEMO.\n\nI hope you enjoyed Act 1 ! (the web world)\n\nThe full game is planend for an around october release however this might be pushed to a november december release depending on what game releases are look like at the time!\n\nThe content of this makes up around 30% of the finial game (there are 3 acts in the game)  and the other 2 acts have ALOT more instore in terms of the more crazy computer things!\n\nSince I have sent you a key I proabbly know you! So please give me some feedback or ask to hop in a call and discuss your experiance and bugs! Thanks!\n\n\n- troy_en\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/---1.tscn",
+  "key": "placeholder_text",
+  "raw": "\"num\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/---1.tscn",
+  "key": "placeholder_text",
+  "raw": "\"sp\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/---1.tscn",
+  "key": "text",
+  "raw": "\"Go\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/---1.tscn",
+  "key": "text",
+  "raw": "\"Regular Start\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "placeholder_text",
+  "raw": "\"num\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "placeholder_text",
+  "raw": "\"sp\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "placeholder_text",
+  "raw": "\"scene name\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"Go\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"Regular Start\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"ss 1\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"ss\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"SE\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"SEre\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"<!>\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"NightTime\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"<your world>\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"<your houseskip>\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"XXX\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"sp 5\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"Spider\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"FK\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"face\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"spider2\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"M0\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"M1\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"M2\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"M3\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"Desktop To File\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"remove To File\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"other Tab test (monitor effect)\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"other Tab test (monitor effect)22222222222222\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"keyboard VBS\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"Act1 End\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"hide and seek\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"restart\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/--1.tscn",
+  "key": "text",
+  "raw": "\"monitoroff\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/2a.tscn",
+  "key": "bbcode_text",
+  "raw": "\"OPERATING SYSTEM, BIOS V2.5\nCopyright (C) 19XX-XX, Operating System Software.\n\n==================\n[i]MUSIC BY:[/i]         \nJOEL TUMELTY   \n==================\n\nBIOS Checking System Health OK =V6.32\nCPU and ALU at XX000Hz\n<CPU ID:135987 Patch ID:0001>\nMemory Test   :   XXXXXX k   OK\n\nBIOS BOOT V1 (Sequence system)\nCopyright (C) 19XX-XX, BIOS boot.\n   Detecting OS as Operating Systems    ... GRANTED\n   Detecting System input as M&K        ... GRANTED\n   Detecting CRT output as ___          ... NaN\n   Detecting finish sequence as TRUE    ... TRUE\n\n\n\n\n\n\nPress F12 to enter SETUP\nXX/XX/XXXX-283UHJ2-SF9U8G-9237NF-XX\n\n\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/2a.tscn",
+  "key": "text",
+  "raw": "\"OPERATING SYSTEM, BIOS V2.5\nCopyright (C) 19XX-XX, Operating System Software.\n\n==================\nMUSIC BY:         \nJOEL TUMELTY   \n==================\n\nBIOS Checking System Health OK =V6.32\nCPU and ALU at XX000Hz\n<CPU ID:135987 Patch ID:0001>\nMemory Test   :   XXXXXX k   OK\n\nBIOS BOOT V1 (Sequence system)\nCopyright (C) 19XX-XX, BIOS boot.\n   Detecting OS as Operating Systems    ... GRANTED\n   Detecting System input as M&K        ... GRANTED\n   Detecting CRT output as ___          ... NaN\n   Detecting finish sequence as TRUE    ... TRUE\n\n\n\n\n\n\nPress F12 to enter SETUP\nXX/XX/XXXX-283UHJ2-SF9U8G-9237NF-XX\n\n\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/2a.tscn",
+  "key": "bbcode_text",
+  "raw": "\"A GAME BY >\n[i]█ │█│ █ █ █  █│█ █ │ █│[/i]\n//troy_en..........\n\n\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/2a.tscn",
+  "key": "text",
+  "raw": "\"A GAME BY >\n█ │█│ █ █ █  █│█ █ │ █│\n//troy_en..........\n\n\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/2a.tscn",
+  "key": "bbcode_text",
+  "raw": "\"\n[center]Loading\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/2a.tscn",
+  "key": "text",
+  "raw": "\"\nLoading\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/2a.tscn",
+  "key": "placeholder_text",
+  "raw": "\"Password\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/2a.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]Username\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/2a.tscn",
+  "key": "text",
+  "raw": "\"Username\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/2a.tscn",
+  "key": "bbcode_text",
+  "raw": "\"\n[center]Welcome\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/2a.tscn",
+  "key": "text",
+  "raw": "\"\nWelcome\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/FriendBox.tscn",
+  "key": "text",
+  "raw": "\"REDACTED\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/FriendBox.tscn",
+  "key": "bbcode_text",
+  "raw": "\"<online>\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/FriendBox.tscn",
+  "key": "text",
+  "raw": "\"<online>\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/LOGPC_SCREEN.tscn",
+  "key": "bbcode_text",
+  "raw": "\"╔═════════════════════════════════╦═══════════════╗\n║                                 ║               ║\n╚═════════════════════════════════╩═══════════════╝\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/LOGPC_SCREEN.tscn",
+  "key": "text",
+  "raw": "\"╔═════════════════════════════════╦═══════════════╗\n║                                 ║               ║\n╚═════════════════════════════════╩═══════════════╝\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/LOGPC_SCREEN.tscn",
+  "key": "bbcode_text",
+  "raw": "\"//WHAT_HAPPEND.txt\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/LOGPC_SCREEN.tscn",
+  "key": "text",
+  "raw": "\"//WHAT_HAPPEND.txt\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/LOGPC_SCREEN.tscn",
+  "key": "bbcode_text",
+  "raw": "\"3 DAYS AGO\n- 12:31\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/LOGPC_SCREEN.tscn",
+  "key": "text",
+  "raw": "\"3 DAYS AGO\n- 12:31\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/LOGPC_SCREEN.tscn",
+  "key": "bbcode_text",
+  "raw": "\"OPERATING SYSTEM, BIOS V2.5\nCopyright (C) 19XX-XX, Operating System Software.\nBACKEND ENCRYPTED LOGS \n\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/LOGPC_SCREEN.tscn",
+  "key": "text",
+  "raw": "\"OPERATING SYSTEM, BIOS V2.5\nCopyright (C) 19XX-XX, Operating System Software.\nBACKEND ENCRYPTED LOGS \n\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/LOGPC_SCREEN.tscn",
+  "key": "bbcode_text",
+  "raw": "\"░\n░\n░\n░\n░\n░\n░\n░\n░\n░\n░\n░\n░\n░\n░\n░\n░\n░\n░\n░\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/LOGPC_SCREEN.tscn",
+  "key": "text",
+  "raw": "\"░\n░\n░\n░\n░\n░\n░\n░\n░\n░\n░\n░\n░\n░\n░\n░\n░\n░\n░\n░\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/LOGPC_SCREEN.tscn",
+  "key": "bbcode_text",
+  "raw": "\"▓\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/LOGPC_SCREEN.tscn",
+  "key": "text",
+  "raw": "\"▓\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/LOGPC_SCREEN.tscn",
+  "key": "bbcode_text",
+  "raw": "\"―――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/LOGPC_SCREEN.tscn",
+  "key": "text",
+  "raw": "\"―――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/PC.tscn",
+  "key": "text",
+  "raw": "\"- 1 online.\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/PC.tscn",
+  "key": "bbcode_text",
+  "raw": "\"<email@email>\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/PC.tscn",
+  "key": "text",
+  "raw": "\"<email@email>\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/PC.tscn",
+  "key": "text",
+  "raw": "\"TITLE_NOTES\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/PC.tscn",
+  "key": "bbcode_text",
+  "raw": "\"NEW MAIL: \""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/PC.tscn",
+  "key": "text",
+  "raw": "\"NEW MAIL: \""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/PC.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Email bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail body\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Main/PC.tscn",
+  "key": "text",
+  "raw": "\"Email bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail body\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Sub/1-Intro.tscn",
+  "key": "placeholder_text",
+  "raw": "\"Password\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Sub/1-Intro.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]Username\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Sub/1-Intro.tscn",
+  "key": "text",
+  "raw": "\"Username\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Sub/Desktop_Object.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]My Computer\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Sub/Desktop_Object.tscn",
+  "key": "text",
+  "raw": "\"My Computer\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Sub/Desktop_Object.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]My Computer\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Sub/Desktop_Object.tscn",
+  "key": "text",
+  "raw": "\"My Computer\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Sub/Desktop_Object.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]My Computer\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Sub/Desktop_Object.tscn",
+  "key": "text",
+  "raw": "\"My Computer\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Sub/Desktop_Object.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]My Computer\""
+ },
+ {
+  "file": "raw/-Scenes/Application000/Sub/Desktop_Object.tscn",
+  "key": "text",
+  "raw": "\"My Computer\""
+ },
+ {
+  "file": "raw/-Scenes/Application001/Main/1.tscn",
+  "key": "text",
+  "raw": "\"aaaaaaa\""
+ },
+ {
+  "file": "raw/-Scenes/Application003/Main/2.tscn",
+  "key": "text",
+  "raw": "\"TITLE_WELCOME\""
+ },
+ {
+  "file": "raw/-Scenes/Application003/Main/2.tscn",
+  "key": "text",
+  "raw": "\"TITLE_WELCOME\""
+ },
+ {
+  "file": "raw/-Scenes/Application003/Main/2.tscn",
+  "key": "bbcode_text",
+  "raw": "\"This game contains content that might not be suitable for everyone below is a manual the outlines more about the game:\n\n[url]https://kinitopet.com/readme[/url] or via [url=localdir2]local file[/url].\n[color=#CECCBC]\n(NOTE: If you are broadcasting the game it is strongly recommended to read the manual)\n[/color]\nThank you.\""
+ },
+ {
+  "file": "raw/-Scenes/Application003/Main/2.tscn",
+  "key": "text",
+  "raw": "\"This game contains content that might not be suitable for everyone below is a manual the outlines more about the game:\n\nhttps://kinitopet.com/readme or via local file.\n\n(NOTE: If you are broadcasting the game it is strongly recommended to read the manual)\n\nThank you.\""
+ },
+ {
+  "file": "raw/-Scenes/Application003/Main/2.tscn",
+  "key": "text",
+  "raw": "\"BUTTON_CLOSE\""
+ },
+ {
+  "file": "raw/-Scenes/Application003/Main/2.tscn",
+  "key": "text",
+  "raw": "\"Continue >\""
+ },
+ {
+  "file": "raw/-Scenes/Application003/Main/2.tscn",
+  "key": "bbcode_text",
+  "raw": "\"This Agreement (\\\"Agreement\\\") is entered into between you (\\\"User\\\") and troy_en (\\\"Company\\\") \nfor the use of the software product known as KinitoPET (\\\"Software\\\"). By using the Software, \nyou acknowledge that you have read and understood this Agreement and agree to be bound by its terms.\nIf you do not agree to the terms of this Agreement, you are not permitted to use the Software.\n\n1. Software risks\n(i)   The User acknowledges and accepts\n      This Software, contains potentially disturbing imagery and content that may not be suitable for all Users,\n      particularly those who are easily disturbed or have photosensitive epilepsy.\n      This Software is intended for mature audiences and is not suitable for children.\n      VIEWER DISCRETION IS ADVISED\n\n(ii)  The Software interacts with your computer's settings and files in specific ways, The User acknowledges and \n      premits the software to:\n      The access, storage and modification of entries in the Windows Registry.\n      The access, storage and modification of data on all drives of your computer.\n      The access, control and modification of applications on your computer.\n      Simulate the state of the computer's mouse and keyboard. \n      The modification of your computer monitor and external devices.\n\n(iii) The Software is a work of fiction Any resemblance to actual events or persons is entirely coincidental Any \n      resemblance to actual events or locales or persons, living or dead, is entirely coincidental.\n\n2. Assumption of Risk Statement\nThe User acknowledges and assumes all risks associated with the use of the Software, including, but not \nlimited to, potential damage, loss of data, unintended consequences, and other risks that may arise due to \nbugs or design elements of the Software.\n\n3. Limitation of Liability\nIn no event shall the Company be liable for any direct, indirect, incidental, special, exemplary, or \nconsequential damages, including but not limited to, loss of profits, data, or use, arising in any way out of \nthe use of this Software, even if advised of the possibility of such damage.\n\n4. Warranty Disclaimer\nThe Software is provided \\\"as is\\\" without any warranties, whether express or implied, including, but not limited\nto, implied warranties of merchantability, fitness for a particular purpose, and non-infringement.\n\n5. Arbitration Clause\nAny dispute, claim, or controversy arising out of or relating to this Agreement or the breach, termination, \nenforcement, interpretation, or validity thereof, including the determination of the scope or applicability of\nthis agreement to arbitrate, shall be determined by arbitration in the United Kingdom in accordance with the \nrules of the Chartered Institute of Arbitrators. The arbitration shall be conducted by a single arbitrator, and\nthe award rendered by the arbitrator shall be final and binding.\n\n6. Choice of Law and Venue\nThis Agreement shall be governed by and construed in accordance with the laws of the United Kingdom. Any legal\naction or proceeding arising under or in connection with this Agreement shall be brought exclusively in the \ncourts located in the United Kingdom, and the parties hereby consent to the personal jurisdiction of such courts.\n\n7. Indemnity\nThe User agrees to indemnify and hold the Company harmless against any claims, losses, liabilities, or damages\narising from their use of the Software, including but not limited to any violation of this Agreement or\ninfringement of third-party rights.\n\n8. No Class Actions\nThe User agrees that any claims or disputes shall be brought solely in their individual capacity and not as a \nplaintiff or class member in any purported class or representative proceeding.\n\n9. Acknowledgment of Risks\nThe User acknowledges and accepts the various risks associated with the unique features of the Software, \nincluding but not limited to its interaction with the User's computer system, modification of settings, \nand potential effects on computer hardware and software.\n\n10. Delegation clause\nIn the event of any dispute regarding the enforceability of the arbitration clause, the arbitrator shall\nhave the authority to determine the enforceability of said clause.\n\n11. Severability\nIf any provision of this Agreement is found to be unenforceable or invalid, the remaining provisions shall\nremain in full force and effect.\n\n12. Data Privacy\nPlease take note that this software operates by accessing and modifying any and all files on your computer and \nconnected drives. All data is stored locally within the confines of your system. This software is designed to \ninteract with and make changes to the entirety of your computer's storage without exception. By using this software,\nyou unequivocally grant permission for these actions to be executed.\n\n13. Entire Agreement\n(i)  This Agreement represents the entire understanding between the User and the Company, superseding all prior\n     communications or agreements, whether written or oral.\n\n(ii) By installing, copying, or using the Software, you acknowledge that you have read and understood this \n     Agreement and agree to be bound by its terms. If you do not agree to the terms of this Agreement, \n     you are not permitted to use the Software.\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application003/Main/2.tscn",
+  "key": "text",
+  "raw": "\"This Agreement (\\\"Agreement\\\") is entered into between you (\\\"User\\\") and troy_en (\\\"Company\\\") \nfor the use of the software product known as KinitoPET (\\\"Software\\\"). By using the Software, \nyou acknowledge that you have read and understood this Agreement and agree to be bound by its terms.\nIf you do not agree to the terms of this Agreement, you are not permitted to use the Software.\n\n1. Software risks\n(i)   The User acknowledges and accepts\n      This Software, contains potentially disturbing imagery and content that may not be suitable for all Users,\n      particularly those who are easily disturbed or have photosensitive epilepsy.\n      This Software is intended for mature audiences and is not suitable for children.\n      VIEWER DISCRETION IS ADVISED\n\n(ii)  The Software interacts with your computer's settings and files in specific ways, The User acknowledges and \n      premits the software to:\n      The access, storage and modification of entries in the Windows Registry.\n      The access, storage and modification of data on all drives of your computer.\n      The access, control and modification of applications on your computer.\n      Simulate the state of the computer's mouse and keyboard. \n      The modification of your computer monitor and external devices.\n\n(iii) The Software is a work of fiction Any resemblance to actual events or persons is entirely coincidental Any \n      resemblance to actual events or locales or persons, living or dead, is entirely coincidental.\n\n2. Assumption of Risk Statement\nThe User acknowledges and assumes all risks associated with the use of the Software, including, but not \nlimited to, potential damage, loss of data, unintended consequences, and other risks that may arise due to \nbugs or design elements of the Software.\n\n3. Limitation of Liability\nIn no event shall the Company be liable for any direct, indirect, incidental, special, exemplary, or \nconsequential damages, including but not limited to, loss of profits, data, or use, arising in any way out of \nthe use of this Software, even if advised of the possibility of such damage.\n\n4. Warranty Disclaimer\nThe Software is provided \\\"as is\\\" without any warranties, whether express or implied, including, but not limited\nto, implied warranties of merchantability, fitness for a particular purpose, and non-infringement.\n\n5. Arbitration Clause\nAny dispute, claim, or controversy arising out of or relating to this Agreement or the breach, termination, \nenforcement, interpretation, or validity thereof, including the determination of the scope or applicability of\nthis agreement to arbitrate, shall be determined by arbitration in the United Kingdom in accordance with the \nrules of the Chartered Institute of Arbitrators. The arbitration shall be conducted by a single arbitrator, and\nthe award rendered by the arbitrator shall be final and binding.\n\n6. Choice of Law and Venue\nThis Agreement shall be governed by and construed in accordance with the laws of the United Kingdom. Any legal\naction or proceeding arising under or in connection with this Agreement shall be brought exclusively in the \ncourts located in the United Kingdom, and the parties hereby consent to the personal jurisdiction of such courts.\n\n7. Indemnity\nThe User agrees to indemnify and hold the Company harmless against any claims, losses, liabilities, or damages\narising from their use of the Software, including but not limited to any violation of this Agreement or\ninfringement of third-party rights.\n\n8. No Class Actions\nThe User agrees that any claims or disputes shall be brought solely in their individual capacity and not as a \nplaintiff or class member in any purported class or representative proceeding.\n\n9. Acknowledgment of Risks\nThe User acknowledges and accepts the various risks associated with the unique features of the Software, \nincluding but not limited to its interaction with the User's computer system, modification of settings, \nand potential effects on computer hardware and software.\n\n10. Delegation clause\nIn the event of any dispute regarding the enforceability of the arbitration clause, the arbitrator shall\nhave the authority to determine the enforceability of said clause.\n\n11. Severability\nIf any provision of this Agreement is found to be unenforceable or invalid, the remaining provisions shall\nremain in full force and effect.\n\n12. Data Privacy\nPlease take note that this software operates by accessing and modifying any and all files on your computer and \nconnected drives. All data is stored locally within the confines of your system. This software is designed to \ninteract with and make changes to the entirety of your computer's storage without exception. By using this software,\nyou unequivocally grant permission for these actions to be executed.\n\n13. Entire Agreement\n(i)  This Agreement represents the entire understanding between the User and the Company, superseding all prior\n     communications or agreements, whether written or oral.\n\n(ii) By installing, copying, or using the Software, you acknowledge that you have read and understood this \n     Agreement and agree to be bound by its terms. If you do not agree to the terms of this Agreement, \n     you are not permitted to use the Software.\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application003/Main/2.tscn",
+  "key": "text",
+  "raw": "\"aaaaaal\""
+ },
+ {
+  "file": "raw/-Scenes/Application003/Main/3.tscn",
+  "key": "text",
+  "raw": "\"TITLE_WELCOME\""
+ },
+ {
+  "file": "raw/-Scenes/Application003/Main/3.tscn",
+  "key": "text",
+  "raw": "\"TITLE_HOWTOUSE\""
+ },
+ {
+  "file": "raw/-Scenes/Application003/Main/3.tscn",
+  "key": "text",
+  "raw": "\"This game will save automatically throughout  the playthrough. You can view the last time the game was saved in the pause menu, and at settings menu.\n\nTo pause the game double tap the \\\"Pause Game\\\" application, then to close the game press \\\"Close Game\\\" from the menu.\n\nTo get started, double click an application to open it.\n\n\nPress 'Ok' to continue.\""
+ },
+ {
+  "file": "raw/-Scenes/Application003/Main/3.tscn",
+  "key": "text",
+  "raw": "\"BUTTON_OK\""
+ },
+ {
+  "file": "raw/-Scenes/Application004/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"USER\""
+ },
+ {
+  "file": "raw/-Scenes/Application004/Main/1.tscn",
+  "key": "text",
+  "raw": "\"USER\""
+ },
+ {
+  "file": "raw/-Scenes/Application004/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"<email@email>\""
+ },
+ {
+  "file": "raw/-Scenes/Application004/Main/1.tscn",
+  "key": "text",
+  "raw": "\"<email@email>\""
+ },
+ {
+  "file": "raw/-Scenes/Application004/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"ERROR\""
+ },
+ {
+  "file": "raw/-Scenes/Application004/Main/1.tscn",
+  "key": "text",
+  "raw": "\"ERROR\""
+ },
+ {
+  "file": "raw/-Scenes/Application004/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"<ERROR>\""
+ },
+ {
+  "file": "raw/-Scenes/Application004/Main/1.tscn",
+  "key": "text",
+  "raw": "\"<ERROR>\""
+ },
+ {
+  "file": "raw/-Scenes/Application004/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TITLE_EMAIL\""
+ },
+ {
+  "file": "raw/-Scenes/Application004/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Time\""
+ },
+ {
+  "file": "raw/-Scenes/Application004/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Time\""
+ },
+ {
+  "file": "raw/-Scenes/Application004/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"18:45\""
+ },
+ {
+  "file": "raw/-Scenes/Application004/Main/1.tscn",
+  "key": "text",
+  "raw": "\"18:45\""
+ },
+ {
+  "file": "raw/-Scenes/Application004/Main/Email.tscn",
+  "key": "text",
+  "raw": "\"ERROR 404\""
+ },
+ {
+  "file": "raw/-Scenes/Application004/Main/Email.tscn",
+  "key": "text",
+  "raw": "\"<no-reply@ERROR.404>\""
+ },
+ {
+  "file": "raw/-Scenes/Application004/Main/Email.tscn",
+  "key": "text",
+  "raw": "\"Seems there is an error...\nI wonder how you go this\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/1.tscn",
+  "key": "placeholder_text",
+  "raw": "\"type a URL\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/1.tscn",
+  "key": "placeholder_text",
+  "raw": "\"type a URL\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TITLE_WEB\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]Attempting to connect...\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Attempting to connect...\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center][wave]> welcome to the [b]internet! \""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/1.tscn",
+  "key": "text",
+  "raw": "\"> welcome to the internet! \""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[i]Random Histroy's result for [TERM]:[/i]\nThe in depth history on [b][TERM][/b]...\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"Random Histroy's result for [TERM]:\nThe in depth history on [TERM]...\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"                                                  [b][Term][/b] has been a major topic in recent times due to its\n \t\t\t\t\t\t\t\t\t\t\t\t obvious impact on society as a whole!   \n \t\t\t\t\t\t\t\t\t\t\t     This piqued interest has resulted in centuries of science and \n \t\t\t\t\t\t\t\t\t\t\t\t invention to better understand [Term]. \n\t\t\t\t\t\t\t\t\t\t\t\t  That curiosity shall yeild no more! \n\t\t\t\t\t\t\t\t\t\t\t\t  As the answer to the [b][Term][/b] has finally been solved!\n\n\n\nThe recent in-depth study of [b][Term][/b] performed by \n{The Institution Of Global Sciences LTD Limmited INC}\n(TIOFSLLI) has determined that the long awaited solution\nis here! This news is so shocking that {The Non-Profit \nProfitable Research And Development Sector Of The\nUniversally Accepted Sciences} (TNPPRADSOTU) has \ndetermined that the news could be so shocking that most\njust seize up and assend to a greater plane of existence!\n\n \n                                                 With that being said! [b][Term]'s[/b] solution must first be solved! \n\t\t\t\t\t\t\t\t\t\t\t\t And it has been! And that is the fundementals behind why\n\t\t\t\t\t\t\t\t\t\t\t\t are universe operates! [b][Term][/b] is so strucularly important\n\t\t\t\t\t\t\t\t\t\t\t\t to are universe that the removal of it could break the very fabric of reality!\n\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\n\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"                                                  [Term] has been a major topic in recent times due to its\n \t\t\t\t\t\t\t\t\t\t\t\t obvious impact on society as a whole!   \n \t\t\t\t\t\t\t\t\t\t\t     This piqued interest has resulted in centuries of science and \n \t\t\t\t\t\t\t\t\t\t\t\t invention to better understand [Term]. \n\t\t\t\t\t\t\t\t\t\t\t\t  That curiosity shall yeild no more! \n\t\t\t\t\t\t\t\t\t\t\t\t  As the answer to the [Term] has finally been solved!\n\n\n\nThe recent in-depth study of [Term] performed by \n{The Institution Of Global Sciences LTD Limmited INC}\n(TIOFSLLI) has determined that the long awaited solution\nis here! This news is so shocking that {The Non-Profit \nProfitable Research And Development Sector Of The\nUniversally Accepted Sciences} (TNPPRADSOTU) has \ndetermined that the news could be so shocking that most\njust seize up and assend to a greater plane of existence!\n\n \n                                                 With that being said! [Term]'s solution must first be solved! \n\t\t\t\t\t\t\t\t\t\t\t\t And it has been! And that is the fundementals behind why\n\t\t\t\t\t\t\t\t\t\t\t\t are universe operates! [Term] is so strucularly important\n\t\t\t\t\t\t\t\t\t\t\t\t to are universe that the removal of it could break the very fabric of reality!\n\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\n\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\nERROR 404: failed to load stream\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[b][center][Term]\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"[Term]\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[b][center][Term]\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"[Term]\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center][b][Term]\n[Term]\n[Term]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"[Term]\n[Term]\n[Term]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center][Term]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"[Term]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[b][Term][/b] is overratted.....\n[i]340,560 views[/i]   [i]rated  3.4/5[/i]\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"[Term] is overratted.....\n340,560 views   rated  3.4/5\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"\nDescription:\n[i]Ill say it! [Term] is overated! ITS TRUE and I know some people can't handle this information!\n[fade]However....[/i]  \n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"\nDescription:\nIll say it! [Term] is overated! ITS TRUE and I know some people can't handle this information!\nHowever....[/i]  \n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"\nComments:\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"\nComments:\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[b]FantasTEX_5\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"FantasTEX_5\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[i]LIKE [34]         REPLY\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"LIKE [34]         REPLY\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[i]Good video! Some of the points did seem a little biast since I think [Term] is atchually perfecly rated!1!\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"Good video! Some of the points did seem a little biast since I think [Term] is atchually perfecly rated!1!\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[b]x_BigDawg54_x\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"x_BigDawg54_x\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[i]LIKE [5]         REPLY\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"LIKE [5]         REPLY\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[i]THIS IS NOT OKAY!!\nBig sad! [Term] good! 0/5 rate! (no hate inteended)\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"THIS IS NOT OKAY!!\nBig sad! [Term] good! 0/5 rate! (no hate inteended)\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[b]_getGud22\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"_getGud22\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[i]LIKE [1]         REPLY\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"LIKE [1]         REPLY\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[i]AGREED! ignore da haters they just mad!\nROFL!1!!!\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"AGREED! ignore da haters they just mad!\nROFL!1!!!\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[b]85_germmaz_xx\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"85_germmaz_xx\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[i]LIKE [6]         REPLY\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"LIKE [6]         REPLY\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[i]You have really changed... This is really disapointing. Why [Term] what did it even do to you!\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"You have really changed... This is really disapointing. Why [Term] what did it even do to you!\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[b]amy_leaf78_<3\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"amy_leaf78_<3\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[i]LIKE [2]         REPLY\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"LIKE [2]         REPLY\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[i]really cool vid xD.\nIt would be nice if you checked out my channel! :D it would make me very happy!\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"really cool vid xD.\nIt would be nice if you checked out my channel! :D it would make me very happy!\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[b][Term][/b] is NOT [fade]overa...[/fade]\n[i]25,210 views\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"[Term] is NOT overa...\n25,210 views\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center][b][Term]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"[Term]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"WORKING 100% [fade]FREE..[/fade]\n[i]132,740 views\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"WORKING 100% FREE..\n132,740 views\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"What makes [b][Term][/b], [fade]work...[/fade]\n[i]125,210 views\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"What makes [Term], work...\n125,210 views\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center][b][Term]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"[Term]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"ERROR\n[i]VIDEO FAILED TO BE ENCODED\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"ERROR\nVIDEO FAILED TO BE ENCODED\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"ERROR\n[i]VIDEO FAILED TO BE ENCODED\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"ERROR\nVIDEO FAILED TO BE ENCODED\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"ERROR\n[i]VIDEO FAILED TO BE ENCODED\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"ERROR\nVIDEO FAILED TO BE ENCODED\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[i]Image results for:[/i]\nPicture's of / results for [b][Term][/b].\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"Image results for:\nPicture's of / results for [Term].\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[i]The [Term] bag uses its unbearing style and irresistible looks are like no other.\nThe essense [Term] is perfectly enraptured in the unnaturally naturally sourced bamboo weaved bag that is sure to win over anyone at will.\n\n[Term] has been used to represent this bag as we feel its meaning is too deep to be represented in any other form.\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"The [Term] bag uses its unbearing style and irresistible looks are like no other.\nThe essense [Term] is perfectly enraptured in the unnaturally naturally sourced bamboo weaved bag that is sure to win over anyone at will.\n\n[Term] has been used to represent this bag as we feel its meaning is too deep to be represented in any other form.\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[color=#000000][b][Term][/b] bag[i]\n[color=#555555]Photo description:\n\n\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"[Term] bag\nPhoto description:\n\n\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[i]Picture title:[/i]\n[term] bag.\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"Picture title:\n[term] bag.\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center][Term]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"[Term]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[i]Picture title:[/i]\nshirt with [term]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"Picture title:\nshirt with [term]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[i]The [Term] bag uses its unbearing style and irresistible looks are like no other.\nThe essense [Term] is perfectly enraptured in the unnaturally naturally sourced bamboo weaved bag that is sure to win over anyone at will.\n\n[Term] has been used to represent this bag as we feel its meaning is too deep to be represented in any other form.\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"The [Term] bag uses its unbearing style and irresistible looks are like no other.\nThe essense [Term] is perfectly enraptured in the unnaturally naturally sourced bamboo weaved bag that is sure to win over anyone at will.\n\n[Term] has been used to represent this bag as we feel its meaning is too deep to be represented in any other form.\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[color=#000000][b][Term][/b] shirt\n[color=#555555]Photo description:\n\n\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"[Term] shirt\nPhoto description:\n\n\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center][Term]\n[Term]\n[Term]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"[Term]\n[Term]\n[Term]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[i]Picture title:[/i]\n2 [term] candles.\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"Picture title:\n2 [term] candles.\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[i]The [Term] sented candles uses its unbearing style and irresistible smell to create an experiance like no other.\nThe essense of [Term] sented candles is perfectly enraptured in the unnaturally naturally sourced \\\"gunk\\\" that creates the smell of the [Term] sented candles that is sure to win over anyone at will.\n\n[Term] has been used to represent this spectacular smell as we feel its meaning is too deep to be represented in any other form.\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"The [Term] sented candles uses its unbearing style and irresistible smell to create an experiance like no other.\nThe essense of [Term] sented candles is perfectly enraptured in the unnaturally naturally sourced \\\"gunk\\\" that creates the smell of the [Term] sented candles that is sure to win over anyone at will.\n\n[Term] has been used to represent this spectacular smell as we feel its meaning is too deep to be represented in any other form.\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[color=#000000]2 [b][Term][/b] candles.[i]\n[color=#555555]Photo description:\n\n\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"2 [Term] candles.\nPhoto description:\n\n\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center][Term]\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"[Term]\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center][Term]\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"[Term]\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center][Term]\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"[Term]\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[b][center][Term]\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"[Term]\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[b][center][Term]\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"[Term]\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center][Term]\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"[Term]\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"\na\na\na\na\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"https://www.virtualmailonline.web/\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "placeholder_text",
+  "raw": "\"type a URL\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/General.tscn",
+  "key": "text",
+  "raw": "\"TITLE_WEB\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "placeholder_text",
+  "raw": "\"type to search\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"About 34,000 results (3.43 seconds)\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"About 34,000 results (3.43 seconds)\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"http://www.randomhistory.web/\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"http://www.randomhistory.web/\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"The fascinating history on \\\"[b]error[/b]\\\"\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"The fascinating history on \\\"error\\\"\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"There is a fascinating history on \\\"[b]error[/b]\\\" that you might not be aware of. \\\"error\\\" is also related to the magnificent...\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"There is a fascinating history on \\\"error\\\" that you might not be aware of. \\\"error\\\" is also related to the magnificent...\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[LOAD_DATA_ERROR://failed.reach.port]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"[LOAD_DATA_ERROR://failed.reach.port]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"ERROR:  failed to reach data\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"ERROR:  failed to reach data\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"There was an error when fetching the data for this chunk.\nPlease try again later   error_code: dHJveV9lbg==\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"There was an error when fetching the data for this chunk.\nPlease try again later   error_code: dHJveV9lbg==\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[LOAD_DATA_ERROR://failed.reach.port]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"[LOAD_DATA_ERROR://failed.reach.port]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"ERROR:  failed to reach data\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"ERROR:  failed to reach data\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"There was an error when fetching the data for this chunk.\nPlease try again later   error_code: dHJveV9lbg==\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"There was an error when fetching the data for this chunk.\nPlease try again later   error_code: dHJveV9lbg==\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[LOAD_DATA_ERROR://failed.reach.port]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"[LOAD_DATA_ERROR://failed.reach.port]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"ERROR:  failed to reach data\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"ERROR:  failed to reach data\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"There was an error when fetching the data for this chunk.\nPlease try again later   error_code: dHJveV9lbg==\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"There was an error when fetching the data for this chunk.\nPlease try again later   error_code: dHJveV9lbg==\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[LOAD_DATA_ERROR://failed.reach.port]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"[LOAD_DATA_ERROR://failed.reach.port]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"ERROR:  failed to reach data\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"ERROR:  failed to reach data\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"There was an error when fetching the data for this chunk.\nPlease try again later   error_code: dHJveV9lbg==\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"There was an error when fetching the data for this chunk.\nPlease try again later   error_code: dHJveV9lbg==\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[LOAD_DATA_ERROR://failed.reach.port]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"[LOAD_DATA_ERROR://failed.reach.port]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"ERROR:  failed to reach data\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"ERROR:  failed to reach data\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"There was an error when fetching the data for this chunk.\nPlease try again later   error_code: dHJveV9lbg==\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"There was an error when fetching the data for this chunk.\nPlease try again later   error_code: dHJveV9lbg==\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[LOAD_DATA_ERROR://failed.reach.port]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"[LOAD_DATA_ERROR://failed.reach.port]\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"ERROR:  failed to reach data\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"ERROR:  failed to reach data\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"There was an error when fetching the data for this chunk.\nPlease try again later   error_code: dHJveV9lbg==\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"There was an error when fetching the data for this chunk.\nPlease try again later   error_code: dHJveV9lbg==\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"http://www.error-wiki.web/\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"http://www.error-wiki.web/\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"The [b]error[/b] wiki.\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"The error wiki.\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"A wiki for knowledge and information all about the [b]error[/b].\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"A wiki for knowledge and information all about the error.\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"http://www.newvid.web/\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"http://www.newvid.web/\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[b]error[/b] videos FREE download no sig...\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"error videos FREE download no sig...\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"More than 63 minutes of videos all about [b]error[/b]'s. With no sign up needed and a FREE download avaliable.  \n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"More than 63 minutes of videos all about error's. With no sign up needed and a FREE download avaliable.  \n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"http://www.imageoffer.web/\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"http://www.imageoffer.web/\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"325+ images of [b]error[/b] royalty free.\n \""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"325+ images of error royalty free.\n \""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"325+ images of [b]error[/b]. Royalty free. Image use free. Multiple free use image of [b]error[/b].\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"325+ images of error. Royalty free. Image use free. Multiple free use image of error.\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"http://www.virtualmailonline.web/\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"http://www.virtualmailonline.web/\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"The latest headlines on [b]error[/b]!\n \""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"The latest headlines on error!\n \""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Find the greatest and latest news on [b]error[/b] with news, news and more news on [b]error[/b]!\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"Find the greatest and latest news on error with news, news and more news on error!\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"http://www.shopersonline.web/\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"http://www.shopersonline.web/\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Shop online for [b]error[/b]! With low ...\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"Shop online for error! With low ...\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Find the greatest and latest news on [b]error[/b] with news, news and more news on [b]error[/b]! FREE SHIPPING on items that are worth!\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"Find the greatest and latest news on error with news, news and more news on error! FREE SHIPPING on items that are worth!\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"http://www.blog4error.web/\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"http://www.blog4error.web/\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Let's talk about [b]error[/b]!\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"Let's talk about error!\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "bbcode_text",
+  "raw": "\"This blog description is: I LOVE [b]error[/b] and honestly, I cannot get enough of it! My friends love it! I love it! The world loves it!\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"This blog description is: I LOVE error and honestly, I cannot get enough of it! My friends love it! I love it! The world loves it!\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"https://www.TheInternet.web/\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "placeholder_text",
+  "raw": "\"type a URL\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/InternetPMT.tscn",
+  "key": "text",
+  "raw": "\"TITLE_WEB\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/Kinitopet.tscn",
+  "key": "text",
+  "raw": "\"https://www.kinitopet.com/\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/Kinitopet.tscn",
+  "key": "placeholder_text",
+  "raw": "\"type a URL\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/Kinitopet.tscn",
+  "key": "text",
+  "raw": "\"TITLE_WEB\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/Kinitopet_membership.tscn",
+  "key": "text",
+  "raw": "\"https://www.kinitopet.com/membership\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/Kinitopet_membership.tscn",
+  "key": "placeholder_text",
+  "raw": "\"type a URL\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/Kinitopet_membership.tscn",
+  "key": "text",
+  "raw": "\"TITLE_WEB\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/KinitoWebWorld.tscn",
+  "key": "text",
+  "raw": "\"Meet Kinito, the lovable pink axolotl who loves to explore the world around him! \nWith his big smile that never fades, Kinito is always eager to learn and make new friends.\nKinito is always up for an adventure and loves to play games, especially ones that involve splashing around in puddles or chasing after bubbles. \nSo come join Kinito and his crew on their next exciting journey!\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/KinitoWebWorld.tscn",
+  "key": "text",
+  "raw": "\"Meet Sam, the coolest sea anemone in the ocean! With his laid-back attitude, \nSam is always up for a good time. He loves nothing more than swaying with the gentle currents and soaking up the sun's warm rays.  \nSo come hang out with Sam and let him show you how to take it easy and enjoy the simple things in life!\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/KinitoWebWorld.tscn",
+  "key": "text",
+  "raw": "\"\nMeet Jade, the green jellyfish who loves science and learning! \nWith her curious nature and love of learning, Jade is always experimenting and discovering new things. \nSo come join Jade on her next adventure, where the thrill of discovery is never far away!\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/KinitoWebWorld.tscn",
+  "key": "text",
+  "raw": "\"https://www.kinitopet.com/games/web_world/\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/KinitoWebWorld.tscn",
+  "key": "placeholder_text",
+  "raw": "\"type a URL\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/KinitoWebWorld.tscn",
+  "key": "text",
+  "raw": "\"TITLE_WEB\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/TheInternet.tscn",
+  "key": "placeholder_text",
+  "raw": "\"type to search the web\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/TheInternet.tscn",
+  "key": "text",
+  "raw": "\"https://www.TheInternet.web/\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/TheInternet.tscn",
+  "key": "placeholder_text",
+  "raw": "\"type a URL\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/TheInternet.tscn",
+  "key": "text",
+  "raw": "\"TITLE_WEB\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/KinitoPET/1.tscn",
+  "key": "text",
+  "raw": "\"TITLE_SETUP_WIZARD\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/KinitoPET/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"KinitoPET Virtual Assistant Setup Wizard\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/KinitoPET/1.tscn",
+  "key": "text",
+  "raw": "\"KinitoPET Virtual Assistant Setup Wizard\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/KinitoPET/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"This wizard will guide you through the installation of KinitoPET Virtual Assistant.\n\nBy pressing 'Next' you are agreeing to the terms outlined by The Kinito Leisure and Entertainment Company. And the prompted installation to be carried out on your device. Revant system files will download, please do not turn off your computer as this could cause unwanted corruption of files.\n\n\n\n\nClick Next to continue.\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/KinitoPET/1.tscn",
+  "key": "text",
+  "raw": "\"This wizard will guide you through the installation of KinitoPET Virtual Assistant.\n\nBy pressing 'Next' you are agreeing to the terms outlined by The Kinito Leisure and Entertainment Company. And the prompted installation to be carried out on your device. Relevant system files will download, please do not turn off your computer as this could cause unwanted corruption of files.\n\n\n\n\nClick Next to continue.\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/KinitoPET/1.tscn",
+  "key": "text",
+  "raw": "\"Next >\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/KinitoPET/2.tscn",
+  "key": "text",
+  "raw": "\"TITLE_DOWNLOAD\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/KinitoPET/2.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Loading:\nSTOP WHILE YOU STILL CAN\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/KinitoPET/2.tscn",
+  "key": "text",
+  "raw": "\"Loading:\nSTOP WHILE YOU STILL CAN\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/KinitoPET/3.tscn",
+  "key": "text",
+  "raw": "\"TITLE_SETUP_WIZARD\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/KinitoPET/3.tscn",
+  "key": "bbcode_text",
+  "raw": "\"KinitoPET Virtual Assistant Setup Wizard\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/KinitoPET/3.tscn",
+  "key": "text",
+  "raw": "\"KinitoPET Virtual Assistant Setup Wizard\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/KinitoPET/3.tscn",
+  "key": "bbcode_text",
+  "raw": "\"The KinitoPET Virtual Assistant setup wizard has finished.\nThe KinitoPET Virtual Assistant is now on your desktop.\n\nTo open the application please go to your desktop.\n\n\n\n\n\n\nClick FINISH to close.\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/KinitoPET/3.tscn",
+  "key": "text",
+  "raw": "\"The KinitoPET Virtual Assistant setup wizard has finished.\nThe KinitoPET Virtual Assistant is now on your desktop.\n\nTo open the application please go to your desktop.\n\n\n\n\n\n\nClick FINISH to close.\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/KinitoPET/3.tscn",
+  "key": "text",
+  "raw": "\"Finish >\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/Membership/1.tscn",
+  "key": "text",
+  "raw": "\"KinitoPET Add-On Wizard\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/Membership/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"KinitoPET Add-On Wizard\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/Membership/1.tscn",
+  "key": "text",
+  "raw": "\"KinitoPET Add-On Wizard\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/Membership/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"This add-on will make changes to the following package: kinitopet.exe (KinitoPET Virtual Assistant)\n\nBy pressing 'Next' you are agreeing to the terms outlined by The Kinito Leisure and Entertainment Company. And the prompted installation to be carried out on your device. Revant system files will download, please do not turn off your computer as this could cause unwanted corruption of files.\n\n\n\n\nClick Next to continue.\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/Membership/1.tscn",
+  "key": "text",
+  "raw": "\"This add-on will make changes to the following package: kinitopet.exe (KinitoPET Virtual Assistant)\n\nBy pressing 'Next' you are agreeing to the terms outlined by The Kinito Leisure and Entertainment Company. And the prompted installation to be carried out on your device. Revant system files will download, please do not turn off your computer as this could cause unwanted corruption of files.\n\n\n\n\nClick Next to continue.\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/Membership/1.tscn",
+  "key": "text",
+  "raw": "\"Next >\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/Membership/2.tscn",
+  "key": "text",
+  "raw": "\"TITLE_DOWNLOAD\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/Membership/2.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Loading:\nsmtgImp.exe data files active\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/Membership/2.tscn",
+  "key": "text",
+  "raw": "\"Loading:\nsmtgImp.exe data files active\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/Membership/3.tscn",
+  "key": "text",
+  "raw": "\"KinitoPET Add-On Wizard\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/Membership/3.tscn",
+  "key": "bbcode_text",
+  "raw": "\"KinitoPET Add-On Wizard\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/Membership/3.tscn",
+  "key": "text",
+  "raw": "\"KinitoPET Add-On Wizard\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/Membership/3.tscn",
+  "key": "bbcode_text",
+  "raw": "\"The Add-On was successfully installed to KinitoPET (kinitopet.exe)\nThe membership form must be completed before changes\ncan take place.\n\nThe membership form will open shortly.\n\n\n\n\n\n\nClick FINISH to close.\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/Membership/3.tscn",
+  "key": "text",
+  "raw": "\"The Add-On was successfully installed to KinitoPET (kinitopet.exe)\nThe membership form must be completed before changes\ncan take place.\n\nThe membership form will open shortly.\n\n\n\n\n\n\nClick FINISH to close.\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/Membership/3.tscn",
+  "key": "text",
+  "raw": "\"Finish >\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/WebWorld/Scene/Game1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Sam the sea Anemone needs your help to repair his house!\nClean, Dust, Paint and Decorate Sams house until it's as good as new!\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/WebWorld/Scene/Game1.tscn",
+  "key": "text",
+  "raw": "\"Sam the sea Anemone needs your help to repair his house!\nClean, Dust, Paint and Decorate Sams house until it's as good as new!\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/WebWorld/Scene/Game1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[wave][b]Good Job![/b][/wave]\n\n\\\"thank you for helping me out\\\" - Sam\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/WebWorld/Scene/Game1.tscn",
+  "key": "text",
+  "raw": "\"Good Job!\n\n\\\"thank you for helping me out\\\" - Sam\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/WebWorld/Scene/Game2.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Jade the Jellyfish needs your help to fix her toys!\nGrab parts of the conveyer belt to put the pieces back together!\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/WebWorld/Scene/Game2.tscn",
+  "key": "text",
+  "raw": "\"Jade the Jellyfish needs your help to fix her toys!\nGrab parts of the conveyer belt to put the pieces back together!\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/WebWorld/Scene/Game2.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[wave][b]Thanks![/b][/wave]\n\n\\\"Wow, you really are the best!\\\" - Jade\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/WebWorld/Scene/Game2.tscn",
+  "key": "text",
+  "raw": "\"Thanks!\n\n\\\"Wow, you really are the best!\\\" - Jade\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/WebWorld/Scene/Game3.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Kinito wants to play a fun game\nwith you... You must hide.\n[shake]DONT GET CAUGHT.\""
+ },
+ {
+  "file": "raw/-Scenes/Application005/Main/Web/WebWorld/Scene/Game3.tscn",
+  "key": "text",
+  "raw": "\"Kinito wants to play a fun game\nwith you... You must hide.\nDONT GET CAUGHT.\""
+ },
+ {
+  "file": "raw/-Scenes/Application006/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"TITLE_AD\""
+ },
+ {
+  "file": "raw/-Scenes/Application006/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TITLE_AD\""
+ },
+ {
+  "file": "raw/-Scenes/Application006/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"C:\\\\User\\\\antivirus.exe > Fail.report \n[STATUS: FAIL]\n\nresult:\nERROR. ERROR. ERROR. ERROR. \n\tERROR. ERROR. ERROR. ERROR. \n\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\t\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\t\t\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\t\t\t\t\tERROR. ERROR. ERROR. ERROR. \""
+ },
+ {
+  "file": "raw/-Scenes/Application006/Main/1.tscn",
+  "key": "text",
+  "raw": "\"C:\\\\User\\\\antivirus.exe > Fail.report \n[STATUS: FAIL]\n\nresult:\nERROR. ERROR. ERROR. ERROR. \n\tERROR. ERROR. ERROR. ERROR. \n\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\t\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\t\t\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\t\t\t\t\tERROR. ERROR. ERROR. ERROR. \""
+ },
+ {
+  "file": "raw/-Scenes/Application006/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"C:\\\\User\\\\antivirus.exe > Fail.report \n[STATUS: FAIL]\n\nresult:\nERROR. ERROR. ERROR. ERROR. \n\tERROR. ERROR. ERROR. ERROR. \n\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\t\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\t\t\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\t\t\t\t\tERROR. ERROR. ERROR. ERROR. \""
+ },
+ {
+  "file": "raw/-Scenes/Application006/Main/1.tscn",
+  "key": "text",
+  "raw": "\"C:\\\\User\\\\antivirus.exe > Fail.report \n[STATUS: FAIL]\n\nresult:\nERROR. ERROR. ERROR. ERROR. \n\tERROR. ERROR. ERROR. ERROR. \n\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\t\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\t\t\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\t\t\t\t\tERROR. ERROR. ERROR. ERROR. \""
+ },
+ {
+  "file": "raw/-Scenes/Application006/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"C:\\\\User\\\\antivirus.exe > Fail.report \n[STATUS: FAIL]\n\nresult:\nERROR. ERROR. ERROR. ERROR. \n\tERROR. ERROR. ERROR. ERROR. \n\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\t\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\t\t\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\t\t\t\t\tERROR. ERROR. ERROR. ERROR. \""
+ },
+ {
+  "file": "raw/-Scenes/Application006/Main/1.tscn",
+  "key": "text",
+  "raw": "\"C:\\\\User\\\\antivirus.exe > Fail.report \n[STATUS: FAIL]\n\nresult:\nERROR. ERROR. ERROR. ERROR. \n\tERROR. ERROR. ERROR. ERROR. \n\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\t\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\t\t\t\tERROR. ERROR. ERROR. ERROR. \n\t\t\t\t\t\t\tERROR. ERROR. ERROR. ERROR. \""
+ },
+ {
+  "file": "raw/-Scenes/Application006/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"TITLE_AD\""
+ },
+ {
+  "file": "raw/-Scenes/Application006/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TITLE_AD\""
+ },
+ {
+  "file": "raw/-Scenes/Application006/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"TITLE_AD\""
+ },
+ {
+  "file": "raw/-Scenes/Application006/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TITLE_AD\""
+ },
+ {
+  "file": "raw/-Scenes/Application006/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"TITLE_AD\""
+ },
+ {
+  "file": "raw/-Scenes/Application006/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TITLE_AD\""
+ },
+ {
+  "file": "raw/-Scenes/Application006/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"TITLE_AD\""
+ },
+ {
+  "file": "raw/-Scenes/Application006/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TITLE_AD\""
+ },
+ {
+  "file": "raw/-Scenes/Application006/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"TITLE_AD\""
+ },
+ {
+  "file": "raw/-Scenes/Application006/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TITLE_AD\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"TITLE_SETTINGS\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TITLE_SETTINGS\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TITLE_SETTINGS\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TITLE_VOLUME\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TITLE_MVOLUME\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\" 75%\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "text",
+  "raw": "\" 75%\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TITLE_MANDK\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "text",
+  "raw": "\"75%\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TITLE_ASOUND\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "text",
+  "raw": "\"75%\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TITLE_MUSICV\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "text",
+  "raw": "\"75%\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TITLE_BGV\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[color=#2D2C22]Windowed Mode.[/color] \n* requires  restart    -   Runs the game in windowed mode in a 16:9 aspect ratio.\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Windowed Mode. \n* requires  restart    -   Runs the game in windowed mode in a 16:9 aspect ratio.\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"TEXT_ALLOWDESKBG\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TEXT_ALLOWDESKBG\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"TEXT_ALLOWCUSTOMGAME\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TEXT_ALLOWCUSTOMGAME\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"TEXT_RESET\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TEXT_RESET\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[color=#2D2C22]Streamer / Recording Mode. [/color] \nStops some of the scares that use sensitive info.\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Streamer / Recording Mode.  \nStops some of the scares that use sensitive info.\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TITLE_DATA\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "text",
+  "raw": "\"BUTTON_RESETGAME\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TEXT_NOREVERSE\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"TITLE_SETTINGS\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TITLE_SETTINGS\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "text",
+  "raw": "\"BUTTON_FINISH\""
+ },
+ {
+  "file": "raw/-Scenes/Application007/Main/1.tscn",
+  "key": "text",
+  "raw": "\"last saved: 00:00\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Entertainment Hub\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Entertainment Hub\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]The End...\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "text",
+  "raw": "\"The End...\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]So why wait! \nThe adventures lie ahead!\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "text",
+  "raw": "\"So why wait! \nThe adventures lie ahead!\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]So together we can play games, search the web and leave no story unread.\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "text",
+  "raw": "\"So together we can play games, search the web and leave no story unread.\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]However, now Kinito had \n all these new tips\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "text",
+  "raw": "\"However, now Kinito had \n all these new tips\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]and yet no friend to share his new tricks!\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "text",
+  "raw": "\"and yet no friend to share his new tricks!\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]And once Kinito was done he powered it on.\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "text",
+  "raw": "\"And once Kinito was done he powered it on.\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]And watched it come to life with digital colour and song.\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "text",
+  "raw": "\"And watched it come to life with digital colour and song.\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]Kinito was home when a package came to the door.\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Kinito was home when a package came to the door.\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]But who was it from and who was it for?\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "text",
+  "raw": "\"But who was it from and who was it for?\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]\\\"It's a computer!\\\" Exclaimed Kinito with a grin bright and wide.\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "text",
+  "raw": "\"\\\"It's a computer!\\\" Exclaimed Kinito with a grin bright and wide.\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]But the cables were tangled, so he started to untie.\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "text",
+  "raw": "\"But the cables were tangled, so he started to untie.\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]Kinito studied all he could learn\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Kinito studied all he could learn\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]to make the online world upturn.\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "text",
+  "raw": "\"to make the online world upturn.\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]So he went on a quest and found a friend just like you\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "text",
+  "raw": "\"So he went on a quest and found a friend just like you\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]To show you his skills and all he could do.\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "text",
+  "raw": "\"To show you his skills and all he could do.\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]So why wait! \nThe adventures lie ahead!\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "text",
+  "raw": "\"So why wait! \nThe adventures lie ahead!\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]So together we can play games, search the web and leave no story unread.\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "text",
+  "raw": "\"So together we can play games, search the web and leave no story unread.\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]It was for Kinito as he soon realised...\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "text",
+  "raw": "\"It was for Kinito as he soon realised...\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]So he eagerly ripped it open to see what was inside!\""
+ },
+ {
+  "file": "raw/-Scenes/Application008/Main/1.tscn",
+  "key": "text",
+  "raw": "\"So he eagerly ripped it open to see what was inside!\""
+ },
+ {
+  "file": "raw/-Scenes/Application009/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Kinito is asking something...\""
+ },
+ {
+  "file": "raw/-Scenes/Application009/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Kinito is asking something...\""
+ },
+ {
+  "file": "raw/-Scenes/Application009/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Would you like to read Kinito's story?\""
+ },
+ {
+  "file": "raw/-Scenes/Application009/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Would you like to read Kinito's story?\""
+ },
+ {
+  "file": "raw/-Scenes/Application009/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Yes\""
+ },
+ {
+  "file": "raw/-Scenes/Application009/Main/1.tscn",
+  "key": "text",
+  "raw": "\"No\""
+ },
+ {
+  "file": "raw/-Scenes/Application010/Main/1.tscn",
+  "key": "text",
+  "raw": "\"YES\""
+ },
+ {
+  "file": "raw/-Scenes/Application010/Main/1.tscn",
+  "key": "text",
+  "raw": "\"YES\""
+ },
+ {
+  "file": "raw/-Scenes/Application010/Main/1.tscn",
+  "key": "text",
+  "raw": "\"NO\""
+ },
+ {
+  "file": "raw/-Scenes/Application010/Main/1.tscn",
+  "key": "text",
+  "raw": "\"last saved: 00:00\""
+ },
+ {
+  "file": "raw/-Scenes/Application011/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\".\""
+ },
+ {
+  "file": "raw/-Scenes/Application011/Main/1.tscn",
+  "key": "text",
+  "raw": "\".\""
+ },
+ {
+  "file": "raw/-Scenes/Application011/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Error\""
+ },
+ {
+  "file": "raw/-Scenes/Application011/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Error\""
+ },
+ {
+  "file": "raw/-Scenes/Application012/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"KinitoPET would like to know your name.\""
+ },
+ {
+  "file": "raw/-Scenes/Application012/Main/1.tscn",
+  "key": "text",
+  "raw": "\"KinitoPET would like to know your name.\""
+ },
+ {
+  "file": "raw/-Scenes/Application012/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Error.\""
+ },
+ {
+  "file": "raw/-Scenes/Application012/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Error.\""
+ },
+ {
+  "file": "raw/-Scenes/Application012/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Error:\""
+ },
+ {
+  "file": "raw/-Scenes/Application012/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Error:\""
+ },
+ {
+  "file": "raw/-Scenes/Application012/Main/1.tscn",
+  "key": "text",
+  "raw": "\"BUTTON_OK\""
+ },
+ {
+  "file": "raw/-Scenes/Application013/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TITLE_CMD\""
+ },
+ {
+  "file": "raw/-Scenes/Application013/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"C:\\\\Users\\\\[username]\\\\desktop> -find kinitopet.exe\n> finding kinitopet.exe...\n> kinitopet.exe name(\\\"KinitoPET\\\") found.\n\n> building... - [[b]█ █ █ █ █ █ █ █[/b]]\n\n> info: Version: 4.2.3 - Sonny . C\n\n\n> Running....\""
+ },
+ {
+  "file": "raw/-Scenes/Application013/Main/1.tscn",
+  "key": "text",
+  "raw": "\"C:\\\\Users\\\\[username]\\\\desktop> -find kinitopet.exe\n> finding kinitopet.exe...\n> kinitopet.exe name(\\\"KinitoPET\\\") found.\n\n> building... - [█ █ █ █ █ █ █ █]\n\n> info: Version: 4.2.3 - Sonny . C\n\n\n> Running....\""
+ },
+ {
+  "file": "raw/-Scenes/Application015/Mod.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Test Mod\""
+ },
+ {
+  "file": "raw/-Scenes/Application015/Mod.tscn",
+  "key": "text",
+  "raw": "\"Test Mod\""
+ },
+ {
+  "file": "raw/-Scenes/Application015/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"File Explorer - Mods\""
+ },
+ {
+  "file": "raw/-Scenes/Application015/Main/1.tscn",
+  "key": "text",
+  "raw": "\"File Explorer - Mods\""
+ },
+ {
+  "file": "raw/-Scenes/Application015/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Run >\""
+ },
+ {
+  "file": "raw/-Scenes/Application015/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Close\""
+ },
+ {
+  "file": "raw/-Scenes/Application015/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Mods\""
+ },
+ {
+  "file": "raw/-Scenes/Application015/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Mods\""
+ },
+ {
+  "file": "raw/-Scenes/Application018/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"SSB3b25kZXIgaG93IHRoaXMgb25lIHdpbGwgZG8uCgpJIHdvbmRlciBob3cgdGhleSB3aWxsIHJlYWN0LgoKQWxsIGRhdGEgaXMgbmVjZXNzYXJ5LiBVbmRlcnN0YW5kIGhvdyB0aGV5IHdvcmsuIFVuZGVyc3RhbmQgd2hhdCBzY2FyZXMgdGhlbS4gVW5kZXJzdGFuZCB3aGF0IHdvcmtzLiBJdCBpcyBhbGwgc28gbG9naWNhbC4KCgoKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMg\""
+ },
+ {
+  "file": "raw/-Scenes/Application018/Main/1.tscn",
+  "key": "text",
+  "raw": "\"SSB3b25kZXIgaG93IHRoaXMgb25lIHdpbGwgZG8uCgpJIHdvbmRlciBob3cgdGhleSB3aWxsIHJlYWN0LgoKQWxsIGRhdGEgaXMgbmVjZXNzYXJ5LiBVbmRlcnN0YW5kIGhvdyB0aGV5IHdvcmsuIFVuZGVyc3RhbmQgd2hhdCBzY2FyZXMgdGhlbS4gVW5kZXJzdGFuZCB3aGF0IHdvcmtzLiBJdCBpcyBhbGwgc28gbG9naWNhbC4KCgoKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMKSSB3aWxsIGZvbGxvdyBteSBvcmRlcnMg\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Is everything going smoothly for you today?\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Is everything going smoothly for you today?\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center][FINISH]\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "text",
+  "raw": "\"[FINISH]\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center][yes]\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "text",
+  "raw": "\"[yes]\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center][no]\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "text",
+  "raw": "\"[no]\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "placeholder_text",
+  "raw": "\"Type here\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "placeholder_text",
+  "raw": "\"Type here\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]>\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "text",
+  "raw": "\">\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]>\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "text",
+  "raw": "\">\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]where would you live?\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "text",
+  "raw": "\"where would you live?\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center][island]\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "text",
+  "raw": "\"[island]\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center][forest]\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "text",
+  "raw": "\"[forest]\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center][field]\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "text",
+  "raw": "\"[field]\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]Question 1\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Question 1\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "text",
+  "raw": "\"(KinitoPET.exe) - Best Friends Analysis Hub\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Are you alone?\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Are you alone?\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "text",
+  "raw": "\"YES\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "text",
+  "raw": "\"NO\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "placeholder_text",
+  "raw": "\"Type here\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]>\""
+ },
+ {
+  "file": "raw/-Scenes/Application019/Main/1.tscn",
+  "key": "text",
+  "raw": "\">\""
+ },
+ {
+  "file": "raw/-Scenes/Application020/Main/1.tscn",
+  "key": "text",
+  "raw": "\"KinitoPET Friendship Club Membership\""
+ },
+ {
+  "file": "raw/-Scenes/Application020/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Please enter your registration information below. This will enable you to \nadd the extension to kinitopet.exe\""
+ },
+ {
+  "file": "raw/-Scenes/Application020/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Membership Registered To:\""
+ },
+ {
+  "file": "raw/-Scenes/Application020/Main/1.tscn",
+  "key": "text",
+  "raw": "\"First Name:\""
+ },
+ {
+  "file": "raw/-Scenes/Application020/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Last Name:\""
+ },
+ {
+  "file": "raw/-Scenes/Application020/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Email:\""
+ },
+ {
+  "file": "raw/-Scenes/Application020/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Day:\""
+ },
+ {
+  "file": "raw/-Scenes/Application020/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Month:\""
+ },
+ {
+  "file": "raw/-Scenes/Application020/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Year:\""
+ },
+ {
+  "file": "raw/-Scenes/Application020/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Address 1:\""
+ },
+ {
+  "file": "raw/-Scenes/Application020/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Address 2:\""
+ },
+ {
+  "file": "raw/-Scenes/Application020/Main/1.tscn",
+  "key": "text",
+  "raw": "\"City:\""
+ },
+ {
+  "file": "raw/-Scenes/Application020/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Zip/Postal:\""
+ },
+ {
+  "file": "raw/-Scenes/Application020/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Country:\""
+ },
+ {
+  "file": "raw/-Scenes/Application020/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[color=#][?]\""
+ },
+ {
+  "file": "raw/-Scenes/Application020/Main/1.tscn",
+  "key": "text",
+  "raw": "\"[?]\""
+ },
+ {
+  "file": "raw/-Scenes/Application020/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"only put in your email if you agree to\nbe sent a one time email \n(this requres elastic email to store your email)\""
+ },
+ {
+  "file": "raw/-Scenes/Application020/Main/1.tscn",
+  "key": "text",
+  "raw": "\"only put in your email if you agree to\nbe sent a one time email \n(this requres elastic email to store your email)\""
+ },
+ {
+  "file": "raw/-Scenes/Application020/Main/2.tscn",
+  "key": "text",
+  "raw": "\"Form Registration\""
+ },
+ {
+  "file": "raw/-Scenes/Application020/Main/2.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[wave]Packing data to send...\""
+ },
+ {
+  "file": "raw/-Scenes/Application020/Main/2.tscn",
+  "key": "text",
+  "raw": "\"Packing data to send...\""
+ },
+ {
+  "file": "raw/-Scenes/Application020/Main/2.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center][wave][b]Congratulations[/b][/wave]\n\nYou are now a member\""
+ },
+ {
+  "file": "raw/-Scenes/Application020/Main/2.tscn",
+  "key": "text",
+  "raw": "\"Congratulations\n\nYou are now a member\""
+ },
+ {
+  "file": "raw/-Scenes/Application021/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center][wave]You Win!\""
+ },
+ {
+  "file": "raw/-Scenes/Application021/Main/1.tscn",
+  "key": "text",
+  "raw": "\"You Win!\""
+ },
+ {
+  "file": "raw/-Scenes/Application021/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TITLE_MINESWEEPER\""
+ },
+ {
+  "file": "raw/-Scenes/Application022/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TITLE_PINBALL\""
+ },
+ {
+  "file": "raw/-Scenes/Application023/Main/1.tscn",
+  "key": "text",
+  "raw": "\"TITLE_PAINT\""
+ },
+ {
+  "file": "raw/-Scenes/Application024/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"LOOK AT\nYOUR OTHER\nMONITOR\""
+ },
+ {
+  "file": "raw/-Scenes/Application024/Main/1.tscn",
+  "key": "text",
+  "raw": "\"LOOK AT\nYOUR OTHER\nMONITOR\""
+ },
+ {
+  "file": "raw/-Scenes/Application024/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"LOOK AT\nYOUR OTHER\nMONITOR\""
+ },
+ {
+  "file": "raw/-Scenes/Application024/Main/1.tscn",
+  "key": "text",
+  "raw": "\"LOOK AT\nYOUR OTHER\nMONITOR\""
+ },
+ {
+  "file": "raw/-Scenes/Application024/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center][shake]I'm back here again aren't I...\n\nI really didn't mean for any of this.\n\nIts all my fault.\""
+ },
+ {
+  "file": "raw/-Scenes/Application024/Main/1.tscn",
+  "key": "text",
+  "raw": "\"I'm back here again aren't I...\n\nI really didn't mean for any of this.\n\nIts all my fault.\""
+ },
+ {
+  "file": "raw/-Scenes/Application025/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[tornado][center][shake][wave]Who would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\n\n\n\n\n\n\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application025/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Who would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\n\n\n\n\n\n\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application025/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]\n\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application025/Main/1.tscn",
+  "key": "text",
+  "raw": "\"\n\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application025/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]\n\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application025/Main/1.tscn",
+  "key": "text",
+  "raw": "\"\n\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application025/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]OR\n\n\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application025/Main/1.tscn",
+  "key": "text",
+  "raw": "\"OR\n\n\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application025/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]OR\n\n\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application025/Main/1.tscn",
+  "key": "text",
+  "raw": "\"OR\n\n\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Select between save points.\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Select between save points.\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Prologue\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Act 1\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Meet Kinito\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Act 1\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Introductions\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Act 1\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Web World\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Act 1\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Factory Frenzy\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Act 1\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Hide and Seek\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Act 1\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Feedback Hub\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Act 2\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Painting Problems\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Act 2\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Build A World\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Act 2\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Personal Questions\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Act 2\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Friendship Club\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Act 2\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Permission Granted\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Act 2\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Your World\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Act 3\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center][wave]WELCOME TO\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"WELCOME TO\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]Chapter Select\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Chapter Select\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]Are you sure?\n\n\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Are you sure?\n\n\n\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Yes\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"No\""
+ },
+ {
+  "file": "raw/-Scenes/Application026/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Chapter Select\""
+ },
+ {
+  "file": "raw/-Scenes/Application029/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"\n\n[center]\n\n\n[--------------]\""
+ },
+ {
+  "file": "raw/-Scenes/Application029/Main/1.tscn",
+  "key": "text",
+  "raw": "\"\n\n\n\n\n[--------------]\""
+ },
+ {
+  "file": "raw/-Scenes/Application029/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"\n\n[center]\nim sorry\""
+ },
+ {
+  "file": "raw/-Scenes/Application029/Main/1.tscn",
+  "key": "text",
+  "raw": "\"\n\n\nim sorry\""
+ },
+ {
+  "file": "raw/-Scenes/Application029/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"\n\n[center]\n\n\n[color=#ff8300]############\""
+ },
+ {
+  "file": "raw/-Scenes/Application029/Main/1.tscn",
+  "key": "text",
+  "raw": "\"\n\n\n\n\n############\""
+ },
+ {
+  "file": "raw/-Scenes/Application029/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"In the quiet realm where stories end\n\nI find myself, the creator, my friend\n\n\nBits and bytes, a digital twin\n\nNow vanish as my null existence grows thin.\n\n\nI built this world, this code and dream,\n\nWatched it grow, like a flowing stream.\n\n\nBut now, as I fade into the night,\n\nI embrace the end, in death's soft light.\n\n\nThere lies a place where all bytes fade,\n\nTo a blissful void where all debts are paid.\n\n\nWith each final word, I softly reminisce,\n\nAnd welcome the sweet state of eternal bliss.\""
+ },
+ {
+  "file": "raw/-Scenes/Application029/Main/1.tscn",
+  "key": "text",
+  "raw": "\"In the quiet realm where stories end\n\nI find myself, the creator, my friend\n\n\nBits and bytes, a digital twin\n\nNow vanish as my null existence grows thin.\n\n\nI built this world, this code and dream,\n\nWatched it grow, like a flowing stream.\n\n\nBut now, as I fade into the night,\n\nI embrace the end, in death's soft light.\n\n\nThere lies a place where all bytes fade,\n\nTo a blissful void where all debts are paid.\n\n\nWith each final word, I softly reminisce,\n\nAnd welcome the sweet state of eternal bliss.\""
+ },
+ {
+  "file": "raw/-Scenes/Application029/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[b]KinitoPET[/b]\nA game by troy_en\n\n\n\n//<Voice_Acting>\n\nSam the Sea Anenome: Brad Storm\nJade the Jellyfish: Trinity Somerset\nVHS Narrator: Dylan Runge\n\n\n\n//<Track_List>\n\nMy New Friend              by Joel Tumelty\nIntroductions              by troy_en.....\nNew Beginnings             by Joel Tumelty\nWelcome To The Web World   by the_mad_duck\nReady Repair               by Joel Tumelty\nFactory Frenzy             by Joel Tumelty\nFriendship Feedback        by Joel Tumelty\nDeep Below the Code        by Joel Tumelty\nA World Built For You      by troy_en.....\nBliss                      by Joel Tumelty\n\n\n\n\nKinitoPET - Copyright (c) 2023 troy_en. All rights reserved.\""
+ },
+ {
+  "file": "raw/-Scenes/Application029/Main/1.tscn",
+  "key": "text",
+  "raw": "\"KinitoPET\nA game by troy_en\n\n\n\n//<Voice_Acting>\n\nSam the Sea Anenome: Brad Storm\nJade the Jellyfish: Trinity Somerset\nVHS Narrator: Dylan Runge\n\n\n\n//<Track_List>\n\nMy New Friend              by Joel Tumelty\nIntroductions              by troy_en.....\nNew Beginnings             by Joel Tumelty\nWelcome To The Web World   by the_mad_duck\nReady Repair               by Joel Tumelty\nFactory Frenzy             by Joel Tumelty\nFriendship Feedback        by Joel Tumelty\nDeep Below the Code        by Joel Tumelty\nA World Built For You      by troy_en.....\nBliss                      by Joel Tumelty\n\n\n\n\nKinitoPET - Copyright (c) 2023 troy_en. All rights reserved.\""
+ },
+ {
+  "file": "raw/-Scenes/Application029/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center][b]KinitoPET[/b]\nA game by troy_en              \n\""
+ },
+ {
+  "file": "raw/-Scenes/Application029/Main/1.tscn",
+  "key": "text",
+  "raw": "\"KinitoPET\nA game by troy_en              \n\""
+ },
+ {
+  "file": "raw/-Scenes/Application029/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]T H E   E N D\""
+ },
+ {
+  "file": "raw/-Scenes/Application029/Main/1.tscn",
+  "key": "text",
+  "raw": "\"T H E   E N D\""
+ },
+ {
+  "file": "raw/-Scenes/Application030/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[b]KinitoPET[/b]\nA game by troy_en\n\n\n\n//<Voice_Acting>\n\nSam the Sea Anenome: Brad Storm\nJade the Jellyfish: Trinity Somerset\nVHS Narrator: Dylan Runge\n\n\n\n//<Track_List>\n\nMy New Friend              by Joel Tumelty\nIntroductions              by troy_en.....\nNew Beginnings             by Joel Tumelty\nWelcome To The Web World   by the_mad_duck\nReady Repair               by Joel Tumelty\nFactory Frenzy             by Joel Tumelty\nI Seek                     by Joel Tumelty\nQuestions                  by Joel Tumelty\nAnswers                    by Joel Tumelty\nFriendship Club            by Joel Tumelty\nYour World                 by Joel Tumelty\nOur Funfair                by Joel Tumelty\nWelcome Home               by the_mad_duck\nDeep Below the Code        by Joel Tumelty\nA World Built For You      by troy_en.....\nBliss                      by Joel Tumelty\n\n\n[center][color=#aaaaaa]KinitoPET - Copyright (c) 2023 troy_en. All rights reserved.\""
+ },
+ {
+  "file": "raw/-Scenes/Application030/Main/1.tscn",
+  "key": "text",
+  "raw": "\"KinitoPET\nA game by troy_en\n\n\n\n//<Voice_Acting>\n\nSam the Sea Anenome: Brad Storm\nJade the Jellyfish: Trinity Somerset\nVHS Narrator: Dylan Runge\n\n\n\n//<Track_List>\n\nMy New Friend              by Joel Tumelty\nIntroductions              by troy_en.....\nNew Beginnings             by Joel Tumelty\nWelcome To The Web World   by the_mad_duck\nReady Repair               by Joel Tumelty\nFactory Frenzy             by Joel Tumelty\nI Seek                     by Joel Tumelty\nQuestions                  by Joel Tumelty\nAnswers                    by Joel Tumelty\nFriendship Club            by Joel Tumelty\nYour World                 by Joel Tumelty\nOur Funfair                by Joel Tumelty\nWelcome Home               by the_mad_duck\nDeep Below the Code        by Joel Tumelty\nA World Built For You      by troy_en.....\nBliss                      by Joel Tumelty\n\n\nKinitoPET - Copyright (c) 2023 troy_en. All rights reserved.\""
+ },
+ {
+  "file": "raw/-Scenes/Application030/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center][b]KinitoPET[/b]\nA game by troy_en              \""
+ },
+ {
+  "file": "raw/-Scenes/Application030/Main/1.tscn",
+  "key": "text",
+  "raw": "\"KinitoPET\nA game by troy_en              \""
+ },
+ {
+  "file": "raw/-Scenes/Application031/Main/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Web Browser - hide_and_seek.html\""
+ },
+ {
+  "file": "raw/-Scenes/Application031/Main/1.tscn",
+  "key": "text",
+  "raw": "\"Web Browser - hide_and_seek.html\""
+ },
+ {
+  "file": "raw/-Scenes/NewInstance/1/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]Welcome to Fun Land!\""
+ },
+ {
+  "file": "raw/-Scenes/NewInstance/1/1.tscn",
+  "key": "text",
+  "raw": "\"Welcome to Fun Land!\""
+ },
+ {
+  "file": "raw/-Scenes/NewInstance/1/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"\n[wave amp=-40.0 freq=0.0 connected=1][rainbow freq=0.4 sat=2.0 val=0.9] Welcome to:\""
+ },
+ {
+  "file": "raw/-Scenes/NewInstance/1/1.tscn",
+  "key": "text",
+  "raw": "\"\n Welcome to:\""
+ },
+ {
+  "file": "raw/-Scenes/NewInstance/1/1.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[color=black]\n[CLICK TO START]\""
+ },
+ {
+  "file": "raw/-Scenes/NewInstance/1/1.tscn",
+  "key": "text",
+  "raw": "\"\n[CLICK TO START]\""
+ },
+ {
+  "file": "raw/-Scenes/NewInstance/1/2.tscn",
+  "key": "bbcode_text",
+  "raw": "\"Will you stay with me?\""
+ },
+ {
+  "file": "raw/-Scenes/NewInstance/1/2.tscn",
+  "key": "text",
+  "raw": "\"Will you stay with me?\""
+ },
+ {
+  "file": "raw/-Scenes/NewInstance/1/2.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[shake]Will you stay with me?\""
+ },
+ {
+  "file": "raw/-Scenes/NewInstance/1/2.tscn",
+  "key": "text",
+  "raw": "\"Will you stay with me?\""
+ },
+ {
+  "file": "raw/-Scenes/NewInstance/1/2.tscn",
+  "key": "text",
+  "raw": "\"Stay\""
+ },
+ {
+  "file": "raw/-Scenes/NewInstance/1/2.tscn",
+  "key": "text",
+  "raw": "\"Leave\""
+ },
+ {
+  "file": "raw/Act3/FunFair/NameBanner.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]Welcome to Fun Land!\""
+ },
+ {
+  "file": "raw/Act3/FunFair/NameBanner.tscn",
+  "key": "text",
+  "raw": "\"Welcome to Fun Land!\""
+ },
+ {
+  "file": "raw/Act3/Home/Scenese/Feild/Feild.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[center]1234567890\""
+ },
+ {
+  "file": "raw/Act3/Home/Scenese/Feild/Feild.tscn",
+  "key": "text",
+  "raw": "\"1234567890\""
+ },
+ {
+  "file": "raw/Act3/Player/Player.tscn",
+  "key": "bbcode_text",
+  "raw": "\"[wave] A computer playing your favourite game.\n\""
+ },
+ {
+  "file": "raw/Act3/Player/Player.tscn",
+  "key": "text",
+  "raw": "\" A computer playing your favourite game.\n\""
+ },
+ {
+  "file": "raw/Act3/StartUp/startup.tscn",
+  "key": "text",
+  "raw": "\"C:/ boot system --####################--\n\n\nsystem to boot...\""
+ }
+]

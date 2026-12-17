@@ -1,0 +1,821 @@
+[
+ {
+  "id": "s1173",
+  "lines": 4,
+  "len": 25,
+  "files": [
+   "raw/-Scenes/Application029/Main/1.tscn"
+  ],
+  "src": "\n\n[center]\ni suppose this"
+ },
+ {
+  "id": "s1119",
+  "lines": 1,
+  "len": 27,
+  "files": [
+   "raw/-Scenes/Application026/Main/1.tscn"
+  ],
+  "src": "Select between save points."
+ },
+ {
+  "id": "s1143",
+  "lines": 1,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application026/Main/1.tscn"
+  ],
+  "src": "[center][wave]CHAPTER SELECT"
+ },
+ {
+  "id": "s1170",
+  "lines": 4,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application029/Main/1.tscn"
+  ],
+  "src": "\n\n[center]\nto be your friend"
+ },
+ {
+  "id": "s1175",
+  "lines": 4,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application029/Main/1.tscn"
+  ],
+  "src": "\n\n[center]\ngoodbye friend :)"
+ },
+ {
+  "id": "s1155",
+  "lines": 6,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application029/Main/1.tscn"
+  ],
+  "src": "\n\n[center]\n\n\n[--------------]"
+ },
+ {
+  "id": "s1169",
+  "lines": 4,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application029/Main/1.tscn"
+  ],
+  "src": "\n\n[center]\ni only ever wanted"
+ },
+ {
+  "id": "s1159",
+  "lines": 6,
+  "len": 40,
+  "files": [
+   "raw/-Scenes/Application029/Main/1.tscn"
+  ],
+  "src": "\n\n[center]\n\n\n[color=#ff8300]############"
+ },
+ {
+  "id": "s1179",
+  "lines": 2,
+  "len": 41,
+  "files": [
+   "raw/-Scenes/Application030/Main/1.tscn"
+  ],
+  "src": "KinitoPET\nA game by troy_en              "
+ },
+ {
+  "id": "s1165",
+  "lines": 3,
+  "len": 42,
+  "files": [
+   "raw/-Scenes/Application029/Main/1.tscn"
+  ],
+  "src": "KinitoPET\nA game by troy_en              \n"
+ },
+ {
+  "id": "s1178",
+  "lines": 2,
+  "len": 56,
+  "files": [
+   "raw/-Scenes/Application030/Main/1.tscn"
+  ],
+  "src": "[center][b]KinitoPET[/b]\nA game by troy_en              "
+ },
+ {
+  "id": "s1164",
+  "lines": 3,
+  "len": 57,
+  "files": [
+   "raw/-Scenes/Application029/Main/1.tscn"
+  ],
+  "src": "[center][b]KinitoPET[/b]\nA game by troy_en              \n"
+ },
+ {
+  "id": "s1161",
+  "lines": 28,
+  "len": 497,
+  "files": [
+   "raw/-Scenes/Application029/Main/1.tscn"
+  ],
+  "src": "In the quiet realm where stories end\n\nI find myself, the creator, my friend\n\n\nBits and bytes, a digital twin\n\nNow vanish as my null existence grows thin.\n\n\nI built this world, this code and dream,\n\nWatched it grow, like a flowing stream.\n\n\nBut now, as I fade into the night,\n\nI embrace the end, in death's soft light.\n\n\nThere lies a place where all bytes fade,\n\nTo a blissful void where all debts are paid.\n\n\nWith each final word, I softly reminisce,\n\nAnd welcome the sweet state of eternal bliss."
+ },
+ {
+  "id": "s1163",
+  "lines": 30,
+  "len": 657,
+  "files": [
+   "raw/-Scenes/Application029/Main/1.tscn"
+  ],
+  "src": "KinitoPET\nA game by troy_en\n\n\n\n//<Voice_Acting>\n\nSam the Sea Anenome: Brad Storm\nJade the Jellyfish: Trinity Somerset\nVHS Narrator: Dylan Runge\n\n\n\n//<Track_List>\n\nMy New Friend              by Joel Tumelty\nIntroductions              by troy_en.....\nNew Beginnings             by Joel Tumelty\nWelcome To The Web World   by the_mad_duck\nReady Repair               by Joel Tumelty\nFactory Frenzy             by Joel Tumelty\nFriendship Feedback        by Joel Tumelty\nDeep Below the Code        by Joel Tumelty\nA World Built For You      by troy_en.....\nBliss                      by Joel Tumelty\n\n\n\n\nKinitoPET - Copyright (c) 2023 troy_en. All rights reserved."
+ },
+ {
+  "id": "s1162",
+  "lines": 30,
+  "len": 664,
+  "files": [
+   "raw/-Scenes/Application029/Main/1.tscn"
+  ],
+  "src": "[b]KinitoPET[/b]\nA game by troy_en\n\n\n\n//<Voice_Acting>\n\nSam the Sea Anenome: Brad Storm\nJade the Jellyfish: Trinity Somerset\nVHS Narrator: Dylan Runge\n\n\n\n//<Track_List>\n\nMy New Friend              by Joel Tumelty\nIntroductions              by troy_en.....\nNew Beginnings             by Joel Tumelty\nWelcome To The Web World   by the_mad_duck\nReady Repair               by Joel Tumelty\nFactory Frenzy             by Joel Tumelty\nFriendship Feedback        by Joel Tumelty\nDeep Below the Code        by Joel Tumelty\nA World Built For You      by troy_en.....\nBliss                      by Joel Tumelty\n\n\n\n\nKinitoPET - Copyright (c) 2023 troy_en. All rights reserved."
+ },
+ {
+  "id": "s1177",
+  "lines": 34,
+  "len": 913,
+  "files": [
+   "raw/-Scenes/Application030/Main/1.tscn"
+  ],
+  "src": "KinitoPET\nA game by troy_en\n\n\n\n//<Voice_Acting>\n\nSam the Sea Anenome: Brad Storm\nJade the Jellyfish: Trinity Somerset\nVHS Narrator: Dylan Runge\n\n\n\n//<Track_List>\n\nMy New Friend              by Joel Tumelty\nIntroductions              by troy_en.....\nNew Beginnings             by Joel Tumelty\nWelcome To The Web World   by the_mad_duck\nReady Repair               by Joel Tumelty\nFactory Frenzy             by Joel Tumelty\nI Seek                     by Joel Tumelty\nQuestions                  by Joel Tumelty\nAnswers                    by Joel Tumelty\nFriendship Club            by Joel Tumelty\nYour World                 by Joel Tumelty\nOur Funfair                by Joel Tumelty\nWelcome Home               by the_mad_duck\nDeep Below the Code        by Joel Tumelty\nA World Built For You      by troy_en.....\nBliss                      by Joel Tumelty\n\n\nKinitoPET - Copyright (c) 2023 troy_en. All rights reserved."
+ },
+ {
+  "id": "s1176",
+  "lines": 34,
+  "len": 943,
+  "files": [
+   "raw/-Scenes/Application030/Main/1.tscn"
+  ],
+  "src": "[b]KinitoPET[/b]\nA game by troy_en\n\n\n\n//<Voice_Acting>\n\nSam the Sea Anenome: Brad Storm\nJade the Jellyfish: Trinity Somerset\nVHS Narrator: Dylan Runge\n\n\n\n//<Track_List>\n\nMy New Friend              by Joel Tumelty\nIntroductions              by troy_en.....\nNew Beginnings             by Joel Tumelty\nWelcome To The Web World   by the_mad_duck\nReady Repair               by Joel Tumelty\nFactory Frenzy             by Joel Tumelty\nI Seek                     by Joel Tumelty\nQuestions                  by Joel Tumelty\nAnswers                    by Joel Tumelty\nFriendship Club            by Joel Tumelty\nYour World                 by Joel Tumelty\nOur Funfair                by Joel Tumelty\nWelcome Home               by the_mad_duck\nDeep Below the Code        by Joel Tumelty\nA World Built For You      by troy_en.....\nBliss                      by Joel Tumelty\n\n\n[center][color=#aaaaaa]KinitoPET - Copyright (c) 2023 troy_en. All rights reserved."
+ },
+ {
+  "id": "s0013",
+  "lines": 1,
+  "len": 2,
+  "files": [
+   "raw/-Scenes/Application000/Main/---1.tscn",
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "sp"
+ },
+ {
+  "id": "s0014",
+  "lines": 1,
+  "len": 2,
+  "files": [
+   "raw/-Scenes/Application000/Main/---1.tscn",
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "Go"
+ },
+ {
+  "id": "s0018",
+  "lines": 1,
+  "len": 2,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "ss"
+ },
+ {
+  "id": "s0019",
+  "lines": 1,
+  "len": 2,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "SE"
+ },
+ {
+  "id": "s0028",
+  "lines": 1,
+  "len": 2,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "FK"
+ },
+ {
+  "id": "s0980",
+  "lines": 1,
+  "len": 2,
+  "files": [
+   "raw/-Scenes/Application009/Main/1.tscn",
+   "raw/-Scenes/Application026/Main/1.tscn"
+  ],
+  "src": "No"
+ },
+ {
+  "id": "s0982",
+  "lines": 1,
+  "len": 2,
+  "files": [
+   "raw/-Scenes/Application010/Main/1.tscn",
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "NO"
+ },
+ {
+  "id": "s1022",
+  "lines": 1,
+  "len": 2,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "ki"
+ },
+ {
+  "id": "s0012",
+  "lines": 1,
+  "len": 3,
+  "files": [
+   "raw/-Scenes/Application000/Main/---1.tscn",
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "num"
+ },
+ {
+  "id": "s0025",
+  "lines": 1,
+  "len": 3,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "XXX"
+ },
+ {
+  "id": "s0979",
+  "lines": 1,
+  "len": 3,
+  "files": [
+   "raw/-Scenes/Application009/Main/1.tscn",
+   "raw/-Scenes/Application026/Main/1.tscn"
+  ],
+  "src": "Yes"
+ },
+ {
+  "id": "s0981",
+  "lines": 1,
+  "len": 3,
+  "files": [
+   "raw/-Scenes/Application010/Main/1.tscn",
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "YES"
+ },
+ {
+  "id": "s1023",
+  "lines": 1,
+  "len": 3,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "kin"
+ },
+ {
+  "id": "s0017",
+  "lines": 1,
+  "len": 4,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "ss 1"
+ },
+ {
+  "id": "s0020",
+  "lines": 1,
+  "len": 4,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "SEre"
+ },
+ {
+  "id": "s0026",
+  "lines": 1,
+  "len": 4,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "sp 5"
+ },
+ {
+  "id": "s0029",
+  "lines": 1,
+  "len": 4,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "face"
+ },
+ {
+  "id": "s0685",
+  "lines": 1,
+  "len": 4,
+  "files": [
+   "raw/-Scenes/Application004/Main/1.tscn"
+  ],
+  "src": "USER"
+ },
+ {
+  "id": "s0689",
+  "lines": 1,
+  "len": 4,
+  "files": [
+   "raw/-Scenes/Application004/Main/1.tscn"
+  ],
+  "src": "Time"
+ },
+ {
+  "id": "s0996",
+  "lines": 1,
+  "len": 4,
+  "files": [
+   "raw/-Scenes/Application015/Main/1.tscn"
+  ],
+  "src": "Mods"
+ },
+ {
+  "id": "s1005",
+  "lines": 1,
+  "len": 4,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[no]"
+ },
+ {
+  "id": "s1024",
+  "lines": 1,
+  "len": 4,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "kini"
+ },
+ {
+  "id": "s1086",
+  "lines": 1,
+  "len": 4,
+  "files": [
+   "raw/-Scenes/Application020/Main/1.tscn"
+  ],
+  "src": "Day:"
+ },
+ {
+  "id": "s0686",
+  "lines": 1,
+  "len": 5,
+  "files": [
+   "raw/-Scenes/Application004/Main/1.tscn"
+  ],
+  "src": "ERROR"
+ },
+ {
+  "id": "s0984",
+  "lines": 1,
+  "len": 5,
+  "files": [
+   "raw/-Scenes/Application011/Main/1.tscn"
+  ],
+  "src": "Error"
+ },
+ {
+  "id": "s0994",
+  "lines": 1,
+  "len": 5,
+  "files": [
+   "raw/-Scenes/Application015/Main/1.tscn"
+  ],
+  "src": "Run >"
+ },
+ {
+  "id": "s0995",
+  "lines": 1,
+  "len": 5,
+  "files": [
+   "raw/-Scenes/Application015/Main/1.tscn"
+  ],
+  "src": "Close"
+ },
+ {
+  "id": "s1003",
+  "lines": 1,
+  "len": 5,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[yes]"
+ },
+ {
+  "id": "s1025",
+  "lines": 1,
+  "len": 5,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "kinit"
+ },
+ {
+  "id": "s1088",
+  "lines": 1,
+  "len": 5,
+  "files": [
+   "raw/-Scenes/Application020/Main/1.tscn"
+  ],
+  "src": "Year:"
+ },
+ {
+  "id": "s1091",
+  "lines": 1,
+  "len": 5,
+  "files": [
+   "raw/-Scenes/Application020/Main/1.tscn"
+  ],
+  "src": "City:"
+ },
+ {
+  "id": "s1118",
+  "lines": 4,
+  "len": 5,
+  "files": [
+   "raw/-Scenes/Application025/Main/1.tscn"
+  ],
+  "src": "OR\n\n\n"
+ },
+ {
+  "id": "s0027",
+  "lines": 1,
+  "len": 6,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "Spider"
+ },
+ {
+  "id": "s0058",
+  "lines": 1,
+  "len": 6,
+  "files": [
+   "raw/-Scenes/Application000/Main/FriendBox.tscn"
+  ],
+  "src": "<dead>"
+ },
+ {
+  "id": "s0986",
+  "lines": 1,
+  "len": 6,
+  "files": [
+   "raw/-Scenes/Application012/Main/1.tscn"
+  ],
+  "src": "Error."
+ },
+ {
+  "id": "s0987",
+  "lines": 1,
+  "len": 6,
+  "files": [
+   "raw/-Scenes/Application012/Main/1.tscn"
+  ],
+  "src": "Error:"
+ },
+ {
+  "id": "s1026",
+  "lines": 1,
+  "len": 6,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "kinito"
+ },
+ {
+  "id": "s1035",
+  "lines": 1,
+  "len": 6,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Error?"
+ },
+ {
+  "id": "s1085",
+  "lines": 1,
+  "len": 6,
+  "files": [
+   "raw/-Scenes/Application020/Main/1.tscn"
+  ],
+  "src": "Email:"
+ },
+ {
+  "id": "s1087",
+  "lines": 1,
+  "len": 6,
+  "files": [
+   "raw/-Scenes/Application020/Main/1.tscn"
+  ],
+  "src": "Month:"
+ },
+ {
+  "id": "s0030",
+  "lines": 1,
+  "len": 7,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "spider2"
+ },
+ {
+  "id": "s0042",
+  "lines": 1,
+  "len": 7,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "restart"
+ },
+ {
+  "id": "s0687",
+  "lines": 1,
+  "len": 7,
+  "files": [
+   "raw/-Scenes/Application004/Main/1.tscn"
+  ],
+  "src": "<ERROR>"
+ },
+ {
+  "id": "s1016",
+  "lines": 1,
+  "len": 7,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[field]"
+ },
+ {
+  "id": "s0040",
+  "lines": 1,
+  "len": 8,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "Act1 End"
+ },
+ {
+  "id": "s0049",
+  "lines": 2,
+  "len": 8,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ],
+  "src": "\nLoading"
+ },
+ {
+  "id": "s0050",
+  "lines": 1,
+  "len": 8,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn",
+   "raw/-Scenes/Application000/Sub/1-Intro.tscn"
+  ],
+  "src": "Password"
+ },
+ {
+  "id": "s0052",
+  "lines": 1,
+  "len": 8,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn",
+   "raw/-Scenes/Application000/Sub/1-Intro.tscn"
+  ],
+  "src": "Username"
+ },
+ {
+  "id": "s0056",
+  "lines": 1,
+  "len": 8,
+  "files": [
+   "raw/-Scenes/Application000/Main/FriendBox.tscn"
+  ],
+  "src": "REDACTED"
+ },
+ {
+  "id": "s0057",
+  "lines": 1,
+  "len": 8,
+  "files": [
+   "raw/-Scenes/Application000/Main/FriendBox.tscn"
+  ],
+  "src": "<online>"
+ },
+ {
+  "id": "s0919",
+  "lines": 1,
+  "len": 8,
+  "files": [
+   "raw/-Scenes/Application006/Main/1.tscn"
+  ],
+  "src": "TITLE_AD"
+ },
+ {
+  "id": "s0997",
+  "lines": 1,
+  "len": 8,
+  "files": [
+   "raw/-Scenes/Application015/Mod.tscn"
+  ],
+  "src": "Test Mod"
+ },
+ {
+  "id": "s1001",
+  "lines": 1,
+  "len": 8,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[FINISH]"
+ },
+ {
+  "id": "s1012",
+  "lines": 1,
+  "len": 8,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[island]"
+ },
+ {
+  "id": "s1014",
+  "lines": 1,
+  "len": 8,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[forest]"
+ },
+ {
+  "id": "s1093",
+  "lines": 1,
+  "len": 8,
+  "files": [
+   "raw/-Scenes/Application020/Main/1.tscn"
+  ],
+  "src": "Country:"
+ },
+ {
+  "id": "s1102",
+  "lines": 1,
+  "len": 8,
+  "files": [
+   "raw/-Scenes/Application020/Main/2.tscn"
+  ],
+  "src": "COMPLETE"
+ },
+ {
+  "id": "s1106",
+  "lines": 1,
+  "len": 8,
+  "files": [
+   "raw/-Scenes/Application021/Main/1.tscn"
+  ],
+  "src": "You Win!"
+ },
+ {
+  "id": "s0022",
+  "lines": 1,
+  "len": 9,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "NightTime"
+ },
+ {
+  "id": "s0054",
+  "lines": 3,
+  "len": 9,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ],
+  "src": "\nWelcome\n"
+ },
+ {
+  "id": "s0691",
+  "lines": 1,
+  "len": 9,
+  "files": [
+   "raw/-Scenes/Application004/Main/Email.tscn"
+  ],
+  "src": "ERROR 404"
+ },
+ {
+  "id": "s0929",
+  "lines": 1,
+  "len": 9,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn"
+  ],
+  "src": "TITLE_BGV"
+ },
+ {
+  "id": "s0988",
+  "lines": 1,
+  "len": 9,
+  "files": [
+   "raw/-Scenes/Application013/Main/1.tscn"
+  ],
+  "src": "TITLE_CMD"
+ },
+ {
+  "id": "s1006",
+  "lines": 1,
+  "len": 9,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Type here"
+ },
+ {
+  "id": "s1007",
+  "lines": 1,
+  "len": 9,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center]>"
+ },
+ {
+  "id": "s0016",
+  "lines": 1,
+  "len": 10,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "scene name"
+ },
+ {
+  "id": "s0043",
+  "lines": 1,
+  "len": 10,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "monitoroff"
+ },
+ {
+  "id": "s0115",
+  "lines": 1,
+  "len": 10,
+  "files": [
+   "raw/-Scenes/Application000/Main/PC.tscn"
+  ],
+  "src": "NEW MAIL: "
+ },
+ {
+  "id": "s0934",
+  "lines": 1,
+  "len": 10,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn"
+  ],
+  "src": "TEXT_RESET"
+ },
+ {
+  "id": "s0937",
+  "lines": 1,
+  "len": 10,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn"
+  ],
+  "src": "TITLE_DATA"
+ },
+ {
+  "id": "s0944",
+  "lines": 1,
+  "len": 10,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "The End..."
+ },
+ {
+  "id": "s1018",
+  "lines": 1,
+  "len": 10,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Question 1"
+ },
+ {
+  "id": "s1084",
+  "lines": 1,
+  "len": 10,
+  "files": [
+   "raw/-Scenes/Application020/Main/1.tscn"
+  ],
+  "src": "Last Name:"
+ }
+]

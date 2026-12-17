@@ -1,0 +1,813 @@
+[
+ {
+  "id": "s1009",
+  "lines": 1,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center]where would you live?"
+ },
+ {
+  "id": "s1043",
+  "lines": 1,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "what would you call this pet?"
+ },
+ {
+  "id": "s1073",
+  "lines": 1,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Do you have a mirror near by?"
+ },
+ {
+  "id": "s1098",
+  "lines": 1,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application020/Main/2.tscn"
+  ],
+  "src": "[wave]Packing data to send..."
+ },
+ {
+  "id": "s1031",
+  "lines": 1,
+  "len": 30,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Do you have lots of free time?"
+ },
+ {
+  "id": "s0037",
+  "lines": 1,
+  "len": 31,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "other Tab test (monitor effect)"
+ },
+ {
+  "id": "s1044",
+  "lines": 1,
+  "len": 31,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center]favourite time of year?"
+ },
+ {
+  "id": "s0968",
+  "lines": 1,
+  "len": 32,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "to make the online world upturn."
+ },
+ {
+  "id": "s1075",
+  "lines": 1,
+  "len": 32,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Do you recognise the reflection?"
+ },
+ {
+  "id": "s1180",
+  "lines": 1,
+  "len": 32,
+  "files": [
+   "raw/-Scenes/Application031/Main/1.tscn"
+  ],
+  "src": "Web Browser - hide_and_seek.html"
+ },
+ {
+  "id": "s0966",
+  "lines": 1,
+  "len": 33,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "Kinito studied all he could learn"
+ },
+ {
+  "id": "s1072",
+  "lines": 1,
+  "len": 35,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Are you aware of your surroundings?"
+ },
+ {
+  "id": "s1080",
+  "lines": 1,
+  "len": 36,
+  "files": [
+   "raw/-Scenes/Application020/Main/1.tscn"
+  ],
+  "src": "KinitoPET Friendship Club Membership"
+ },
+ {
+  "id": "s1069",
+  "lines": 1,
+  "len": 37,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Do you believe there is an afterlife?"
+ },
+ {
+  "id": "s1101",
+  "lines": 3,
+  "len": 37,
+  "files": [
+   "raw/-Scenes/Application020/Main/2.tscn"
+  ],
+  "src": "Congratulations\n\nYou are now a member"
+ },
+ {
+  "id": "s0978",
+  "lines": 1,
+  "len": 38,
+  "files": [
+   "raw/-Scenes/Application009/Main/1.tscn"
+  ],
+  "src": "Would you like to read Kinito's story?"
+ },
+ {
+  "id": "s0946",
+  "lines": 2,
+  "len": 39,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "So why wait! \nThe adventures lie ahead!"
+ },
+ {
+  "id": "s0960",
+  "lines": 1,
+  "len": 39,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "But who was it from and who was it for?"
+ },
+ {
+  "id": "s0985",
+  "lines": 1,
+  "len": 39,
+  "files": [
+   "raw/-Scenes/Application012/Main/1.tscn"
+  ],
+  "src": "KinitoPET would like to know your name."
+ },
+ {
+  "id": "s1059",
+  "lines": 1,
+  "len": 39,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Paint me a picture of your best friend."
+ },
+ {
+  "id": "s1061",
+  "lines": 1,
+  "len": 39,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Paint me a picture that represents you."
+ },
+ {
+  "id": "s0967",
+  "lines": 1,
+  "len": 40,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]to make the online world upturn."
+ },
+ {
+  "id": "s0974",
+  "lines": 1,
+  "len": 40,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "It was for Kinito as he soon realised..."
+ },
+ {
+  "id": "s1038",
+  "lines": 1,
+  "len": 40,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center][shake]why are you recording me?"
+ },
+ {
+  "id": "s0965",
+  "lines": 1,
+  "len": 41,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]Kinito studied all he could learn"
+ },
+ {
+  "id": "s1104",
+  "lines": 1,
+  "len": 41,
+  "files": [
+   "raw/-Scenes/Application020/Main/2.tscn"
+  ],
+  "src": "[wave]Sending data to KinitoPET server..."
+ },
+ {
+  "id": "s0952",
+  "lines": 1,
+  "len": 42,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "and yet no friend to share his new tricks!"
+ },
+ {
+  "id": "s0954",
+  "lines": 1,
+  "len": 42,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "And once Kinito was done he powered it on."
+ },
+ {
+  "id": "s0972",
+  "lines": 1,
+  "len": 43,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "To show you his skills and all he could do."
+ },
+ {
+  "id": "s1065",
+  "lines": 1,
+  "len": 43,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Would you know if you were no longer alive?"
+ },
+ {
+  "id": "s0950",
+  "lines": 2,
+  "len": 44,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "However, now Kinito had \n all these new tips"
+ },
+ {
+  "id": "s0999",
+  "lines": 2,
+  "len": 44,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Is everything going smoothly for you today?\n"
+ },
+ {
+  "id": "s1057",
+  "lines": 1,
+  "len": 44,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Paint me a picture that represents saddness."
+ },
+ {
+  "id": "s0038",
+  "lines": 1,
+  "len": 45,
+  "files": [
+   "raw/-Scenes/Application000/Main/--1.tscn"
+  ],
+  "src": "other Tab test (monitor effect)22222222222222"
+ },
+ {
+  "id": "s1054",
+  "lines": 1,
+  "len": 45,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Paint me a picture that represents happiness."
+ },
+ {
+  "id": "s1077",
+  "lines": 1,
+  "len": 45,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "How many thoughts would you say you have had?"
+ },
+ {
+  "id": "s0945",
+  "lines": 2,
+  "len": 47,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]So why wait! \nThe adventures lie ahead!"
+ },
+ {
+  "id": "s0959",
+  "lines": 1,
+  "len": 47,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]But who was it from and who was it for?"
+ },
+ {
+  "id": "s1027",
+  "lines": 1,
+  "len": 47,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Would you say you have enjoyed using KinitoPET?"
+ },
+ {
+  "id": "s0958",
+  "lines": 1,
+  "len": 48,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "Kinito was home when a package came to the door."
+ },
+ {
+  "id": "s0973",
+  "lines": 1,
+  "len": 48,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]It was for Kinito as he soon realised..."
+ },
+ {
+  "id": "s0951",
+  "lines": 1,
+  "len": 50,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]and yet no friend to share his new tricks!"
+ },
+ {
+  "id": "s0953",
+  "lines": 1,
+  "len": 50,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]And once Kinito was done he powered it on."
+ },
+ {
+  "id": "s0693",
+  "lines": 2,
+  "len": 51,
+  "files": [
+   "raw/-Scenes/Application004/Main/Email.tscn"
+  ],
+  "src": "Seems there is an error...\nI wonder how you go this"
+ },
+ {
+  "id": "s0971",
+  "lines": 1,
+  "len": 51,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]To show you his skills and all he could do."
+ },
+ {
+  "id": "s0949",
+  "lines": 2,
+  "len": 52,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]However, now Kinito had \n all these new tips"
+ },
+ {
+  "id": "s0964",
+  "lines": 1,
+  "len": 52,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "But the cables were tangled, so he started to untie."
+ },
+ {
+  "id": "s0976",
+  "lines": 1,
+  "len": 52,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "So he eagerly ripped it open to see what was inside!"
+ },
+ {
+  "id": "s1103",
+  "lines": 1,
+  "len": 52,
+  "files": [
+   "raw/-Scenes/Application020/Main/2.tscn"
+  ],
+  "src": "[wave]Establishing Connection to KinitoPET server..."
+ },
+ {
+  "id": "s1063",
+  "lines": 1,
+  "len": 53,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "Paint me a picture of the person standing behind you."
+ },
+ {
+  "id": "s0970",
+  "lines": 1,
+  "len": 54,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "So he went on a quest and found a friend just like you"
+ },
+ {
+  "id": "s0957",
+  "lines": 1,
+  "len": 56,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]Kinito was home when a package came to the door."
+ },
+ {
+  "id": "s0956",
+  "lines": 1,
+  "len": 57,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "And watched it come to life with digital colour and song."
+ },
+ {
+  "id": "s0963",
+  "lines": 1,
+  "len": 60,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]But the cables were tangled, so he started to untie."
+ },
+ {
+  "id": "s0975",
+  "lines": 1,
+  "len": 60,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]So he eagerly ripped it open to see what was inside!"
+ },
+ {
+  "id": "s0969",
+  "lines": 1,
+  "len": 62,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]So he went on a quest and found a friend just like you"
+ },
+ {
+  "id": "s0962",
+  "lines": 1,
+  "len": 64,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "\"It's a computer!\" Exclaimed Kinito with a grin bright and wide."
+ },
+ {
+  "id": "s0955",
+  "lines": 1,
+  "len": 65,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]And watched it come to life with digital colour and song."
+ },
+ {
+  "id": "s1100",
+  "lines": 3,
+  "len": 65,
+  "files": [
+   "raw/-Scenes/Application020/Main/2.tscn"
+  ],
+  "src": "[center][wave][b]Congratulations[/b][/wave]\n\nYou are now a member"
+ },
+ {
+  "id": "s0948",
+  "lines": 1,
+  "len": 72,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "So together we can play games, search the web and leave no story unread."
+ },
+ {
+  "id": "s0961",
+  "lines": 1,
+  "len": 72,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]\"It's a computer!\" Exclaimed Kinito with a grin bright and wide."
+ },
+ {
+  "id": "s0936",
+  "lines": 2,
+  "len": 78,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn"
+  ],
+  "src": "Streamer / Recording Mode.  \nStops some of the scares that use sensitive info."
+ },
+ {
+  "id": "s0947",
+  "lines": 1,
+  "len": 80,
+  "files": [
+   "raw/-Scenes/Application008/Main/1.tscn"
+  ],
+  "src": "[center]So together we can play games, search the web and leave no story unread."
+ },
+ {
+  "id": "s1112",
+  "lines": 5,
+  "len": 89,
+  "files": [
+   "raw/-Scenes/Application024/Main/1.tscn"
+  ],
+  "src": "I'm back here again aren't I...\n\nI really didn't mean for any of this.\n\nIts all my fault."
+ },
+ {
+  "id": "s0931",
+  "lines": 2,
+  "len": 97,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn"
+  ],
+  "src": "Windowed Mode. \n* requires  restart    -   Runs the game in windowed mode in a 16:9 aspect ratio."
+ },
+ {
+  "id": "s0935",
+  "lines": 2,
+  "len": 101,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn"
+  ],
+  "src": "[color=#2D2C22]Streamer / Recording Mode. [/color] \nStops some of the scares that use sensitive info."
+ },
+ {
+  "id": "s0062",
+  "lines": 4,
+  "len": 102,
+  "files": [
+   "raw/-Scenes/Application000/Main/LOGPC_SCREEN.tscn"
+  ],
+  "src": "OPERATING SYSTEM, BIOS V2.5\nCopyright (C) 19XX-XX, Operating System Software.\nBACKEND ENCRYPTED LOGS \n"
+ },
+ {
+  "id": "s1111",
+  "lines": 5,
+  "len": 104,
+  "files": [
+   "raw/-Scenes/Application024/Main/1.tscn"
+  ],
+  "src": "[center][shake]I'm back here again aren't I...\n\nI really didn't mean for any of this.\n\nIts all my fault."
+ },
+ {
+  "id": "s1096",
+  "lines": 3,
+  "len": 113,
+  "files": [
+   "raw/-Scenes/Application020/Main/1.tscn"
+  ],
+  "src": "only put in your email if you agree to\nbe sent a one time email \n(this requres elastic email to store your email)"
+ },
+ {
+  "id": "s0930",
+  "lines": 2,
+  "len": 120,
+  "files": [
+   "raw/-Scenes/Application007/Main/1.tscn"
+  ],
+  "src": "[color=#2D2C22]Windowed Mode.[/color] \n* requires  restart    -   Runs the game in windowed mode in a 16:9 aspect ratio."
+ },
+ {
+  "id": "s1114",
+  "lines": 16,
+  "len": 249,
+  "files": [
+   "raw/-Scenes/Application025/Main/1.tscn"
+  ],
+  "src": "Who would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\n\n\n\n\n\n\n"
+ },
+ {
+  "id": "s1113",
+  "lines": 16,
+  "len": 279,
+  "files": [
+   "raw/-Scenes/Application025/Main/1.tscn"
+  ],
+  "src": "[tornado][center][shake][wave]Who would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\nWho would you rather kill?\n\n\n\n\n\n\n"
+ },
+ {
+  "id": "s1037",
+  "lines": 1,
+  "len": 290,
+  "files": [
+   "raw/-Scenes/Application019/Main/1.tscn"
+  ],
+  "src": "[center][wave][shake][tornado]????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????"
+ },
+ {
+  "id": "s0116",
+  "lines": 1,
+  "len": 310,
+  "files": [
+   "raw/-Scenes/Application000/Main/PC.tscn"
+  ],
+  "src": "Email bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail bodyEmail body"
+ },
+ {
+  "id": "s0045",
+  "lines": 30,
+  "len": 612,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ],
+  "src": "OPERATING SYSTEM, BIOS V2.5\nCopyright (C) 19XX-XX, Operating System Software.\n\n==================\nMUSIC BY:         \nJOEL TUMELTY   \n==================\n\nBIOS Checking System Health OK =V6.32\nCPU and ALU at XX000Hz\n<CPU ID:135987 Patch ID:0001>\nMemory Test   :   XXXXXX k   OK\n\nBIOS BOOT V1 (Sequence system)\nCopyright (C) 19XX-XX, BIOS boot.\n   Detecting OS as Operating Systems    ... GRANTED\n   Detecting System input as M&K        ... GRANTED\n   Detecting CRT output as ___          ... NaN\n   Detecting finish sequence as TRUE    ... TRUE\n\n\n\n\n\n\nPress F12 to enter SETUP\nXX/XX/XXXX-283UHJ2-SF9U8G-9237NF-XX\n\n\n"
+ },
+ {
+  "id": "s0044",
+  "lines": 30,
+  "len": 619,
+  "files": [
+   "raw/-Scenes/Application000/Main/2a.tscn"
+  ],
+  "src": "OPERATING SYSTEM, BIOS V2.5\nCopyright (C) 19XX-XX, Operating System Software.\n\n==================\n[i]MUSIC BY:[/i]         \nJOEL TUMELTY   \n==================\n\nBIOS Checking System Health OK =V6.32\nCPU and ALU at XX000Hz\n<CPU ID:135987 Patch ID:0001>\nMemory Test   :   XXXXXX k   OK\n\nBIOS BOOT V1 (Sequence system)\nCopyright (C) 19XX-XX, BIOS boot.\n   Detecting OS as Operating Systems    ... GRANTED\n   Detecting System input as M&K        ... GRANTED\n   Detecting CRT output as ___          ... NaN\n   Detecting finish sequence as TRUE    ... TRUE\n\n\n\n\n\n\nPress F12 to enter SETUP\nXX/XX/XXXX-283UHJ2-SF9U8G-9237NF-XX\n\n\n"
+ },
+ {
+  "id": "s0000",
+  "lines": 1,
+  "len": 3,
+  "files": [
+   "raw/-Asset/!OutOfMonitor/SelfPaint/selfpaint.tscn"
+  ],
+  "src": "pla"
+ },
+ {
+  "id": "s1189",
+  "lines": 1,
+  "len": 4,
+  "files": [
+   "raw/-Scenes/NewInstance/1/2.tscn"
+  ],
+  "src": "Stay"
+ },
+ {
+  "id": "s1190",
+  "lines": 1,
+  "len": 5,
+  "files": [
+   "raw/-Scenes/NewInstance/1/2.tscn"
+  ],
+  "src": "Leave"
+ },
+ {
+  "id": "s1196",
+  "lines": 1,
+  "len": 5,
+  "files": [
+   "raw/C# Tester.tscn"
+  ],
+  "src": "reset"
+ },
+ {
+  "id": "s0003",
+  "lines": 1,
+  "len": 9,
+  "files": [
+   "raw/-Asset/!OutOfMonitor/SelfPaint/selfpaint.tscn"
+  ],
+  "src": "play_name"
+ },
+ {
+  "id": "s0004",
+  "lines": 1,
+  "len": 9,
+  "files": [
+   "raw/-Asset/App000/Model/credit/LetterPlate.tscn"
+  ],
+  "src": "[center]A"
+ },
+ {
+  "id": "s0001",
+  "lines": 1,
+  "len": 11,
+  "files": [
+   "raw/-Asset/!OutOfMonitor/SelfPaint/selfpaint.tscn"
+  ],
+  "src": "record_name"
+ },
+ {
+  "id": "s0002",
+  "lines": 1,
+  "len": 12,
+  "files": [
+   "raw/-Asset/!OutOfMonitor/SelfPaint/selfpaint.tscn"
+  ],
+  "src": "sentace test"
+ },
+ {
+  "id": "s1184",
+  "lines": 2,
+  "len": 13,
+  "files": [
+   "raw/-Scenes/NewInstance/1/1.tscn"
+  ],
+  "src": "\n Welcome to:"
+ },
+ {
+  "id": "s1186",
+  "lines": 2,
+  "len": 17,
+  "files": [
+   "raw/-Scenes/NewInstance/1/1.tscn"
+  ],
+  "src": "\n[CLICK TO START]"
+ },
+ {
+  "id": "s1191",
+  "lines": 1,
+  "len": 18,
+  "files": [
+   "raw/Act3/Home/Scenese/Feild/Feild.tscn"
+  ],
+  "src": "[center]1234567890"
+ },
+ {
+  "id": "s1182",
+  "lines": 1,
+  "len": 20,
+  "files": [
+   "raw/-Scenes/NewInstance/1/1.tscn",
+   "raw/Act3/FunFair/NameBanner.tscn"
+  ],
+  "src": "Welcome to Fun Land!"
+ },
+ {
+  "id": "s1187",
+  "lines": 1,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/NewInstance/1/2.tscn"
+  ],
+  "src": "Will you stay with me?"
+ },
+ {
+  "id": "s0008",
+  "lines": 1,
+  "len": 25,
+  "files": [
+   "raw/-Scenes/-OVERRIDE/Act1_HideAndSeek/Main/1.tscn"
+  ],
+  "src": "something is seeking you "
+ }
+]

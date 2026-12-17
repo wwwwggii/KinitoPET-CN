@@ -1,0 +1,93 @@
+[
+ {
+  "id": "s1181",
+  "lines": 1,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/NewInstance/1/1.tscn",
+   "raw/Act3/FunFair/NameBanner.tscn"
+  ],
+  "src": "[center]Welcome to Fun Land!"
+ },
+ {
+  "id": "s1188",
+  "lines": 1,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/NewInstance/1/2.tscn"
+  ],
+  "src": "[shake]Will you stay with me?"
+ },
+ {
+  "id": "s1185",
+  "lines": 2,
+  "len": 30,
+  "files": [
+   "raw/-Scenes/NewInstance/1/1.tscn"
+  ],
+  "src": "[color=black]\n[CLICK TO START]"
+ },
+ {
+  "id": "s0007",
+  "lines": 1,
+  "len": 33,
+  "files": [
+   "raw/-Scenes/-OVERRIDE/Act1_HideAndSeek/Main/1.tscn"
+  ],
+  "src": "[center]something is seeking you "
+ },
+ {
+  "id": "s0006",
+  "lines": 2,
+  "len": 35,
+  "files": [
+   "raw/-Asset/App000/Model/credit/sentanceplate.tscn"
+  ],
+  "src": "Hand in hand,\nthrough each endevour"
+ },
+ {
+  "id": "s1194",
+  "lines": 2,
+  "len": 41,
+  "files": [
+   "raw/Act3/Player/Player.tscn"
+  ],
+  "src": " A computer playing your favourite game.\n"
+ },
+ {
+  "id": "s0009",
+  "lines": 1,
+  "len": 46,
+  "files": [
+   "raw/-Scenes/-OVERRIDE/Act1_HideAndSeek/Main/1.tscn"
+  ],
+  "src": "[center][shake level=2 rate=25]DONT GET CAUGHT"
+ },
+ {
+  "id": "s1193",
+  "lines": 2,
+  "len": 47,
+  "files": [
+   "raw/Act3/Player/Player.tscn"
+  ],
+  "src": "[wave] A computer playing your favourite game.\n"
+ },
+ {
+  "id": "s1195",
+  "lines": 4,
+  "len": 60,
+  "files": [
+   "raw/Act3/StartUp/startup.tscn"
+  ],
+  "src": "C:/ boot system --####################--\n\n\nsystem to boot..."
+ },
+ {
+  "id": "s1183",
+  "lines": 2,
+  "len": 84,
+  "files": [
+   "raw/-Scenes/NewInstance/1/1.tscn"
+  ],
+  "src": "\n[wave amp=-40.0 freq=0.0 connected=1][rainbow freq=0.4 sat=2.0 val=0.9] Welcome to:"
+ }
+]

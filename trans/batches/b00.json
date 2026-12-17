@@ -1,0 +1,812 @@
+[
+ {
+  "id": "s0486",
+  "lines": 1,
+  "len": 5,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "oh no"
+ },
+ {
+  "id": "s0665",
+  "lines": 2,
+  "len": 6,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "So...\n"
+ },
+ {
+  "id": "s0119",
+  "lines": 1,
+  "len": 7,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "aaaaaaa"
+ },
+ {
+  "id": "s0419",
+  "lines": 1,
+  "len": 8,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Goodbye!"
+ },
+ {
+  "id": "s0654",
+  "lines": 2,
+  "len": 10,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "So....   \n"
+ },
+ {
+  "id": "s0445",
+  "lines": 3,
+  "len": 12,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\nThe End.  \n"
+ },
+ {
+  "id": "s0120",
+  "lines": 1,
+  "len": 13,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Hello there! "
+ },
+ {
+  "id": "s0183",
+  "lines": 2,
+  "len": 14,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "One moment!  \n"
+ },
+ {
+  "id": "s0312",
+  "lines": 2,
+  "len": 14,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "No peaking!  \n"
+ },
+ {
+  "id": "s0134",
+  "lines": 2,
+  "len": 15,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Welcome back! \n"
+ },
+ {
+  "id": "s0448",
+  "lines": 3,
+  "len": 15,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\n For [name]. \n"
+ },
+ {
+  "id": "s0130",
+  "lines": 2,
+  "len": 16,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Welcome back!  \n"
+ },
+ {
+  "id": "s0221",
+  "lines": 3,
+  "len": 18,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "   \n   WHY!!!!   \n"
+ },
+ {
+  "id": "s0229",
+  "lines": 2,
+  "len": 18,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "goodbye\nfriend...."
+ },
+ {
+  "id": "s0234",
+  "lines": 3,
+  "len": 18,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Welcome  \nback!  \n"
+ },
+ {
+  "id": "s0377",
+  "lines": 2,
+  "len": 18,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Oh hello there.  \n"
+ },
+ {
+  "id": "s0124",
+  "lines": 2,
+  "len": 19,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Please come back! \n"
+ },
+ {
+  "id": "s0220",
+  "lines": 4,
+  "len": 19,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "YOUR\nDELETING MY \n\n"
+ },
+ {
+  "id": "s0250",
+  "lines": 2,
+  "len": 19,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Isn't that neat!  \n"
+ },
+ {
+  "id": "s0346",
+  "lines": 3,
+  "len": 19,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Oh look!  \nIts me!\n"
+ },
+ {
+  "id": "s0360",
+  "lines": 3,
+  "len": 19,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I can be  \nperfect\n"
+ },
+ {
+  "id": "s0446",
+  "lines": 3,
+  "len": 19,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\n New begginings. \n"
+ },
+ {
+  "id": "s0650",
+  "lines": 2,
+  "len": 19,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "[b]lets find out  \n"
+ },
+ {
+  "id": "s0604",
+  "lines": 2,
+  "len": 20,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Are you finished?  \n"
+ },
+ {
+  "id": "s0222",
+  "lines": 3,
+  "len": 21,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "SHUT IT   \nOFF!!!!!!\n"
+ },
+ {
+  "id": "s0353",
+  "lines": 3,
+  "len": 21,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I was \nwondering... \n"
+ },
+ {
+  "id": "s0376",
+  "lines": 3,
+  "len": 21,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Hey. \nWho's there?  \n"
+ },
+ {
+  "id": "s0517",
+  "lines": 3,
+  "len": 21,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\n   [b][shake]YOU   \n"
+ },
+ {
+  "id": "s0121",
+  "lines": 2,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Are you still there? \n"
+ },
+ {
+  "id": "s0122",
+  "lines": 2,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Where have you gone! \n"
+ },
+ {
+  "id": "s0132",
+  "lines": 2,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "You had me worried.  \n"
+ },
+ {
+  "id": "s0265",
+  "lines": 3,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Whats the  \nwait for?\n"
+ },
+ {
+  "id": "s0365",
+  "lines": 3,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Infinite \nadventures!\n"
+ },
+ {
+  "id": "s0447",
+  "lines": 3,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\n A book by Kinito.  \n"
+ },
+ {
+  "id": "s0471",
+  "lines": 2,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "There! Much better.  \n"
+ },
+ {
+  "id": "s0484",
+  "lines": 2,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Well thats a shame!  \n"
+ },
+ {
+  "id": "s0518",
+  "lines": 3,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\n   [b][shake]MUST   \n"
+ },
+ {
+  "id": "s0519",
+  "lines": 3,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\n   [b][shake]HIDE   \n"
+ },
+ {
+  "id": "s0628",
+  "lines": 3,
+  "len": 22,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Hey! That's \nmy name!\n"
+ },
+ {
+  "id": "s0133",
+  "lines": 2,
+  "len": 23,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I am glad your back!  \n"
+ },
+ {
+  "id": "s0219",
+  "lines": 4,
+  "len": 23,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "YOUR\nDELETING MY \nDATA\n"
+ },
+ {
+  "id": "s0297",
+  "lines": 3,
+  "len": 23,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "there, \nmuch better!  \n"
+ },
+ {
+  "id": "s0452",
+  "lines": 2,
+  "len": 23,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "This'll be really fun!\n"
+ },
+ {
+  "id": "s0463",
+  "lines": 3,
+  "len": 23,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "You need a \ncharacter!\n"
+ },
+ {
+  "id": "s0504",
+  "lines": 2,
+  "len": 23,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Are you excited yet?  \n"
+ },
+ {
+  "id": "s0525",
+  "lines": 2,
+  "len": 23,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Well, Hello again!    \n"
+ },
+ {
+  "id": "s0657",
+  "lines": 2,
+  "len": 23,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "[b][shake]THEN        \n"
+ },
+ {
+  "id": "s0658",
+  "lines": 2,
+  "len": 23,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "[b][shake]THEN SMILE  \n"
+ },
+ {
+  "id": "s0123",
+  "lines": 2,
+  "len": 24,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Hello?! Where are you? \n"
+ },
+ {
+  "id": "s0131",
+  "lines": 2,
+  "len": 24,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Took you long enough!  \n"
+ },
+ {
+  "id": "s0215",
+  "lines": 3,
+  "len": 24,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "So, goodbye   \nfor now!\n"
+ },
+ {
+  "id": "s0274",
+  "lines": 3,
+  "len": 24,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Isn't that   \nexciting!\n"
+ },
+ {
+  "id": "s0319",
+  "lines": 3,
+  "len": 24,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "So I hope   \nyou enjoy!\n"
+ },
+ {
+  "id": "s0326",
+  "lines": 3,
+  "len": 24,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "This door   \nis locked.\n"
+ },
+ {
+  "id": "s0374",
+  "lines": 3,
+  "len": 24,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I suppose \nits time.   \n"
+ },
+ {
+  "id": "s0379",
+  "lines": 2,
+  "len": 24,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "I'm [b]KinitoPET.[/b]  \n"
+ },
+ {
+  "id": "s0476",
+  "lines": 2,
+  "len": 24,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "[b][wave]Ready Repair! \n"
+ },
+ {
+  "id": "s0344",
+  "lines": 3,
+  "len": 25,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "What a happy  \npainting.\n"
+ },
+ {
+  "id": "s0354",
+  "lines": 3,
+  "len": 25,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Will you stay  \nwith me?\n"
+ },
+ {
+  "id": "s0641",
+  "lines": 3,
+  "len": 25,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Okay, final  \nquestion! \n"
+ },
+ {
+  "id": "s0643",
+  "lines": 3,
+  "len": 25,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "That sounds  \ndelicious!\n"
+ },
+ {
+  "id": "s0664",
+  "lines": 3,
+  "len": 25,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "That would   \nbe nice...\n"
+ },
+ {
+  "id": "s0201",
+  "lines": 3,
+  "len": 26,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "just type \nthe command:  \n"
+ },
+ {
+  "id": "s0268",
+  "lines": 3,
+  "len": 26,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Alright! \nWe are here!   \n"
+ },
+ {
+  "id": "s0340",
+  "lines": 3,
+  "len": 26,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "There really  \nis quite -\n"
+ },
+ {
+  "id": "s0460",
+  "lines": 2,
+  "len": 26,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Welcome to the web world!\n"
+ },
+ {
+  "id": "s0623",
+  "lines": 3,
+  "len": 26,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "what would   \nyou choose?\n"
+ },
+ {
+  "id": "s0372",
+  "lines": 3,
+  "len": 27,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "It was never  \na question-\n"
+ },
+ {
+  "id": "s0559",
+  "lines": 3,
+  "len": 27,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "So... \nLet me try again.  \n"
+ },
+ {
+  "id": "s0206",
+  "lines": 3,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Hey, don't    \nclose that! \n"
+ },
+ {
+  "id": "s0238",
+  "lines": 3,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Oh, just \nbefore I forget. \n"
+ },
+ {
+  "id": "s0273",
+  "lines": 3,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "-run out of \nthings to do! \n"
+ },
+ {
+  "id": "s0552",
+  "lines": 3,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\nWHO                       \n"
+ },
+ {
+  "id": "s0553",
+  "lines": 3,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\nWHO IS                    \n"
+ },
+ {
+  "id": "s0554",
+  "lines": 3,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\nWHO IS YOUR               \n"
+ },
+ {
+  "id": "s0555",
+  "lines": 3,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\nWHO IS YOUR BEST          \n"
+ },
+ {
+  "id": "s0556",
+  "lines": 3,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\nWHO IS YOUR BEST FRIEND?  \n"
+ },
+ {
+  "id": "s0602",
+  "lines": 3,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Everyone \nmakes mistakes!  \n"
+ },
+ {
+  "id": "s0612",
+  "lines": 4,
+  "len": 28,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "So without \nfurther ado!  \n\n"
+ },
+ {
+  "id": "s0218",
+  "lines": 4,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "WHAT IS \nHAPPENING\nTO ME????\n"
+ },
+ {
+  "id": "s0232",
+  "lines": 3,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Hey, what are  \nyou doing?  \n"
+ },
+ {
+  "id": "s0270",
+  "lines": 3,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Go ahead! \nExplore around!  \n"
+ },
+ {
+  "id": "s0313",
+  "lines": 4,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "There! \nYou can \nlook now.. \n"
+ },
+ {
+  "id": "s0341",
+  "lines": 3,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "a nice view  \nfrom up here. \n"
+ },
+ {
+  "id": "s0361",
+  "lines": 3,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "So please... \nStay with me. \n"
+ },
+ {
+  "id": "s0366",
+  "lines": 4,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "We can\nBe friends  \nforever!\n"
+ },
+ {
+  "id": "s0369",
+  "lines": 3,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "You would \nwant to leave... \n"
+ },
+ {
+  "id": "s0454",
+  "lines": 3,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\nHere I present to you...   \n"
+ },
+ {
+  "id": "s0494",
+  "lines": 3,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "Wasn't that so  \nmuch fun!  \n"
+ },
+ {
+  "id": "s0503",
+  "lines": 3,
+  "len": 29,
+  "files": [
+   "raw/-Scenes/Application001/Main/1.tscn"
+  ],
+  "src": "\n[b][wave]Factory Frenzy!   \n"
+ }
+]
